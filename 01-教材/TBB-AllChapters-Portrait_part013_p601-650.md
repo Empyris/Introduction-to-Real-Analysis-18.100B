@@ -1194,7 +1194,7 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 关键的想法已经出现在定理 13.90 的证明之中。在那里我们证明了：若 $X$ 是紧致的，那么对每个 $\varepsilon > 0$ 都存在一个 $\varepsilon$-网（$\varepsilon$-net），即存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得球的有限集族 $\{B(x_i, \varepsilon)\}$ 覆盖 $X$。当一个空间 $X$ 对每个 $\varepsilon > 0$ 都拥有 $\varepsilon$-网时，我们就说 $X$ 是 totally bounded（全有界的）。我们将其正式表述如下。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.604</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）**：设 $X$ 是 metric space（度量空间）。我们说集合 $S \subset X$ 是 totally bounded（全有界）的，若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.95（Definition 13.95）**：设 $X$ 是 metric space（度量空间），$S \subset X$。若对每个 $\varepsilon > 0$ 都存在一个有限集 $\{x_1, x_2, \ldots, x_n\} \subset X$，使得
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > total boundedness（全有界）给出的是一副"逐尺度有限化"的骨架：对每个 $\varepsilon>0$，都存在有限个 $\varepsilon$-球盖住整个集合，这组球心就构成一个 $\varepsilon$-net（$\varepsilon$-网）。先看最朴素的机制：闭区间 $[0,1]$ 在通常度量下是 totally bounded（全有界）的，对任意 $\varepsilon$，取球心 $0,\varepsilon,2\varepsilon,\dots,k\varepsilon$（直到覆盖住 $1$），球数不超过 $\lceil 1/\varepsilon\rceil+1$，永远有限。反过来，无限维空间里的单位 closed ball（闭球）会打破这个直觉：在平方可和序列空间 $\ell^2$（所有满足 $\sum x_i^2<\infty$ 的实数列）里，标准单位向量 $e_1,e_2,\dots$ 两两距离为 $\sqrt{2}$，当 $\varepsilon<\sqrt{2}/2$ 时一个 $\varepsilon$-球至多装下一个 $e_i$（否则两个 $e_i$ 同球，距离不超过 $2\varepsilon<\sqrt{2}$，矛盾），于是有限个球只能盖住有限个 $e_i$，单位 closed ball（闭球）有界却全无界。这就是"有界"与" totally bounded（全有界）"的分水岭：有界只保证存在一个大球包住全体， totally bounded（全有界）则要求在任意小的尺度上都能用有限个球逼近，是"可被有限采样"的均匀逼近性质。
@@ -1210,6 +1210,8 @@ K \subset \bigcup_{U\in\mathcal{U}} U,
 ```math
 S \subset B(x_1, \varepsilon) \cup B(x_2, \varepsilon) \cup \cdots \cup B(x_n, \varepsilon).
 ```
+
+则称 $S$ 是 totally bounded（全有界）的。
 
 我们还可以用 Cauchy 序列来刻画 totally bounded（全有界）性。注意，下述定理的表述语言与 Bolzano-Weierstrass 性质的表述语言十分接近。
 
@@ -1274,7 +1276,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 尽管所有 compact set（紧致集）都必然是有界 closed set（闭集），但在这一空间中，并非所有有界 closed set（闭集）都是紧致的。我们这里的目的，是获得 $C[a,b]$ 的紧致子集的一个有用刻画。这一刻画涉及 $[a,b]$ 上一族函数可能具备也可能不具备的两个性质。就第一个性质来说，我们不妨追问：是什么刻画了 $C[a,b]$ 中的有界子集？因为每个 compact set（紧致集）也必然是有界的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 称为在 $[a,b]$ 上 uniformly bounded（一致有界），如果存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>若区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 满足：存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$，则称 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > equicontinuous（等度连续）的核心是让一致性从单个函数扩展到整族函数：全体成员共享同一个 $\delta$。理解它为何不平凡，最好搭一条"依赖性梯子"。连续函数在一点的 $\delta$ 依赖三元组 $(x_0,\varepsilon,f)$：对每个点、每个精度、每个函数都要单独配一个 $\delta$。uniform continuity（一致连续）因为 $[a,b]$ 紧致（定理 5.48：紧区间上的连续函数必 uniform continuity（一致连续））去掉对 $x_0$ 的依赖：同一个 $\delta$ 对整个区间处处有效，但仍随函数而变。等度连续（equicontinuous）更进一步去掉对 $f$ 的依赖，让 $\delta$ 只由 $\varepsilon$ 决定、对族内所有 $f$ 同时成立。用 6.042J 的一阶逻辑量词顺序看，这条梯子就是"谁能先选 $\delta$"的问题：逐点连续是 $\forall f\,\forall x_0\,\forall\varepsilon\,\exists\delta$（$\delta$ 最后选，依赖前面全部变量）；一致连续（uniform continuity）把 $x_0$ 挪到 $\delta$ 后面，变成 $\forall f\,\forall\varepsilon\,\exists\delta\,\forall x_0$；等度连续（equicontinuous）再进一步变成 $\forall\varepsilon\,\exists\delta\,\forall f\,\forall x_0$。6.042J 教过，$\forall x\,\exists y$ 一般推不出 $\exists y\,\forall x$，量词交换不免费；紧致性（compactness）就是买下第一次交换的货币，而"全族共享 $\delta$"正是第二次交换的定义本身。
@@ -1295,7 +1297,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是 uniform continuity（一致连续）的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为 equicontinuous family（等度连续族）。这一概念归功于 Giulio Ascoli（1843–1896）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span> metric space（度量空间） $(X, d)$ 上一族函数 $\mathcal{F}$ 是 equicontinuous（等度连续的），如果对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就有对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span> 设 metric space（度量空间） $(X, d)$ 上有一族函数 $\mathcal{F}$。若对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$，则称 $\mathcal{F}$ 是 equicontinuous（等度连续的）。
 
 举个简单的例子：注意，凡满足 uniform Lipschitz condition（一致 Lipschitz 条件）的函数收集都是 equicontinuous（等度连续）的。
 
@@ -1719,7 +1721,7 @@ $\square$
 
 #### p614 <span id="sec-13-13-1" style="color:#2471a3;font-weight:bold;">[section]</span> <span style="color:#c0392b">§13.13.1 无处稠密集（Nowhere Dense Sets）</span>
 
-在实直线上，集合 $A$ 是 nowhere dense（无处稠密）的，如果它不在任何区间内稠密。
+在实直线上，若集合 $A$ 不在任何区间内稠密，则称它是 nowhere dense（无处稠密）的。
 
 这意味着，给定任意一个区间 $(a,\,b)$，总存在一个子区间 $(c,\,d)\subset(a,\,b)$ 它不含 $A$ 的任何点。
 
@@ -1729,7 +1731,7 @@ $\square$
 
 <span style="color:#2471a3;font-weight:bold;">[definition]</span>
 
-<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个 metric space（度量空间）。集合 $A\subset X$ 称为 nowhere dense（无处稠密的），如果给定 $X$ 中的任意 open ball（开球） $B(x,\,\varepsilon)$，总存在一个 open ball（开球） $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$。</span>
+<span style="color:#00838f">**Definition 13.104.** 设 $(X,\,d)$ 是一个 metric space（度量空间）。若给定 $X$ 中的任意 open ball（开球） $B(x,\,\varepsilon)$，总存在一个 open ball（开球） $B(y,\,\delta)\subset B(x,\,\varepsilon)$ 使得 $A\cap B(y,\,\delta)=\varnothing$，则称集合 $A\subset X$ 为 nowhere dense（无处稠密的）。</span>
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > nowhere dense（无处稠密）是一把度量稀疏的尺子：集合 $E$ nowhere dense（无处稠密），指它在每个 open ball（开球）里都留下一个不含它的子球，等价于 closure（闭包）内部为空 $\operatorname{int}(\overline E)=\varnothing$。第一性原理地拆开：稠密刻画“处处有它的点”， nowhere dense（无处稠密）刻画“处处有避开它的洞”——连 closure（闭包）都装不下任何 open ball（开球）。一个具体例子：$\{1/n:n\in\mathbb N\}$ 在 $\mathbb R$ 中 nowhere dense（无处稠密），因为其 closure（闭包） $\{0\}\cup\{1/n:n\in\mathbb N\}$ 内部为空；而 $\mathbb Q$ 在 $\mathbb R$ 中稠密却并不 nowhere dense（无处稠密），因为 $\overline{\mathbb Q}=\mathbb R$ 内部非空。可见“稠密”与“nowhere dense（无处稠密）”不是简单反义词：$\mathbb Q$ 是处处有点的厚集，$\{1/n\}$ 是处处有洞的薄集，二者度量的是不同维度。
@@ -2260,7 +2262,7 @@ $\square$
 <!-- page 640: 书页 624, §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用） -->
 > <span style="color:#7f8c8d;"> p 624 ｜ §13.14 Applications of the Baire Category Theorem（Baire 纲定理的应用）</span>
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.117（Definition 13.117）**：区间 $[a,b]$ 上的函数 $f$ 被称为**nowhere monotonic（无处单调）**，如果不存在子区间 $[c,d]\subset[a,b]$ 使得 $f$ 在 $[c,d]$ 上单调。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.117（Definition 13.117）**：若区间 $[a,b]$ 上的函数 $f$ 不存在子区间 $[c,d]\subset[a,b]$ 使得 $f$ 在 $[c,d]$ 上单调，则称 $f$ 为 **nowhere monotonic（无处单调）**。</span>
 
 > <span style="color:#7f8c8d;">TBB §13.14, p.624</span>
 
@@ -2304,7 +2306,7 @@ $\square$
 
 而运用 Baire 纲定理来证明此类函数的存在，则须等到 1931 年，当时两位波兰数学家 Stefan Banach（1892–1945）与 Stefan Mazurkiewicz（1888–1945），在《Studia Mathematica》期刊上各自独立的论文中，给出了这样的证明。
 
-我们称一个函数为 nowhere differentiable（无处可微）的，如果它在任何点处都没有有限导数。
+若一个函数在任何点处都没有有限导数，则称它为 nowhere differentiable（无处可微）的。
 
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.119（Theorem 13.119）**：连续且 nowhere differentiable（无处可微）的函数类构成 $C[a,b]$ 的一个剩余子集。</span>
 

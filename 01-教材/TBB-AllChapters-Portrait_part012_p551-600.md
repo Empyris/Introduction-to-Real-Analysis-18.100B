@@ -643,7 +643,7 @@ B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 
 15. 设 $A$ 与 $B$ 是 $X$ 的子集。若 $A \supset B$，或者等价的、以 $B$ 中任一点为中心的每一个 open ball（开球）都含有 $A$ 的一个点，则称 $A$ 在 $B$ 中 **dense**（稠密）。（注意：这并不要求 $A$ 是 $B$ 的子集。）若 $A = X$，我们干脆称 $A$ 是稠密的。<span style="color:#7f8c8d">（核心定义句——稠密以 open ball（开球）交叠刻画）</span>
 
-16. 度量空间（metric space） $X$ 中的集合 $A$ 称为（在 $X$ 中）**nowhere dense**（nowhere dense（无处稠密）），若每一个 open ball（开球） $B(x, \varepsilon)$ 都含有另一个 open ball（开球） $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$。<span style="color:#7f8c8d">（核心定义句——任一 open ball（开球）内部都含有一个避开了 $A$ 的开球）</span>
+16. 设 $A$ 是度量空间（metric space） $X$ 中的集合。若每一个 open ball（开球） $B(x, \varepsilon)$ 都含有另一个 open ball（开球） $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$，则称 $A$ 在 $X$ 中为 **nowhere dense**（nowhere dense（无处稠密））。<span style="color:#7f8c8d">（核心定义句——任一 open ball（开球）内部都含有一个避开了 $A$ 的开球）</span>
 
 17. 点 $x \in X$ 与**非空**集合 $A \subset X$ 之间的 **distance**（距离）定义为
 ```math
@@ -1114,8 +1114,7 @@ B_\infty(x, s) \subset B_1(x, r). \tag{6}
 
 ## p566 定义 13.34（同胚 / 拓扑等价）
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#c0392b;font-weight:bold;">定义 13.34：</span> 设 $(X, d)$ 与 $(Y, e)$ 是 metric space（度量空间）。一个函数 $h : X \to Y$ 称为 homeomorphism（同胚），如果它满足以下条件：
-若下列四条同时成立，则 $h$ 称为 homeomorphism（同胚）。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#c0392b;font-weight:bold;">定义 13.34：</span> 设 $(X, d)$ 与 $(Y, e)$ 是 metric space（度量空间）。若一个函数 $h : X \to Y$ 满足下列四条，则称 $h$ 为 homeomorphism（同胚）：
 
 1. $h$ 是 one-to-one（一一）的，
 2. $h$ 把 $X$ 映到 $Y$ onto（上），
@@ -1349,9 +1348,9 @@ h(x_1,x_2)=\left(\frac{x_1+x_2}{2},\frac{x_1-x_2}{2}\right),\qquad (x_1,x_2)\in\
 
 在先前各章对初等分析（elementary analysis）的研究中，我们偶尔会用到一个事实：有理数构成实数空间 $\mathbb{R}$ 的 dense subset（稠密子集）。这一事实之所以方便，有两个原因：第一，有理数远比实数更容易描述和处理；第二，它们构成一个 countable（可数）子集。一般而言，在 metric space（度量空间）理论中，一个 metric space（度量空间）内存在可数稠密集，会让许多论证变得简单得多。这引导我们引入下述术语。
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#c0392b;font-weight:bold;">定义 13.46：</span> metric space（度量空间） $(X,d)$ 称为**separable（可分的）**，如果它拥有一个 countable dense subset（可数稠密子集）。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#c0392b;font-weight:bold;">定义 13.46：</span> 若 metric space（度量空间） $(X,d)$ 拥有一个 countable dense subset（可数稠密子集），则称 $(X,d)$ 为 **separable（可分的）**。
 
-> <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）：</span> separable（可分）本质上在说：这个空间用可数多个点就能逼近到头。严格定义是：度量空间（metric space） $X$ separable（可分），若存在可数子集 $D\subset X$ 使 $\overline{D}=X$。直觉上，把空间想成一片连续海面，可数稠密集就像密密麻麻撒在海面上的灯笼——任意一点（无论多刁钻）附近总有一盏灯，而灯的总数顶多可数。这里要抓住两个词：可数（countable，有限或与 $\mathbb{N}$ 一一对应）与稠密（dense，任意非空开球都与 $D$ 相交，等价于 $\overline{D}=X$）。注意“稠密”不等于“均匀”：灯笼可以有的地方密、有的地方疏，只要每个 open ball（开球）都不落空即可。$\mathbb{R}$ 的 separability（可分性）靠的就是你在 MIT 6.042J《计算机科学中的数学》里反复使用的 $\mathbb{Q}$：它可数（可列枚举），又在 $\mathbb{R}$ 中稠密（任意两个实数之间都夹着有理数）。这条“可数 + 稠密”配方带来一条重要方法论：可分（separable）空间里的许多证明可以先对可数点集证明，再用稠密逼近把结论搬到任意点，从而把不可数的问题降为可数问题。可数性的妙处在于它是“最小的无穷”：可数集能被 $\mathbb{N}$ 编号，于是可以在其上做枚举、归纳、对角化；很多构造一旦落到可数稠密集上，就变成可数个条件的联立。还要记得稠密点的选取不唯一：$\mathbb{Q}$ 与 $\mathbb{Q}+\sqrt2$ 都在 $\mathbb{R}$ 中稠密，灯笼的位置可以整片平移。它与 §13.12 的 compactness（紧致性）形成呼应：紧致讲用有限 open cover（开覆盖）就能罩住， separable（可分）讲用可数点就能逼近，二者都是把无限变成可控之物的策略，是 metric space（度量空间）理论里两把核心钥匙。更精确的联系是：紧 metric space（度量空间）必 separable（可分）（对每个 $\varepsilon=1/n$ 取有限网再取并集），而 separable（可分）只给可数骨架、不保证有限控制，所以 separable（可分）是比紧致弱得多的条件。留意一个埋伏：可分性（separability）是 topological property（拓扑性质）， compactness（紧致性）也是，但 completeness（完备性）不是——这个差异到 §13.8 会看得更清楚。
+> <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）：</span> separable（可分）本质上在说：这个空间用可数多个点就能逼近到头。严格定义是：若度量空间（metric space） $X$ 存在可数子集 $D\subset X$ 使 $\overline{D}=X$，则称 $X$ 为 separable（可分）。直觉上，把空间想成一片连续海面，可数稠密集就像密密麻麻撒在海面上的灯笼——任意一点（无论多刁钻）附近总有一盏灯，而灯的总数顶多可数。这里要抓住两个词：可数（countable，有限或与 $\mathbb{N}$ 一一对应）与稠密（dense，任意非空开球都与 $D$ 相交，等价于 $\overline{D}=X$）。注意“稠密”不等于“均匀”：灯笼可以有的地方密、有的地方疏，只要每个 open ball（开球）都不落空即可。$\mathbb{R}$ 的 separability（可分性）靠的就是你在 MIT 6.042J《计算机科学中的数学》里反复使用的 $\mathbb{Q}$：它可数（可列枚举），又在 $\mathbb{R}$ 中稠密（任意两个实数之间都夹着有理数）。这条“可数 + 稠密”配方带来一条重要方法论：可分（separable）空间里的许多证明可以先对可数点集证明，再用稠密逼近把结论搬到任意点，从而把不可数的问题降为可数问题。可数性的妙处在于它是“最小的无穷”：可数集能被 $\mathbb{N}$ 编号，于是可以在其上做枚举、归纳、对角化；很多构造一旦落到可数稠密集上，就变成可数个条件的联立。还要记得稠密点的选取不唯一：$\mathbb{Q}$ 与 $\mathbb{Q}+\sqrt2$ 都在 $\mathbb{R}$ 中稠密，灯笼的位置可以整片平移。它与 §13.12 的 compactness（紧致性）形成呼应：紧致讲用有限 open cover（开覆盖）就能罩住， separable（可分）讲用可数点就能逼近，二者都是把无限变成可控之物的策略，是 metric space（度量空间）理论里两把核心钥匙。更精确的联系是：紧 metric space（度量空间）必 separable（可分）（对每个 $\varepsilon=1/n$ 取有限网再取并集），而 separable（可分）只给可数骨架、不保证有限控制，所以 separable（可分）是比紧致弱得多的条件。留意一个埋伏：可分性（separability）是 topological property（拓扑性质）， compactness（紧致性）也是，但 completeness（完备性）不是——这个差异到 §13.8 会看得更清楚。
 
 ---
 
@@ -1519,7 +1518,7 @@ A=\bigcup_{n=1}^\infty A_n .
 
 事实上，$\mathbb{R}$ 的 completeness（完备性）——我们在第一章中用 least upper bound property（最小上界性质）来解释它——恰好等价于 Cauchy 序列收敛这一事实。
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.60（Definition 13.60）**：一个 metric space（度量空间） $(X,d)$ 是完备的，如果 $X$ 中每个 Cauchy 序列都收敛（到 $X$ 中的某个元素）。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> **定义 13.60（Definition 13.60）**：若一个 metric space（度量空间） $(X,d)$ 中每个 Cauchy 序列都收敛（到 $X$ 中的某个元素），则称 $(X,d)$ 是完备的。
 
 > <span style="color:#7f8c8d;">TBB §13.8, p.576</span>
 
