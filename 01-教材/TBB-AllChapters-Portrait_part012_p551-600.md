@@ -643,7 +643,7 @@ B[x_0, r] = \{x \in X : d(x_0, x) \le r\}
 
 15. 设 $A$ 与 $B$ 是 $X$ 的子集。若 $A \supset B$，或者等价的、以 $B$ 中任一点为中心的每一个 open ball（开球）都含有 $A$ 的一个点，则称 $A$ 在 $B$ 中 **dense**（稠密）。（注意：这并不要求 $A$ 是 $B$ 的子集。）若 $A = X$，我们干脆称 $A$ 是稠密的。<span style="color:#7f8c8d">（核心定义句——稠密以 open ball（开球）交叠刻画）</span>
 
-16. 设 $A$ 是度量空间（metric space） $X$ 中的集合。若每一个 open ball（开球） $B(x, \varepsilon)$ 都含有另一个 open ball（开球） $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$，则称 $A$ 在 $X$ 中为 **nowhere dense**（nowhere dense（无处稠密））。<span style="color:#7f8c8d">（核心定义句——任一 open ball（开球）内部都含有一个避开了 $A$ 的开球）</span>
+16. 设 $A$ 是 metric space（度量空间） $X$ 中的集合。若每一个 open ball（开球） $B(x, \varepsilon)$ 都含有另一个 open ball（开球） $B(y, \delta)$，使得 $B(y, \delta) \cap A = \emptyset$，则称 $A$ 在 $X$ 中为 **nowhere dense**（nowhere dense（无处稠密））。<span style="color:#7f8c8d">（核心定义句——任一 open ball（开球）内部都含有一个避开了 $A$ 的开球）</span>
 
 17. 点 $x \in X$ 与**非空**集合 $A \subset X$ 之间的 **distance**（距离）定义为
 ```math
