@@ -794,7 +794,7 @@ d(\psi_1, \psi_2) \leq M\delta \, d(\varphi_1, \varphi_2).
 ---
 
 > <span style="color:#7f8c8d;">TBB §13.11, p.597</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理（未编号，接前页）**：</span>设 $D = [a, b] \times \mathbb{R}$，并设 $F : D \to \mathbb{R}$。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;font-weight:bold;">定理（未编号，接前页）</span>：设 $D = [a, b] \times \mathbb{R}$，并设 $F : D \to \mathbb{R}$。
 
 假设 $F$ 在 $D$ 上连续，且 partial derivative（偏导数）$\partial F/\partial y$ 在 $D$ 上存在。
 
@@ -854,7 +854,7 @@ F(x, f(x)) = 0.
 这一命题在一般 metric space（度量空间）中是错误的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.597</span>
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b">**例 13.87：**</span>设 $X$ 是赋予 discrete metric（离散度量）的无限集。
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b;font-weight:bold;">例 13.87：</span>设 $X$ 是赋予 discrete metric（离散度量）的无限集。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 例 13.87 是一个短小却致命的 counterexample（反例）：把任意无限集 $X$ 配上 discrete metric（离散度量）——任意两个不同点的距离定义为 $1$，同点距离为 $0$——整个空间 $X$ 的 diameter（直径），即全体点对距离的上确界，只有 $1$。于是 $X$ 的一切子集都有界，甚至全空间都被一个半径大于 $1$ 的球整个套住（例如 $B(x_0,2)$ 就等于 $X$；而半径小于 $1$ 的球只含球心一个点）。但"有界"在这里彻底失灵：从互异点列 $\{x_n\}$ 里抓不出任何收敛 subsequence（子序列），因为任意两点的距离恒为 $1$，根本压不紧。
@@ -893,7 +893,7 @@ F(x, f(x)) = 0.
 在一般 metric space（度量空间）中，自然的做法是认识到「闭且有界」不再扮演重要角色，而是把 Bolzano-Weierstrass 性质本身转变成「紧致」之含义的定义。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.88：**</span> metric space（度量空间）中的集合 $K$ 称为 compact（紧致的），当且仅当该集合具有 Bolzano-Weierstrass 性质。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;font-weight:bold;">定义 13.88：</span> metric space（度量空间）中的集合 $K$ 称为 compact（紧致的），当且仅当该集合具有 Bolzano-Weierstrass 性质。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 定义 13.88 把 compact set（紧致集）直接定义为具有 Bolzano-Weierstrass 性质：$K$ 中每个点列都有收敛到 $K$ 中某点的 subsequence（子序列）。请把这句话拆成两个隐含要求来读：其一，任意点列都必须能抽出一个收敛子列，这是"压得紧"的部分；其二，子列的极限必须落回 $K$ 本身，这是"闭得严"的部分。两条要求被打包进同一条定义里，这正是它比"闭且有界"这个外形描述高明的地方。
@@ -917,10 +917,10 @@ F(x, f(x)) = 0.
 其中第一条已留作习题 13.12.2（Exercise 13.12.2）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.89：**</span> compactness（紧致性）是拓扑性质（topological property，即在同胚下保持的不变量）。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;font-weight:bold;">定理 13.89：</span> compactness（紧致性）是拓扑性质（topological property，即在同胚下保持的不变量）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.598</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b">**定理 13.90：**</span>设 $K$ 是 metric space（度量空间） $(X, d)$ 中的 compact set（紧致集）。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;font-weight:bold;">定理 13.90：</span>设 $K$ 是 metric space（度量空间） $(X, d)$ 中的 compact set（紧致集）。
 
 则 $K$ 满足以下四条：
 
@@ -945,7 +945,7 @@ F(x, f(x)) = 0.
 >
 > 停机之后还要把有限网缝成可数稠密集：对每个 $n$ 取 $1/n$-网 $F_n$，并集 $\cup_n F_n$ 是可数多个有限集的并，由 6.042J 的可数性（$\mathbb{N}\times\mathbb{N}$ 枚举）仍是可数的，且对任意 $x\in K$、任意 $n$ 都有 $F_n$ 中的点离 $x$ 不到 $1/n$，所以稠密。教材第 599 页把紧致推出存在有限 $\varepsilon$-网单独标注为有独立价值的点子：这套边挑边盖的构造直接通向 §13.12.4 的 totally bounded（全有界）性（每个 $\varepsilon$ 都有有限 $\varepsilon$-网）。读懂这一步，你就握住了紧致约等于列紧加 totally bounded（全有界）这条通往泛函分析的核心直觉的一半。
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b">**证明。**</span>若 $K$ 具有 Bolzano-Weierstrass 性质，则 $K$ 中每个收敛到某点 $z$ 的点列都必须满足 $z \in K$。
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;font-weight:bold;">证明。</span>若 $K$ 具有 Bolzano-Weierstrass 性质，则 $K$ 中每个收敛到某点 $z$ 的点列都必须满足 $z \in K$。
 
 于是，$K$ 必定是闭的。
 
@@ -1003,7 +1003,7 @@ x_n \notin \bigcup_{i=1}^{n-1} B(x_i, \varepsilon).
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449">**Note（注）**</span>　在我们的证明中遇到一个具有独立价值的技术思想。
+<span style="color:#2471a3;font-weight:bold;">[note]</span> <span style="color:#1e8449;font-weight:bold;">Note（注）</span>　在我们的证明中遇到一个具有独立价值的技术思想。
 
 若 $K$ 紧致，则已证得它具有一种强意义上的 boundedness（有界性）。
 
@@ -1091,7 +1091,7 @@ K \subset \bigcup_{i=1}^{n} B(x_i, \varepsilon).
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.600</span>
 
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f">**定义 13.91**　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，则称 $f$ 在 $X$ 上 uniform continuity（一致连续）。</span>
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;font-weight:bold;">定义 13.91</span>　若 $f : (X, d) \to (Y, e)$，且对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $d(x, x_0) < \delta$ 就有 $e(f(x), f(x_0)) < \varepsilon$，则称 $f$ 在 $X$ 上 uniform continuity（一致连续）。
 
 <!-- page 617: 书页 601, §13.12 Compactness（紧致性） -->
 > <span style="color:#7f8c8d;"> p 601 ｜ §13.12 Compactness（紧致性）</span>
@@ -1243,7 +1243,7 @@ d(x_n, x_m) > \varepsilon ,
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.605</span>
 
-<span style="color:#c0392b">**定理 13.97：**</span> 一个 metric space（度量空间）是紧致的，当且仅当它既完备又 totally bounded（全有界）。
+<span style="color:#c0392b;font-weight:bold;">定理 13.97：</span> 一个 metric space（度量空间）是紧致的，当且仅当它既完备又 totally bounded（全有界）。
 
 <span style="color:#2471a3;font-weight:bold;">[proof]</span> **证明。** 设 $X$ 是紧致的，取 $X$ 中任一 Cauchy 序列 $\{x_n\}$。由 Bolzano-Weierstrass 性质，$\{x_n\}$ 含有收敛 subsequence（子序列）；而带有一个收敛 subsequence（子序列）的 Cauchy 序列本身必收敛（见习题 13.8.6）。故 $X$ 是完备的。
 
@@ -1276,7 +1276,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 尽管所有 compact set（紧致集）都必然是有界 closed set（闭集），但在这一空间中，并非所有有界 closed set（闭集）都是紧致的。我们这里的目的，是获得 $C[a,b]$ 的紧致子集的一个有用刻画。这一刻画涉及 $[a,b]$ 上一族函数可能具备也可能不具备的两个性质。就第一个性质来说，我们不妨追问：是什么刻画了 $C[a,b]$ 中的有界子集？因为每个 compact set（紧致集）也必然是有界的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.98：**</span>若区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 满足：存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$，则称 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界）。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;font-weight:bold;">定义 13.98：</span>若区间 $[a,b]$ 上的一族函数 $\mathcal{F}$ 满足：存在 $M > 0$，使得对所有 $x \in [a,b]$ 与所有 $f \in \mathcal{F}$ 都有 $|f(x)| \leq M$，则称 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > equicontinuous（等度连续）的核心是让一致性从单个函数扩展到整族函数：全体成员共享同一个 $\delta$。理解它为何不平凡，最好搭一条"依赖性梯子"。连续函数在一点的 $\delta$ 依赖三元组 $(x_0,\varepsilon,f)$：对每个点、每个精度、每个函数都要单独配一个 $\delta$。uniform continuity（一致连续）因为 $[a,b]$ 紧致（定理 5.48：紧区间上的连续函数必 uniform continuity（一致连续））去掉对 $x_0$ 的依赖：同一个 $\delta$ 对整个区间处处有效，但仍随函数而变。等度连续（equicontinuous）更进一步去掉对 $f$ 的依赖，让 $\delta$ 只由 $\varepsilon$ 决定、对族内所有 $f$ 同时成立。用 6.042J 的一阶逻辑量词顺序看，这条梯子就是"谁能先选 $\delta$"的问题：逐点连续是 $\forall f\,\forall x_0\,\forall\varepsilon\,\exists\delta$（$\delta$ 最后选，依赖前面全部变量）；一致连续（uniform continuity）把 $x_0$ 挪到 $\delta$ 后面，变成 $\forall f\,\forall\varepsilon\,\exists\delta\,\forall x_0$；等度连续（equicontinuous）再进一步变成 $\forall\varepsilon\,\exists\delta\,\forall f\,\forall x_0$。6.042J 教过，$\forall x\,\exists y$ 一般推不出 $\exists y\,\forall x$，量词交换不免费；紧致性（compactness）就是买下第一次交换的货币，而"全族共享 $\delta$"正是第二次交换的定义本身。
@@ -1292,17 +1292,17 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 这一概念刻画了 metric space（度量空间） $C[a,b]$ 中的有界子集。其证明直截了当，留给习题。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[lemma]</span> <span style="color:#c0392b;">**引理 13.99：**</span>设 $\mathcal{F}$ 是 $[a,b]$ 上一族连续函数。则 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界），当且仅当 $\mathcal{F}$ 是 metric space（度量空间） $C[a,b]$ 的有界子集。
+<span style="color:#2471a3;font-weight:bold;">[lemma]</span> <span style="color:#c0392b;font-weight:bold;">引理 13.99：</span>设 $\mathcal{F}$ 是 $[a,b]$ 上一族连续函数。则 $\mathcal{F}$ 在 $[a,b]$ 上 uniformly bounded（一致有界），当且仅当 $\mathcal{F}$ 是 metric space（度量空间） $C[a,b]$ 的有界子集。
 
 另一个相关的概念，涉及 $C[a,b]$ 中紧致子集内连续函数之连续性行为的一致性问题。设 $f \in C[a,b]$、$x_0 \in X$、$\varepsilon > 0$。则存在 $\delta > 0$，使得当 $|x - x_0| < \delta$ 时有 $|f(x) - f(x_0)| < \varepsilon$。数 $\delta$ 依赖于 $x_0$、$\varepsilon$ 与 $f$，或许应当写作 $\delta = \delta(x_0, \varepsilon, f)$。由于 $[a,b]$ 上任何连续函数也都是 uniform continuity（一致连续）的（uniformly continuous，定理 5.48），我们知道对于给定的 $\varepsilon$ 与 $f$，$\delta$ 可选取得与 $x_0$ 无关。若 $\mathcal{F} \subset C[a,b]$，且我们能把 $\delta$ 选取得同时与 $f \in \mathcal{F}$ 无关，则称 $\mathcal{F}$ 为 equicontinuous family（等度连续族）。这一概念归功于 Giulio Ascoli（1843–1896）。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;">**定义 13.100：**</span> 设 metric space（度量空间） $(X, d)$ 上有一族函数 $\mathcal{F}$。若对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$，则称 $\mathcal{F}$ 是 equicontinuous（等度连续的）。
+<span style="color:#2471a3;font-weight:bold;">[definition]</span> <span style="color:#00838f;font-weight:bold;">定义 13.100：</span> 设 metric space（度量空间） $(X, d)$ 上有一族函数 $\mathcal{F}$。若对每个 $\varepsilon > 0$ 存在 $\delta > 0$，使得只要 $x, y \in X$ 且 $d(x, y) < \delta$，就对所有 $f \in \mathcal{F}$ 成立 $|f(x) - f(y)| < \varepsilon$，则称 $\mathcal{F}$ 是 equicontinuous（等度连续的）。
 
 举个简单的例子：注意，凡满足 uniform Lipschitz condition（一致 Lipschitz 条件）的函数收集都是 equicontinuous（等度连续）的。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.607</span>
-<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b;">**例 13.101：**</span>设 $M > 0$，且
+<span style="color:#2471a3;font-weight:bold;">[example]</span> <span style="color:#c0392b;font-weight:bold;">例 13.101：</span>设 $M > 0$，且
 
 ```math
 \mathcal{F} = \{\, f : [a,b] \to \mathbb{R} : |f(x) - f(y)| \leq M|x - y| \ \ \text{对所有 } x, y \in [a,b] \,\} .
@@ -1318,7 +1318,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 我们接下来的主要定理通常同时归功于 Ascoli 与 Cesare Arzelà（1847–1912）。该定理如今运用 uniformly bounded（一致有界）与 equicontinuous（等度连续）这两个概念，获得了空间 $C[a,b]$ 中 compactness（紧致性）的一个刻画。
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.608</span>
-<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;">**定理 13.102（Arzelà-Ascoli 定理）**：</span>设 $K$ 是 metric space（度量空间） $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ uniformly bounded（一致有界）且 equicontinuous（等度连续）。
+<span style="color:#2471a3;font-weight:bold;">[theorem]</span> <span style="color:#c0392b;font-weight:bold;">定理 13.102（Arzelà-Ascoli 定理）</span>：设 $K$ 是 metric space（度量空间） $C[a,b]$ 的一个闭子集。则 $K$ 是紧致的，当且仅当 $K$ uniformly bounded（一致有界）且 equicontinuous（等度连续）。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > 这条定理回答在无穷维空间 $C[a,b]$ 里哪些集合是紧致的这一大问题，它最反直觉的一句是：在 $C[a,b]$ 中有界闭并不保证紧致（习题 13.12.44 想让你亲自撞一下这面墙），必须再加上 equicontinuous（等度连续）。撞墙的现成例子是 $C[0,1]$ 里的闭单位球 $\{f:\|f\|_\infty\le 1\}$：它显然有界且闭，但其中的序列 $f_n(x)=x^n$ 没有 uniform convergence（一致收敛）子列——它的逐点极限是 $x<1$ 处为 $0$、$x=1$ 处为 $1$ 的不连续函数，任何 uniform convergence（一致收敛）子列都必须以这个不连续函数为极限，而 $C[0,1]$ 里的元素都是连续函数，矛盾。这说明有限维的 Heine–Borel 经验（有界闭必紧致）在函数空间里失效了。
@@ -1333,7 +1333,7 @@ d(f, g) = \max_{x \in [a,b]} |f(x) - g(x)|
 
 ---
 
-<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;">**证明：**</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是 totally bounded（全有界的）。因此，我们只需证明：$K$ uniformly bounded（一致有界）且 equicontinuous（等度连续），当且仅当 $K$ totally bounded（全有界）。
+<span style="color:#2471a3;font-weight:bold;">[proof]</span> <span style="color:#c0392b;font-weight:bold;">证明：</span>首先注意到，由于 $K$ 被假定为我们已知之所处的完备空间的一个闭子集，$K$ 本身是完备的。由定理 13.97，$K$ 是紧致的当且仅当 $K$ 是 totally bounded（全有界的）。因此，我们只需证明：$K$ uniformly bounded（一致有界）且 equicontinuous（等度连续），当且仅当 $K$ totally bounded（全有界）。
 
 先假设 $K$ 在 $C[a,b]$ 中 totally bounded（全有界）。则 $K$ 在 $C[a,b]$ 中有界，因而是函数的一族 uniformly bounded（一致有界）族。我们来证明 $K$ 是 equicontinuous（等度连续）的。设 $\varepsilon > 0$，并令 $f_1, f_2, \ldots, f_n$ 为 $K$ 中的一个 $(\varepsilon/3)$-网（$(\varepsilon/3)$-net）。设 $f \in K$。存在 $j \leq n$，使得
 
@@ -1508,7 +1508,7 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 
 ![图 13.8](data:image/png;base64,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)
 
-<span style="color:#c0392b">**图 13.8（Figure 13.8）**</span> 集合 $W$ 及其在 $x$ 轴上的投影到 $[a,b]$，即 Theorem 13.103 证明中所用到的情形。
+<span style="color:#c0392b;font-weight:bold;">图 13.8（Figure 13.8）</span> 集合 $W$ 及其在 $x$ 轴上的投影到 $[a,b]$，即 Theorem 13.103 证明中所用到的情形。
 
 > <span style="color:#1e8449;font-weight:bold;">[note] Note（译者注）:</span>
 > Peano existence theorem（佩亚诺存在定理）是本小节的高潮之一：它把微分方程解的存在性从 Lipschitz condition（利普希茨条件）放宽到只要求 $f$ 连续，代价是失去唯一性。第一性原理地看，§13.11 的 contraction mapping（压缩映射）能同时给出存在与唯一，是因为 contraction map（压缩映射）自带一个小于 1 的收缩因子，让 Picard 迭代每走一步都把误差乘以这个因子，几何级数式地挤向唯一 fixed point（不动点）；这与 Strang 的 Jacobi 迭代收敛判据—— spectral radius（谱半径） $\rho(B)<1$——同源：收缩因子小于 1 是离散迭代收敛的充分条件， contraction map（压缩映射）只是把这套判据搬到 metric space（度量空间）中，把 norm（范数）压缩换成度量压缩。连续性只保证 $f$ 不跳跃，不保证两条解曲线彼此靠拢，所以存在与唯一在这里第一次分家。这值得当成一条思维模板：存在性问“至少有一个”，唯一性问“至多有一个”，它们是两条独立的问题线，不能默认打包处理。
@@ -1541,7 +1541,7 @@ y_n = y_{n-1} + f(x_{n-1},\,y_{n-1})(x_n-x_{n-1}).
 
 <span style="color:#2471a3;font-weight:bold;">[theorem]</span>
 
-<span style="color:#c0392b">**Theorem 13.103（Peano）**</span> 设 $f$ 在 $\mathbb{R}^2$ 的一个开子集 $D$ 上连续，且设 $(x_0,\,y_0)\in D$。则微分方程
+<span style="color:#c0392b;font-weight:bold;">Theorem 13.103（Peano）</span> 设 $f$ 在 $\mathbb{R}^2$ 的一个开子集 $D$ 上连续，且设 $(x_0,\,y_0)\in D$。则微分方程
 
 > <span style="color:#7f8c8d;">TBB §13.12, p.612</span>
 
