@@ -1,0 +1,3818 @@
+﻿1
+00:00:00,000 --> 00:00:01,877
+[SQUEAKING]
+
+2
+00:00:02,002 --> 00:00:04,338
+[RUSTLING]
+
+3
+00:00:04,463 --> 00:00:05,964
+[CLICKING]
+
+4
+00:00:09,760 --> 00:00:12,429
+PROFESSOR:
+So next, we will--
+
+5
+00:00:12,554 --> 00:00:18,518
+so we're switching away from metric
+spaces, and we talk about differentiation.
+
+6
+00:00:18,644 --> 00:00:25,651
+So if we have a function
+on R, say, and then
+
+7
+00:00:30,239 --> 00:00:37,246
+we say that x that f
+is differentiable at x0,
+
+8
+00:00:51,843 --> 00:00:58,850
+if the limit here f of dx minus
+f of x0, divided by x minus x0,
+
+9
+00:01:11,113 --> 00:01:16,451
+if this limit here
+exists as x goes to x0.
+
+10
+00:01:22,416 --> 00:01:25,294
+This quotient here is usually
+called the difference quotient.
+
+11
+00:01:32,342 --> 00:01:35,345
+And it's always, of course,
+when you form this difference
+
+12
+00:01:35,470 --> 00:01:38,682
+quotient, it's always
+assumed, obviously,
+
+13
+00:01:38,807 --> 00:01:44,646
+that x is not equal to x0 so that
+the denominator makes sense.
+
+14
+00:01:44,771 --> 00:01:49,318
+So if this limit here, as x
+goes to x0, if this exists,
+
+15
+00:01:49,443 --> 00:01:53,572
+then we say that the
+function f is differentiable at x0.
+
+16
+00:01:53,697 --> 00:01:59,036
+And the limit is called
+the derivative of f at x0.
+
+17
+00:01:59,161 --> 00:02:02,956
+And this is how
+it's denoted.
+
+18
+00:02:03,081 --> 00:02:10,088
+So now the simplest
+possible example of this
+
+19
+00:02:12,883 --> 00:02:19,806
+would be that suppose that you're
+looking at a function that is constant.
+
+20
+00:02:19,931 --> 00:02:26,938
+So f is equal to f
+for some constant C.
+
+21
+00:02:32,611 --> 00:02:35,614
+Then if you're looking
+at this difference quotient,
+
+22
+00:02:35,739 --> 00:02:42,704
+so f of dx minus f of x0 x minus
+x0, well, the value at any point is C--
+
+23
+00:02:45,999 --> 00:02:52,381
+so this is C minus C
+divided by x minus y, x0--
+
+24
+00:02:52,506 --> 00:02:56,259
+and so the denominator
+is 0, so this whole thing is 0.
+
+25
+00:02:56,385 --> 00:03:02,224
+And so of course, the limit-- this
+is 0 for each x and also each x0.
+
+26
+00:03:02,349 --> 00:03:05,352
+So in particular, of
+course, the limit here exists.
+
+27
+00:03:05,477 --> 00:03:09,189
+So the limit here of
+the difference quotient
+
+28
+00:03:09,314 --> 00:03:16,279
+exists, and it's equal to 0
+because it's 0 for all x for a given x0.
+
+29
+00:03:24,913 --> 00:03:28,458
+So that would be the
+simplest possible example.
+
+30
+00:03:28,583 --> 00:03:32,129
+The second
+simplest example.
+
+31
+00:03:32,254 --> 00:03:36,925
+Second most simple example would be
+that you're looking at a linear function.
+
+32
+00:03:37,050 --> 00:03:42,556
+So let's say that f
+of x is equal to x.
+
+33
+00:03:42,681 --> 00:03:47,769
+In this case, the
+difference quotient here--
+
+34
+00:03:52,816 --> 00:03:55,694
+well, this
+here is x.
+
+35
+00:03:55,819 --> 00:03:57,362
+This here is x0.
+
+36
+00:04:00,490 --> 00:04:03,660
+So this here is
+for each x and x0.
+
+37
+00:04:03,785 --> 00:04:04,911
+This is 1.
+
+38
+00:04:05,036 --> 00:04:08,039
+So the limit of course,
+in this case, also exists.
+
+39
+00:04:13,295 --> 00:04:17,591
+The limit here exists,
+and it's equal to 1.
+
+40
+00:04:22,762 --> 00:04:29,769
+And so in this case, f is
+differentiable at all points.
+
+41
+00:04:35,150 --> 00:04:39,362
+And the derivative at
+all points is equal to 0.
+
+42
+00:04:39,488 --> 00:04:43,283
+In this case, f here
+is also differentiable.
+
+43
+00:04:48,413 --> 00:04:52,667
+And the derivative at
+all points is equal to 1.
+
+44
+00:04:55,629 --> 00:04:59,549
+So now, in general, how
+do we compute the-- so
+
+45
+00:04:59,674 --> 00:05:02,344
+how do we compute the
+derivative of a function?
+
+46
+00:05:10,477 --> 00:05:17,484
+How do we compute
+the derivative?
+
+47
+00:05:26,409 --> 00:05:30,413
+And for that, there
+are some basic laws--
+
+48
+00:05:30,539 --> 00:05:31,706
+how to compute it.
+
+49
+00:05:31,831 --> 00:05:33,291
+So there's
+these laws--
+
+50
+00:05:38,255 --> 00:05:45,262
+the sum rule, what's
+usually called the Leibniz rule,
+
+51
+00:05:51,476 --> 00:05:58,483
+the quotient rule, and
+then also the chain rule.
+
+52
+00:06:09,828 --> 00:06:16,793
+Now let me look at
+the first three rules first.
+
+53
+00:06:17,877 --> 00:06:24,884
+So I have two
+functions, f and g.
+
+54
+00:06:26,636 --> 00:06:29,097
+They are defined,
+say, on R, but it
+
+55
+00:06:29,222 --> 00:06:36,229
+could have been a subset of R. And I'm
+assuming that they are both and both--
+
+56
+00:06:42,777 --> 00:06:44,195
+actually, we'll
+need one.
+
+57
+00:06:44,321 --> 00:06:51,328
+So both f and g are
+differentiable at x0.
+
+58
+00:07:02,422 --> 00:07:04,549
+Then we have
+the following.
+
+59
+00:07:04,674 --> 00:07:05,967
+So we have the
+following lemma.
+
+60
+00:07:26,029 --> 00:07:28,114
+One is we
+have that--
+
+61
+00:07:28,239 --> 00:07:30,617
+so 1, and this is
+really the sum rule.
+
+62
+00:07:36,164 --> 00:07:39,376
+We have that the
+sum here f plus g--
+
+63
+00:07:39,501 --> 00:07:45,590
+so the sum of these two functions,
+this is the function that is just in x.
+
+64
+00:07:45,715 --> 00:07:50,470
+It's just the sum of f
+of x and g of x We have
+
+65
+00:07:50,595 --> 00:07:57,602
+that this function here, f
+plus g, is differentiable at x0.
+
+66
+00:08:04,651 --> 00:08:11,783
+And the derivative, f plus
+g, the derivative of this at x0
+
+67
+00:08:11,908 --> 00:08:14,160
+is just the sum
+of the derivative.
+
+68
+00:08:27,590 --> 00:08:31,594
+Let me prove this
+one here, by the way.
+
+69
+00:08:35,640 --> 00:08:36,683
+So let's
+prove this.
+
+70
+00:08:42,188 --> 00:08:44,023
+So we have
+the sum--
+
+71
+00:08:44,149 --> 00:08:49,571
+so we are going to look at--
+so we formed the difference
+
+72
+00:08:49,696 --> 00:08:56,703
+quotient, so f plus g at x
+minus f plus g at x0 x minus x0.
+
+73
+00:09:13,052 --> 00:09:14,637
+So now
+what is this?
+
+74
+00:09:14,763 --> 00:09:21,770
+So this is just f of x plus g
+of x minus and then f of x0
+
+75
+00:09:27,025 --> 00:09:34,032
+plus g of x0, and then
+divided by x minus x0.
+
+76
+00:09:35,366 --> 00:09:38,828
+And so then you can
+split this up into two.
+
+77
+00:09:38,953 --> 00:09:42,916
+You can write this
+difference quotient as if you
+
+78
+00:09:43,041 --> 00:09:47,253
+split it up if you collect
+the f's in the numerator.
+
+79
+00:09:47,378 --> 00:09:49,339
+So I just
+collect the f's.
+
+80
+00:09:53,176 --> 00:09:57,180
+And then, afterwards, I collect
+and I put it on two different
+
+81
+00:09:57,305 --> 00:10:02,519
+fractions, separate them
+out, and then I collect the g's.
+
+82
+00:10:13,112 --> 00:10:17,992
+And now you see that
+because f is differentiable at x0,
+
+83
+00:10:18,117 --> 00:10:23,623
+this thing here, as x goes to
+x0, this here goes to f prime.
+
+84
+00:10:23,748 --> 00:10:28,253
+So this here goes
+to f prime of x0.
+
+85
+00:10:28,378 --> 00:10:30,755
+This is what this
+difference quotient here.
+
+86
+00:10:30,880 --> 00:10:34,843
+And this difference
+quotient goes to g prime of 0.
+
+87
+00:10:34,968 --> 00:10:38,263
+So you have that
+indeed, it does converge.
+
+88
+00:10:38,388 --> 00:10:40,849
+And this is what
+it converges to.
+
+89
+00:10:40,974 --> 00:10:44,227
+And so this proves that the
+sum of these two functions
+
+90
+00:10:44,352 --> 00:10:48,857
+is also differentiable, and their
+derivative is the sum of the derivative.
+
+91
+00:10:48,982 --> 00:10:52,360
+The next thing we will
+prove is Leibniz rule.
+
+92
+00:10:52,485 --> 00:10:59,325
+But before that, I need to
+step back and I want to--
+
+93
+00:10:59,450 --> 00:11:04,664
+so maybe I'll just state it and then
+we'll go back and we need something.
+
+94
+00:11:04,789 --> 00:11:06,708
+The next is what's
+called Leibniz rule.
+
+95
+00:11:11,462 --> 00:11:14,007
+So you could also
+call it a product rule,
+
+96
+00:11:14,132 --> 00:11:18,219
+but it's really quite generally
+called the Leibniz rule.
+
+97
+00:11:18,344 --> 00:11:23,057
+And so this is when you're looking
+at the products of these functions.
+
+98
+00:11:23,182 --> 00:11:28,354
+So the product
+function is a function
+
+99
+00:11:28,479 --> 00:11:33,776
+in x that is just the
+product of f of x and g of x.
+
+100
+00:11:41,659 --> 00:11:48,666
+And Leibniz rule says the following, that if f
+and g are differentiable at x0, then the product
+
+101
+00:11:54,589 --> 00:12:01,596
+of these two function here is also differentiable
+at x0, and the derivative of the product
+
+102
+00:12:06,768 --> 00:12:11,522
+is the derivative of the
+first function at x0 times
+
+103
+00:12:11,648 --> 00:12:18,655
+the value of the second function at
+x0 plus the symmetric thing in f and g,
+
+104
+00:12:20,615 --> 00:12:28,373
+which is the value of f at x0
+times the derivative of g at x0.
+
+105
+00:12:28,498 --> 00:12:31,584
+So the product is
+differentiable at x0 also.
+
+106
+00:12:31,709 --> 00:12:33,836
+And this is what
+the derivative is.
+
+107
+00:12:33,962 --> 00:12:36,839
+And in the notes, I just
+copied a little bit of thing
+
+108
+00:12:36,965 --> 00:12:41,803
+just for fun from Wikipedia about Leibniz
+that was kind of an interesting figure
+
+109
+00:12:41,928 --> 00:12:46,808
+and played an important
+role a long time ago.
+
+110
+00:12:46,933 --> 00:12:50,728
+So before I want to
+prove this, let me step back
+
+111
+00:12:50,853 --> 00:12:57,860
+and let me make an observation about what
+it means to be differentiable at a point.
+
+112
+00:13:04,283 --> 00:13:07,078
+So this is the
+next lemma.
+
+113
+00:13:12,542 --> 00:13:19,549
+So you have a function f on R
+into R. And you assume that f--
+
+114
+00:13:25,513 --> 00:13:32,520
+so if f here is
+differentiable at x0,
+
+115
+00:13:38,901 --> 00:13:45,908
+then I claim that then f
+here is also continuous at x0.
+
+116
+00:13:55,585 --> 00:14:01,507
+So in other words, being differentiable
+is stronger than being continuous.
+
+117
+00:14:01,632 --> 00:14:03,968
+In a minute, we will see
+an example of something
+
+118
+00:14:04,093 --> 00:14:07,096
+that's continuous
+but not differentiable.
+
+119
+00:14:07,221 --> 00:14:12,435
+And so now let's
+try to prove that.
+
+120
+00:14:25,490 --> 00:14:27,658
+So I'm assuming
+that it's differentiable.
+
+121
+00:14:27,784 --> 00:14:34,791
+So this means that this
+difference quotient here has a limit.
+
+122
+00:14:38,211 --> 00:14:44,592
+And that limit is the
+derivative as x goes to x0.
+
+123
+00:14:44,717 --> 00:14:51,724
+So this means that there
+exists a delta greater than 0 such
+
+124
+00:14:59,732 --> 00:15:06,739
+that if x here minus
+x0 is less than delta y--
+
+125
+00:15:11,911 --> 00:15:17,250
+of course, I'm assuming
+that it's not equal to 0.
+
+126
+00:15:17,375 --> 00:15:22,797
+If it is less than, the
+difference between x and x0
+
+127
+00:15:22,922 --> 00:15:26,008
+is less than delta,
+then this difference
+
+128
+00:15:26,134 --> 00:15:33,141
+quotient here, then f
+of dx minus f of x here x
+
+129
+00:15:36,060 --> 00:15:43,067
+minus x minus x0 minus f prime of x0--
+this thing here have to be less than 1.
+
+130
+00:15:47,029 --> 00:15:52,493
+I mean, this is just using that
+this limit exists, and I'm using--
+
+131
+00:15:52,618 --> 00:15:55,163
+in place of
+epsilon I'm using 1.
+
+132
+00:16:06,340 --> 00:16:13,723
+Now so this means just multiplying
+over and multiplying over.
+
+133
+00:16:13,848 --> 00:16:20,855
+You get that f of x minus f of x minus
+0 minus f prime of x0, this thing here--
+
+134
+00:16:33,659 --> 00:16:40,666
+and I'm multiplying both sides, so
+multiply both sides by x minus x0.
+
+135
+00:16:51,886 --> 00:16:53,679
+This is a
+positive thing.
+
+136
+00:16:53,804 --> 00:17:01,395
+So multiplying both things by that,
+so then I get this thing here, x minus x0.
+
+137
+00:17:01,520 --> 00:17:06,859
+And then I get less or less
+strictly less than x minus x0
+
+138
+00:17:06,984 --> 00:17:11,656
+because this is strictly positive
+because x is not equal to x0.
+
+139
+00:17:11,781 --> 00:17:13,366
+So I have that.
+
+140
+00:17:13,491 --> 00:17:18,412
+And so I get that--
+so now I just split it up
+
+141
+00:17:18,537 --> 00:17:25,544
+so I have that f of dx minus
+f of x0 is now less than x
+
+142
+00:17:30,633 --> 00:17:37,640
+minus x0 plus f prime of x
+minus 0 times x minus x0.
+
+143
+00:17:45,147 --> 00:17:47,692
+I mean, this is just
+the triangle inequality
+
+144
+00:17:47,817 --> 00:17:54,782
+that we've used many
+times, just depend on R.
+
+145
+00:17:54,907 --> 00:18:00,079
+And so now you
+see that if you now--
+
+146
+00:18:05,793 --> 00:18:09,964
+and this here, of course,
+I can also write like this.
+
+147
+00:18:12,508 --> 00:18:14,760
+I can just factor
+this out, and I
+
+148
+00:18:14,885 --> 00:18:21,475
+can write it as 1 plus f
+prime of x0 norm, like this.
+
+149
+00:18:21,600 --> 00:18:22,560
+That's fine.
+
+150
+00:18:22,685 --> 00:18:25,646
+And so now if I
+want this thing here--
+
+151
+00:18:25,771 --> 00:18:32,403
+so now you want to prove
+that f is continuous at x0.
+
+152
+00:18:32,528 --> 00:18:36,490
+So you want this here to be
+less than some given epsilon.
+
+153
+00:18:36,615 --> 00:18:43,622
+So given epsilon greater than 0,
+you let delta 1 be the minimum of--
+
+154
+00:18:54,925 --> 00:18:59,597
+if you set delta 1 to be
+the minimum of the delta
+
+155
+00:18:59,722 --> 00:19:03,934
+that I already chose, so
+then I have this inequality,
+
+156
+00:19:04,060 --> 00:19:11,067
+and then epsilon over
+1 plus f prime of x0.
+
+157
+00:19:17,114 --> 00:19:24,121
+So if I choose delta like this,
+then I have this inequality.
+
+158
+00:19:28,417 --> 00:19:30,503
+I fill in that.
+
+159
+00:19:30,628 --> 00:19:38,302
+So now I'm assuming that this
+thing here is less than delta 1.
+
+160
+00:19:38,427 --> 00:19:42,348
+So again, I have this inequality
+because it's less than delta.
+
+161
+00:19:42,473 --> 00:19:49,021
+So then when I fill in
+here delta 1 for this,
+
+162
+00:19:49,146 --> 00:19:56,237
+then I see that this thing here
+times this is less than epsilon.
+
+163
+00:19:56,362 --> 00:20:03,369
+You see this holds when x
+minus x0 is less than delta 1.
+
+164
+00:20:09,041 --> 00:20:13,546
+Again, because if it's less
+than delta 1, it's less than delta,
+
+165
+00:20:13,671 --> 00:20:15,381
+so I have this
+inequality.
+
+166
+00:20:15,506 --> 00:20:21,846
+And then I can use that delta
+1 since this is less than this.
+
+167
+00:20:21,971 --> 00:20:24,306
+And then I get
+this inequality.
+
+168
+00:20:28,811 --> 00:20:31,730
+So this is really what
+we want to prove.
+
+169
+00:20:31,856 --> 00:20:36,193
+We want to prove that if it's
+differentiable, then it's also continuous.
+
+170
+00:20:36,318 --> 00:20:39,321
+And the continuity
+here, I proved it
+
+171
+00:20:39,447 --> 00:20:44,577
+with epsilon and delta
+that really should prove it.
+
+172
+00:20:48,080 --> 00:20:50,207
+Now let's look at
+some examples.
+
+173
+00:20:50,332 --> 00:20:56,922
+So this means that if a function is
+differentiable, then it's continuous.
+
+174
+00:21:01,844 --> 00:21:07,183
+Let me give you an example
+of a function that is --
+
+175
+00:21:07,308 --> 00:21:12,563
+so let me give you
+three examples.
+
+176
+00:21:12,688 --> 00:21:17,902
+The first example is
+maybe the simplest one.
+
+177
+00:21:18,027 --> 00:21:24,325
+So this is the function f of x that
+is equal to the absolute value of x.
+
+178
+00:21:24,450 --> 00:21:30,831
+So f here is
+defined on R into R.
+
+179
+00:21:30,956 --> 00:21:33,584
+And it's just the
+absolute value.
+
+180
+00:21:33,709 --> 00:21:39,006
+And so the absolute value
+here we've seen before.
+
+181
+00:21:39,131 --> 00:21:42,134
+So f here is
+continuous.
+
+182
+00:21:46,639 --> 00:21:52,061
+It's continuous at all points,
+in particular, of course, at 0.
+
+183
+00:21:52,186 --> 00:21:55,231
+But if you now form
+the difference quotient.
+
+184
+00:21:55,356 --> 00:21:58,734
+Suppose that x
+here is bigger than 0.
+
+185
+00:21:58,859 --> 00:22:01,570
+And now look at the
+difference quotient.
+
+186
+00:22:01,695 --> 00:22:03,239
+So the difference
+quotient--
+
+187
+00:22:09,703 --> 00:22:16,710
+quotient at x0 equal to 0 if you're
+looking at that difference quotient.
+
+188
+00:22:21,674 --> 00:22:24,218
+And you first look
+at where x is positive.
+
+189
+00:22:24,343 --> 00:22:30,599
+If x is positive, then
+f of x minus f of 0--
+
+190
+00:22:30,724 --> 00:22:33,310
+x minus 0, this
+difference quotient here.
+
+191
+00:22:33,435 --> 00:22:37,439
+If x is positive, then
+this thing here is just x.
+
+192
+00:22:37,565 --> 00:22:41,819
+So this is x minus
+0, x minus 0.
+
+193
+00:22:41,944 --> 00:22:44,655
+So this here is 1.
+
+194
+00:22:44,780 --> 00:22:46,407
+This difference
+quotient is 1.
+
+195
+00:22:46,532 --> 00:22:48,659
+This is when
+x is positive.
+
+196
+00:22:48,784 --> 00:22:55,124
+When x is negative,
+then f of x--
+
+197
+00:22:55,249 --> 00:23:01,589
+if x is negative, then the
+absolute value is minus x.
+
+198
+00:23:01,714 --> 00:23:08,721
+So the difference quotient
+here f of x minus f of 0, which
+
+199
+00:23:09,972 --> 00:23:16,937
+is 0, x minus 0-- this here
+is just minus x divided by x.
+
+200
+00:23:17,980 --> 00:23:20,774
+But this thing
+here is minus 1.
+
+201
+00:23:20,899 --> 00:23:27,906
+So if you're looking at
+the difference quotient that
+
+202
+00:23:29,742 --> 00:23:33,037
+comes from looking
+at the derivative is 0,
+
+203
+00:23:33,162 --> 00:23:40,794
+then when you approach 0 from the
+right, then the difference quotient is 1.
+
+204
+00:23:40,919 --> 00:23:44,632
+When you approach
+it from the--
+
+205
+00:23:44,757 --> 00:23:49,219
+and when you approach it from the left,
+then the difference quotient is minus 1.
+
+206
+00:23:49,345 --> 00:23:51,555
+So it doesn't
+have a limit.
+
+207
+00:23:51,680 --> 00:23:54,141
+It has a limit from
+the right from the left,
+
+208
+00:23:54,266 --> 00:23:58,979
+but it doesn't have a limit if you
+don't restrict where it's coming from.
+
+209
+00:23:59,104 --> 00:24:03,734
+So this function here
+is not differentiable.
+
+210
+00:24:03,859 --> 00:24:05,444
+Yeah?
+
+211
+00:24:05,569 --> 00:24:08,072
+AUDIENCE: Can you
+define what it means
+
+212
+00:24:08,197 --> 00:24:11,116
+when they have a
+function of x [INAUDIBLE]?
+
+213
+00:24:22,503 --> 00:24:24,713
+PROFESSOR: So we did
+this earlier in the class.
+
+214
+00:24:28,258 --> 00:24:34,473
+So that's the
+difference quotient here
+
+215
+00:24:34,598 --> 00:24:41,605
+that this thing here is
+converging to some number, say a.
+
+216
+00:24:47,319 --> 00:24:53,701
+This here means that for
+all epsilon greater than 0,
+
+217
+00:24:53,826 --> 00:25:00,791
+there exists a delta greater
+than 0 such that if x minus x0
+
+218
+00:25:04,294 --> 00:25:11,260
+is less than delta and, again, x is
+assumed to be different from x0.
+
+219
+00:25:12,803 --> 00:25:16,932
+If you have that, then
+this difference quotient
+
+220
+00:25:17,057 --> 00:25:24,064
+here minus this a is supposed
+to be less than epsilon.
+
+221
+00:25:31,280 --> 00:25:32,948
+And that's this.
+
+222
+00:25:37,619 --> 00:25:40,622
+And so you see,
+again, in this example
+
+223
+00:25:40,748 --> 00:25:46,253
+that we just looked at, where in
+the example that we just looked at--
+
+224
+00:25:49,423 --> 00:25:53,886
+so in the example
+where f of x was
+
+225
+00:25:54,011 --> 00:26:00,225
+equal to the absolute value of
+x, then if you were graphing it,
+
+226
+00:26:00,350 --> 00:26:04,062
+then this
+looks like this.
+
+227
+00:26:04,188 --> 00:26:07,483
+And we saw that the
+difference quotient
+
+228
+00:26:07,608 --> 00:26:11,236
+when you approach it over
+here, the difference quotient was 1.
+
+229
+00:26:11,361 --> 00:26:15,491
+When you approach it over here,
+the difference quotient is minus 1.
+
+230
+00:26:15,616 --> 00:26:20,954
+So if you take a tiny
+little interval around 0,
+
+231
+00:26:21,079 --> 00:26:27,628
+then the difference quotient
+could be either minus 1 or 1.
+
+232
+00:26:27,753 --> 00:26:31,423
+But however small you
+make this little interval,
+
+233
+00:26:31,548 --> 00:26:35,928
+it's not like that it converges
+to some number because it has--
+
+234
+00:26:36,053 --> 00:26:37,471
+it is both.
+
+235
+00:26:37,596 --> 00:26:42,059
+There are both cases where it's
+1 and cases where it's minus 1.
+
+236
+00:26:44,728 --> 00:26:48,148
+So that's like
+the first example.
+
+237
+00:26:48,273 --> 00:26:52,694
+And again, you know of a
+function that is continuous,
+
+238
+00:26:52,820 --> 00:26:56,490
+but it's not
+differentiable at 0.
+
+239
+00:26:56,615 --> 00:27:00,327
+In this case,
+it was a 0.
+
+240
+00:27:00,452 --> 00:27:03,038
+And maybe a little bit
+more interesting example,
+
+241
+00:27:03,163 --> 00:27:08,126
+along the same
+line, is the following.
+
+242
+00:27:30,899 --> 00:27:35,821
+So this is, again, a
+function on R into R,
+
+243
+00:27:35,946 --> 00:27:42,119
+and I set f of x equal to
+x times sine of 1 over x.
+
+244
+00:27:42,244 --> 00:27:45,372
+This here is not
+really defined at 0.
+
+245
+00:27:45,497 --> 00:27:47,708
+So I need to
+define it also at 0.
+
+246
+00:27:47,833 --> 00:27:54,423
+So when x is equal to 0,
+then I just set it equal to 0.
+
+247
+00:27:54,548 --> 00:28:01,555
+And otherwise, I set it equal
+to x times sine of 1 over x.
+
+248
+00:28:02,848 --> 00:28:07,477
+And so the thing is that this
+function here, so f here, is continuous.
+
+249
+00:28:12,524 --> 00:28:18,030
+In particular, it's
+continuous at 0.
+
+250
+00:28:18,155 --> 00:28:23,702
+It's actually continuous everywhere,
+but I'm mostly interested in it at 0.
+
+251
+00:28:23,827 --> 00:28:25,370
+The graph of this--
+
+252
+00:28:25,495 --> 00:28:32,461
+so remember that sine
+function looks like this, That at 0,
+
+253
+00:28:35,714 --> 00:28:41,720
+at pi, at 2 pi, at
+3 pi, and so on.
+
+254
+00:28:41,845 --> 00:28:45,057
+And all of these--
+
+255
+00:28:45,182 --> 00:28:49,728
+or at all integer multiples,
+also, for the negative ones,
+
+256
+00:28:49,853 --> 00:28:56,777
+at all integer multiple of
+pi, sine function vanishes.
+
+257
+00:28:56,902 --> 00:29:04,409
+And in between here, it is at pi over
+2, it achieves its maximum, which is 1.
+
+258
+00:29:04,534 --> 00:29:08,705
+And so the function
+looks like this.
+
+259
+00:29:08,830 --> 00:29:09,831
+So this here is 1.
+
+260
+00:29:13,710 --> 00:29:17,089
+That's how a sine
+function looks like.
+
+261
+00:29:17,214 --> 00:29:20,175
+And so now if you're
+looking at sine of 1
+
+262
+00:29:20,300 --> 00:29:25,847
+over x, that's going to be a
+function as you're going down.
+
+263
+00:29:25,973 --> 00:29:28,850
+So if you're looking at
+this-- here's a sine of x.
+
+264
+00:29:28,976 --> 00:29:36,483
+But if you're looking at sine of 1 over x,
+as x goes to 0, this becomes very large.
+
+265
+00:29:36,608 --> 00:29:39,361
+So this means that
+as you're going to 0,
+
+266
+00:29:39,486 --> 00:29:45,659
+it goes very rapidly
+through these periods, where
+
+267
+00:29:45,784 --> 00:29:48,495
+it oscillates between
+negative 1 and 1.
+
+268
+00:29:48,620 --> 00:29:50,789
+So the value
+here is minus 1.
+
+269
+00:29:53,333 --> 00:30:00,340
+And so it will look like this
+that it will again fluctuate.
+
+270
+00:30:04,928 --> 00:30:10,267
+It will fluctuate, but it will
+fluctuate much more rapidly.
+
+271
+00:30:10,392 --> 00:30:14,187
+So if this here,
+say, was 1 over pi.
+
+272
+00:30:17,357 --> 00:30:24,364
+And 1 over pi is the same
+as pi, there, it would be 0.
+
+273
+00:30:24,489 --> 00:30:26,742
+And it would
+like fluctuate.
+
+274
+00:30:30,495 --> 00:30:33,707
+So it will look like something
+like this, but it will fluctuate.
+
+275
+00:30:36,334 --> 00:30:43,216
+And then, as you're going
+away, it will fluctuate less often.
+
+276
+00:30:43,341 --> 00:30:50,348
+So as you're going down
+towards 0, it will fluctuate a lot.
+
+277
+00:30:50,474 --> 00:30:54,394
+Because sine always is
+between minus 1 and 1,
+
+278
+00:30:54,519 --> 00:30:58,523
+the value here will always
+be between minus 1 and 1.
+
+279
+00:30:58,648 --> 00:31:04,196
+But as you're going towards 0
+from the right or from the left,
+
+280
+00:31:04,321 --> 00:31:07,407
+it's going to fluctuate
+more and more.
+
+281
+00:31:07,532 --> 00:31:10,911
+As you're going away from
+0, it's fluctuating less and less.
+
+282
+00:31:14,581 --> 00:31:17,501
+So this is the function
+I'm interested in.
+
+283
+00:31:17,626 --> 00:31:24,633
+But when you multiply
+through by x, then you see,
+
+284
+00:31:27,969 --> 00:31:30,931
+when you multiply
+through by x, it's fluctuating,
+
+285
+00:31:31,056 --> 00:31:34,267
+but it's always fluctuating
+between minus 1 and 1.
+
+286
+00:31:34,392 --> 00:31:41,066
+If you multiply it by x,
+then as you're going to 0,
+
+287
+00:31:41,191 --> 00:31:48,115
+this here will squeeze down,
+and the fluctuation will be 0 at 0.
+
+288
+00:31:48,240 --> 00:31:54,955
+So it's easy to see that this function
+here-- so is indeed continuous.
+
+289
+00:31:55,080 --> 00:31:57,249
+But let's look at the
+difference quotient.
+
+290
+00:31:57,374 --> 00:31:59,167
+So the difference
+quotient--
+
+291
+00:32:08,301 --> 00:32:11,972
+so if we look at the difference
+quotient, so we're looking at--
+
+292
+00:32:12,097 --> 00:32:15,058
+and we just look at the
+difference quotient at 0.
+
+293
+00:32:15,183 --> 00:32:19,354
+So this is the
+difference quotient.
+
+294
+00:32:19,479 --> 00:32:23,525
+And so it's x
+sine 1 over x.
+
+295
+00:32:23,650 --> 00:32:26,611
+The value at 0 by
+definition was 0.
+
+296
+00:32:30,365 --> 00:32:34,119
+And so you see
+that now this here,
+
+297
+00:32:34,244 --> 00:32:39,875
+this here becomes just x
+sine 1 over x divided by x.
+
+298
+00:32:40,000 --> 00:32:42,586
+And so you see that
+this here cancel with that.
+
+299
+00:32:42,711 --> 00:32:45,839
+So you just get
+sine 1 over x.
+
+300
+00:32:45,964 --> 00:32:48,884
+And so you see that
+now, as x goes to--
+
+301
+00:32:49,009 --> 00:32:53,763
+so when x here goes
+to 0, this here fluctuates.
+
+302
+00:32:53,889 --> 00:33:00,854
+This here fluctuates
+between minus 1 and 1.
+
+303
+00:33:07,611 --> 00:33:11,448
+But it doesn't have a limit because
+it's fluctuating wider and wider.
+
+304
+00:33:11,573 --> 00:33:15,994
+So this is an
+example again--
+
+305
+00:33:16,119 --> 00:33:21,666
+this is another example of a
+function that is continuous at 0
+
+306
+00:33:21,791 --> 00:33:23,210
+but not
+differentiable at 0.
+
+307
+00:33:23,335 --> 00:33:25,128
+It's actually much
+worse than the previous.
+
+308
+00:33:30,884 --> 00:33:37,182
+The previous example that was--
+this example is much more tame.
+
+309
+00:33:37,307 --> 00:33:39,684
+It is not
+differentiable at 0.
+
+310
+00:33:39,809 --> 00:33:44,356
+But if you were to restrict
+to just positive things,
+
+311
+00:33:44,481 --> 00:33:47,275
+then it would
+be differentiable.
+
+312
+00:33:47,400 --> 00:33:52,906
+You can also define derivative-- so,
+in general, when we define derivative,
+
+313
+00:33:53,031 --> 00:33:57,827
+we let it be defined in a neighborhood
+of that point, so on either side.
+
+314
+00:33:57,953 --> 00:34:00,163
+But if you were
+considering where you were,
+
+315
+00:34:00,288 --> 00:34:04,334
+allowing the function just
+to be defined at this point
+
+316
+00:34:04,459 --> 00:34:07,504
+and then to the
+right, say, or to the left,
+
+317
+00:34:07,629 --> 00:34:10,548
+then this function
+would be differentiable.
+
+318
+00:34:10,674 --> 00:34:15,512
+But in this example
+here, it doesn't
+
+319
+00:34:15,637 --> 00:34:19,724
+matter if you restrict the interval
+to just to the right or to the left.
+
+320
+00:34:19,849 --> 00:34:21,142
+It's still not
+differentiable.
+
+321
+00:34:21,268 --> 00:34:26,856
+So this says something
+about this example, something
+
+322
+00:34:26,982 --> 00:34:33,989
+about that it fluctuates wildly and that
+is causing it not to be differentiable.
+
+323
+00:34:35,907 --> 00:34:39,995
+Again, if you
+defined it--
+
+324
+00:34:40,120 --> 00:34:43,456
+if you didn't have this
+kind of-- the x here
+
+325
+00:34:43,581 --> 00:34:48,920
+is serving as some of-- it's
+dampening how much it's fluctuating.
+
+326
+00:34:49,045 --> 00:34:54,217
+So if there wasn't an x here,
+then this function wouldn't-- it
+
+327
+00:34:54,342 --> 00:34:59,264
+would just fluctuate, and it
+wouldn't even be continuous at x0.
+
+328
+00:34:59,389 --> 00:35:03,226
+But once I put this x on,
+then it becomes continuous.
+
+329
+00:35:03,351 --> 00:35:07,772
+If I put another
+x, so if I'm looking
+
+330
+00:35:07,897 --> 00:35:14,904
+at f of x equal to x
+squared times sine 1 over x.
+
+331
+00:35:16,531 --> 00:35:17,949
+Suppose I'm looking
+at this function.
+
+332
+00:35:18,074 --> 00:35:23,121
+So now I have dampened
+the fluctuation even more.
+
+333
+00:35:23,246 --> 00:35:26,541
+And so if I came looking
+at the difference quotient--
+
+334
+00:35:26,666 --> 00:35:29,586
+so I'm looking
+at this function.
+
+335
+00:35:29,711 --> 00:35:31,087
+I should be
+more careful.
+
+336
+00:35:31,212 --> 00:35:36,468
+So again, at 0, I need
+to define it separately.
+
+337
+00:35:36,593 --> 00:35:43,141
+So I define a function
+that is 0 at x equal to 0.
+
+338
+00:35:43,266 --> 00:35:49,898
+And then it is x squared
+times sine 1 over x otherwise.
+
+339
+00:35:53,985 --> 00:35:55,904
+If I'm looking at
+this function, then I
+
+340
+00:35:56,029 --> 00:36:03,370
+claim that this function is,
+in fact, differentiable at x at 0.
+
+341
+00:36:03,495 --> 00:36:06,706
+And so let's
+look at that.
+
+342
+00:36:06,831 --> 00:36:11,211
+So again, I'm looking at
+the difference quotient.
+
+343
+00:36:11,336 --> 00:36:13,963
+And the
+value at 0 is 0.
+
+344
+00:36:14,089 --> 00:36:15,215
+So I have this.
+
+345
+00:36:18,134 --> 00:36:24,933
+And so this here is now
+just x squared sine 1 over x.
+
+346
+00:36:25,058 --> 00:36:26,893
+This thing
+here is then x.
+
+347
+00:36:27,018 --> 00:36:31,606
+And so you see that this
+difference quotient is just this.
+
+348
+00:36:31,731 --> 00:36:38,488
+But this here does
+converge to 0 as x goes to 0.
+
+349
+00:36:38,613 --> 00:36:41,533
+So this function is
+actually differentiable.
+
+350
+00:36:41,658 --> 00:36:47,956
+It's fluctuates, but it's more
+mild the way it fluctuates.
+
+351
+00:36:48,081 --> 00:36:54,003
+Now let me get
+back to the rules.
+
+352
+00:36:54,129 --> 00:36:59,426
+So we proved one rule
+that was this sum rule.
+
+353
+00:37:03,096 --> 00:37:05,348
+Then the second
+rule we're interested in
+
+354
+00:37:05,473 --> 00:37:07,934
+is when we're looking
+at the Leibniz rule.
+
+355
+00:37:08,059 --> 00:37:11,062
+So we're looking at the
+product of these two functions.
+
+356
+00:37:11,187 --> 00:37:17,402
+And each function is assumed
+to be differentiable at x0.
+
+357
+00:37:17,527 --> 00:37:24,117
+And then we claim that the product
+function is also differentiable at x0.
+
+358
+00:37:24,242 --> 00:37:28,580
+And this is the formula
+for the derivative.
+
+359
+00:37:28,705 --> 00:37:32,625
+To prove this one
+here, I need these facts
+
+360
+00:37:32,750 --> 00:37:36,337
+that we have now proved
+that if it is differentiable,
+
+361
+00:37:36,463 --> 00:37:39,257
+then it's also
+continuous at that point.
+
+362
+00:37:39,382 --> 00:37:41,676
+So I'm going
+to use that fact.
+
+363
+00:37:51,394 --> 00:37:58,401
+So this is proof
+of Leibniz rule.
+
+364
+00:38:07,994 --> 00:38:10,914
+So we have these
+two functions.
+
+365
+00:38:11,039 --> 00:38:13,416
+We're looking
+at f of x.
+
+366
+00:38:13,541 --> 00:38:14,876
+We form the
+difference quotient.
+
+367
+00:38:22,217 --> 00:38:25,678
+So this is the difference
+quotient, x minus x0.
+
+368
+00:38:29,599 --> 00:38:34,062
+We do this trick that we've
+done a bunch of times before,
+
+369
+00:38:34,187 --> 00:38:38,983
+when we also looked at
+products if we had two sequences,
+
+370
+00:38:39,108 --> 00:38:43,613
+and we looked at the sequence
+that was the product of these two.
+
+371
+00:38:43,738 --> 00:38:48,368
+So just a
+reminder that--
+
+372
+00:38:48,493 --> 00:38:49,661
+I mean, it's
+not like--
+
+373
+00:38:59,420 --> 00:39:04,217
+so remember that if you had a
+sequence an and a sequence bn,
+
+374
+00:39:04,342 --> 00:39:08,763
+and you knew that an
+converges to a and bn converges
+
+375
+00:39:08,888 --> 00:39:15,895
+to b, then the product
+here converges to a times b.
+
+376
+00:39:18,523 --> 00:39:23,194
+And when we prove
+that, we use this little trick
+
+377
+00:39:23,319 --> 00:39:30,702
+that we're splitting the
+difference between this and this.
+
+378
+00:39:30,827 --> 00:39:34,581
+And so I'm going to do
+exactly the same trick here.
+
+379
+00:39:34,706 --> 00:39:36,958
+So I'm looking
+at this thing here.
+
+380
+00:39:37,083 --> 00:39:43,798
+And so I write this thing here
+as f of x times g of x minus--
+
+381
+00:39:43,923 --> 00:39:48,303
+and it doesn't really matter
+where you're inserting it.
+
+382
+00:39:48,428 --> 00:39:51,306
+So this here is
+splitting the difference.
+
+383
+00:39:51,431 --> 00:39:53,016
+And then I have
+to add it again.
+
+384
+00:40:02,191 --> 00:40:09,991
+So this is certainly the same, just
+subtracting it and adding it right back.
+
+385
+00:40:10,116 --> 00:40:13,036
+And now I split
+this into two.
+
+386
+00:40:13,161 --> 00:40:15,997
+So I write this
+thing here.
+
+387
+00:40:16,122 --> 00:40:20,043
+So this fraction,
+I split into two.
+
+388
+00:40:20,168 --> 00:40:23,755
+And the first one, I take
+this one here together.
+
+389
+00:40:23,880 --> 00:40:26,924
+And you can
+factor out a g of x.
+
+390
+00:40:27,050 --> 00:40:34,057
+You can write it like this, f
+of x minus f of x0, x minus x0.
+
+391
+00:40:36,100 --> 00:40:39,145
+So I'm just here.
+
+392
+00:40:39,270 --> 00:40:44,400
+I'm factoring out the g of
+x, and then I'm left with this.
+
+393
+00:40:44,525 --> 00:40:47,487
+And this is keeping the
+denominator, like that.
+
+394
+00:40:47,612 --> 00:40:49,822
+This is this
+part here.
+
+395
+00:40:49,947 --> 00:40:52,367
+And then I have
+the other part here.
+
+396
+00:40:52,492 --> 00:40:56,245
+But there, you see that
+the f of x0 is factoring out.
+
+397
+00:40:58,790 --> 00:41:05,797
+And then I have g of x minus
+g of x0, x minus x0, like that.
+
+398
+00:41:10,176 --> 00:41:17,183
+But now you see that as x goes
+to x0, well, g was continuous at x0.
+
+399
+00:41:20,812 --> 00:41:25,525
+So this thing here,
+as x goes to x0, this
+
+400
+00:41:25,650 --> 00:41:30,488
+thing here goes to g
+of x0-- this one here.
+
+401
+00:41:30,613 --> 00:41:32,699
+That was because
+g was continuous.
+
+402
+00:41:32,824 --> 00:41:35,785
+Because it was differentiable,
+so it was also continuous.
+
+403
+00:41:35,910 --> 00:41:38,496
+This here goes
+to the derivative.
+
+404
+00:41:41,332 --> 00:41:47,672
+And the second thing
+here this is just constant.
+
+405
+00:41:47,797 --> 00:41:55,138
+And this goes to the
+derivative, like that.
+
+406
+00:41:55,263 --> 00:42:00,935
+So what we have proven
+this here is as x goes to x0.
+
+407
+00:42:01,060 --> 00:42:04,272
+So you see that we have
+proven that this difference
+
+408
+00:42:04,397 --> 00:42:09,235
+quotient here for the
+product has a limit.
+
+409
+00:42:09,360 --> 00:42:11,863
+And this is
+what the limit is.
+
+410
+00:42:11,988 --> 00:42:15,074
+And so this means that
+the product is differentiable.
+
+411
+00:42:15,199 --> 00:42:17,702
+And this here
+is the derivative.
+
+412
+00:42:17,827 --> 00:42:21,038
+And that's exactly
+the Leibniz formula,
+
+413
+00:42:21,164 --> 00:42:24,500
+which was this over
+here, this formula here.
+
+414
+00:42:27,336 --> 00:42:34,302
+The next thing is that we want to prove
+the next rule is like this quotient rule.
+
+415
+00:42:37,388 --> 00:42:40,183
+So let me prove
+the quotient rule.
+
+416
+00:42:58,326 --> 00:43:05,333
+So Leibniz and Newton was the
+one that was responsible for calculus.
+
+417
+00:43:13,758 --> 00:43:17,970
+And so then the next thing I
+want to prove is this quotient rule.
+
+418
+00:43:27,855 --> 00:43:31,526
+And so, again, you have
+these two functions, f and g.
+
+419
+00:43:36,364 --> 00:43:43,371
+And they are
+differentiable at x0.
+
+420
+00:43:49,210 --> 00:43:56,175
+And I'm also assuming that
+g here at x0 is not equal to x.
+
+421
+00:43:58,427 --> 00:44:02,682
+Let's just assume that g is
+not equal to 0 everywhere.
+
+422
+00:44:02,807 --> 00:44:08,437
+It's different from
+0 everywhere.
+
+423
+00:44:13,860 --> 00:44:18,155
+And then the quotient
+rule says that if you're
+
+424
+00:44:18,281 --> 00:44:25,079
+looking at the quotient here
+and you take the derivative of the--
+
+425
+00:44:25,204 --> 00:44:29,208
+so it say that if you're
+looking at the quotient here--
+
+426
+00:44:29,333 --> 00:44:33,796
+so the quotient will say that
+if you're looking at this thing
+
+427
+00:44:33,921 --> 00:44:37,592
+here, this now makes sense
+because g does not vanish.
+
+428
+00:44:37,717 --> 00:44:44,682
+This here is
+differentiable at x0.
+
+429
+00:44:48,477 --> 00:44:55,484
+And the derivative of this function at
+x0 is given by the following formula,
+
+430
+00:44:59,280 --> 00:45:06,287
+that it is the derivative
+of f at x0 times g of x0
+
+431
+00:45:07,705 --> 00:45:14,712
+minus f at x0 times g prime
+at x0 divided by g squared.
+
+432
+00:45:20,092 --> 00:45:23,346
+So g of x minus
+0 times itself--
+
+433
+00:45:23,471 --> 00:45:24,972
+I'll write that
+as a square.
+
+434
+00:45:28,351 --> 00:45:35,358
+Write this here again-- this here,
+this is just g of x0 times g of x0.
+
+435
+00:45:40,363 --> 00:45:44,492
+So now let's try
+to prove that.
+
+436
+00:46:09,558 --> 00:46:14,271
+So we're looking
+at f of x like this.
+
+437
+00:46:14,397 --> 00:46:19,402
+At x minus-- so this is
+the difference version--
+
+438
+00:46:19,527 --> 00:46:24,782
+at x0 divided
+by x minus x0.
+
+439
+00:46:24,907 --> 00:46:26,409
+That's the
+difference equation.
+
+440
+00:46:26,534 --> 00:46:33,541
+And so written out, this
+is f of x g of x minus f of x0
+
+441
+00:46:40,506 --> 00:46:46,470
+divided by g of
+x0 x minus x0.
+
+442
+00:46:46,595 --> 00:46:51,976
+So let me put this on a fraction
+with a common denominator.
+
+443
+00:46:52,101 --> 00:46:56,605
+So if I do that, then
+this thing here is--
+
+444
+00:46:56,731 --> 00:47:03,738
+so then I'm multiplying by g of x0 both in
+the numerator and the denominator here.
+
+445
+00:47:05,698 --> 00:47:12,204
+So I'm getting f
+of x times g of x0.
+
+446
+00:47:12,329 --> 00:47:14,582
+And then here,
+I'm multiplying by g
+
+447
+00:47:14,707 --> 00:47:22,548
+of x in both numerator and denominator,
+so getting this thing here, g of x.
+
+448
+00:47:22,673 --> 00:47:29,680
+And then it becomes x minus x0
+and then g of x, g of x0, like that.
+
+449
+00:47:37,271 --> 00:47:43,778
+And so now you can
+write this thing here as--
+
+450
+00:47:43,903 --> 00:47:49,658
+and so now you do
+the same trick as before.
+
+451
+00:47:49,784 --> 00:47:54,413
+I mean, I could have
+gotten a way slightly easier
+
+452
+00:47:54,538 --> 00:47:59,585
+with looking at a special
+case of this quotient rule,
+
+453
+00:47:59,710 --> 00:48:02,129
+where f was a
+constant function 1.
+
+454
+00:48:02,254 --> 00:48:04,340
+So I could
+do that first.
+
+455
+00:48:04,465 --> 00:48:07,760
+And then the general
+case, I could then from--
+
+456
+00:48:07,885 --> 00:48:13,641
+get from this special case
+together with Leibniz rule.
+
+457
+00:48:13,766 --> 00:48:16,310
+It's most often I want
+to do it together anyway,
+
+458
+00:48:16,435 --> 00:48:18,270
+but if you have
+to do it together,
+
+459
+00:48:18,395 --> 00:48:21,941
+you have to use the
+same trick that we just did.
+
+460
+00:48:22,066 --> 00:48:29,031
+So we're using that over
+here, so f of g of x0 minus
+
+461
+00:48:39,291 --> 00:48:46,298
+and then f of x0, g of
+x0, Plus f of x0 g of x0
+
+462
+00:48:57,518 --> 00:49:03,065
+minus f of x0 g of
+x-- so this is, again,
+
+463
+00:49:03,190 --> 00:49:05,776
+where I'm subtracting in the
+denominator or something,
+
+464
+00:49:05,901 --> 00:49:09,113
+and then I'm adding
+it back up immediately.
+
+465
+00:49:09,238 --> 00:49:16,203
+So I have
+this, like that.
+
+466
+00:49:21,959 --> 00:49:27,673
+And so now if you do
+that, then you see that--
+
+467
+00:49:27,798 --> 00:49:32,970
+and now you split it up,
+again, into two fractions.
+
+468
+00:49:33,095 --> 00:49:35,514
+So we split it up.
+
+469
+00:49:35,639 --> 00:49:40,352
+And so this thing here,
+this thing here, but there,
+
+470
+00:49:40,477 --> 00:49:43,480
+you see that there's a g
+of x here that factor out.
+
+471
+00:49:43,606 --> 00:49:47,276
+So this is equal
+to g of x0.
+
+472
+00:49:47,401 --> 00:49:53,949
+And then you have f of
+x minus f of x0 and then
+
+473
+00:49:54,074 --> 00:50:01,081
+x minus x0, g of
+x, g of x0, like that.
+
+474
+00:50:03,667 --> 00:50:08,881
+And for the second one,
+you see that there, you also
+
+475
+00:50:09,006 --> 00:50:11,008
+have something
+that factor out.
+
+476
+00:50:11,133 --> 00:50:17,306
+And this is f
+of x0, like that.
+
+477
+00:50:17,431 --> 00:50:23,729
+And you're getting
+g of x0 minus g
+
+478
+00:50:23,854 --> 00:50:30,819
+of x over x minus x0,
+g of x, g of x0, like that.
+
+479
+00:50:37,826 --> 00:50:44,833
+And so now I can
+make this looks nicer.
+
+480
+00:50:46,043 --> 00:50:50,297
+I can, this one here,
+cancel with that.
+
+481
+00:50:50,422 --> 00:50:52,925
+And so I can write
+this thing here
+
+482
+00:50:53,050 --> 00:51:00,057
+as 1 over g of x f of x minus
+f of x0 divided by x minus x0.
+
+483
+00:51:03,811 --> 00:51:06,146
+So let's take
+care of this here.
+
+484
+00:51:08,691 --> 00:51:15,990
+Here, I will write it as I
+will take this one here out.
+
+485
+00:51:16,115 --> 00:51:23,080
+So I'll write it as f of
+x0 of x times g of x0.
+
+486
+00:51:26,208 --> 00:51:28,961
+And then I'm left
+with this thing here.
+
+487
+00:51:29,086 --> 00:51:31,297
+And what I don't love
+about this thing here
+
+488
+00:51:31,422 --> 00:51:36,927
+is it's not quite the difference quotient
+because the order of these two is wrong.
+
+489
+00:51:37,052 --> 00:51:39,805
+So I switched
+the order.
+
+490
+00:51:39,930 --> 00:51:46,061
+But if I switch the order, then
+I have to pick up a minus sign.
+
+491
+00:51:46,186 --> 00:51:47,771
+So I get
+minus here.
+
+492
+00:51:47,896 --> 00:51:54,862
+And now it is g of x, g
+of x0, x minus x0, like that.
+
+493
+00:51:58,657 --> 00:52:05,039
+And now you see
+that as x goes to x0,
+
+494
+00:52:05,164 --> 00:52:12,171
+so now as x goes to x0, well, this one
+here, the function was differentiable.
+
+495
+00:52:13,547 --> 00:52:14,590
+So it's also
+continuous.
+
+496
+00:52:14,715 --> 00:52:18,635
+So this goes to
+1 over g of x0.
+
+497
+00:52:18,761 --> 00:52:25,517
+This one here just goes
+to the derivative at x0.
+
+498
+00:52:25,642 --> 00:52:28,896
+This one here goes to--
+again, because the function
+
+499
+00:52:29,021 --> 00:52:33,400
+is continuous, this
+goes to minus f of x0.
+
+500
+00:52:33,525 --> 00:52:36,362
+And then it's what I
+wrote before as g squared.
+
+501
+00:52:36,487 --> 00:52:40,783
+It's g of x0
+times itself.
+
+502
+00:52:40,908 --> 00:52:47,790
+And then this thing here
+goes to the derivative of x0 at 0.
+
+503
+00:52:47,915 --> 00:52:53,295
+And now if I want to, I
+can rewrite this thing here.
+
+504
+00:52:53,420 --> 00:52:56,340
+If I want to put it back on
+the common denominator,
+
+505
+00:52:56,465 --> 00:53:02,179
+then I have to multiply in the
+numerator and denominator by g of x0.
+
+506
+00:53:02,304 --> 00:53:10,062
+If I do this, I get f
+prime of x0, g of x0,
+
+507
+00:53:10,187 --> 00:53:15,526
+and then I get g squared
+of x0 in the denominator.
+
+508
+00:53:15,651 --> 00:53:22,658
+And then here it's just those
+two minus f of x0 g prime of x0.
+
+509
+00:53:25,160 --> 00:53:31,417
+And so you see that this here is exactly
+this formula here, this quotient rule.
+
+510
+00:53:31,542 --> 00:53:38,173
+So this proof, that if you
+take two functions, the one
+
+511
+00:53:38,298 --> 00:53:40,717
+you have in the
+denominator, if that is
+
+512
+00:53:40,843 --> 00:53:43,470
+nonvanishing, So You
+can form the quotient.
+
+513
+00:53:43,595 --> 00:53:47,182
+And if each of these two
+functions is differentiable,
+
+514
+00:53:47,307 --> 00:53:50,018
+then the quotient
+is also differentiable.
+
+515
+00:53:50,144 --> 00:53:53,480
+And this is the formula
+for the derivative.
+
+516
+00:53:53,605 --> 00:53:57,109
+So now why is this
+already really, really useful?
+
+517
+00:53:57,234 --> 00:54:04,241
+So we calculated-- so we started with
+the example of where f is a constant.
+
+518
+00:54:13,876 --> 00:54:18,922
+And we saw that it's
+differentiable, and the derivative is 0.
+
+519
+00:54:19,047 --> 00:54:24,595
+Then the second example we
+had was where the function was x,
+
+520
+00:54:24,720 --> 00:54:29,475
+and we saw that it was
+differentiable and the derivative is 1.
+
+521
+00:54:29,600 --> 00:54:32,019
+If you now take--
+
+522
+00:54:32,144 --> 00:54:36,440
+if you now
+take ax times--
+
+523
+00:54:36,565 --> 00:54:39,735
+so let's just take ax
+as the next example.
+
+524
+00:54:39,860 --> 00:54:45,157
+This is like a constant
+function times this function.
+
+525
+00:54:45,282 --> 00:54:51,622
+So Leibniz rule-- so if f of x is equal
+to a times x, where A is a constant,
+
+526
+00:54:51,747 --> 00:54:54,917
+Leibniz will say that the
+product of two differentiable
+
+527
+00:54:55,042 --> 00:54:57,753
+function is
+differentiable, and the
+
+528
+00:54:57,878 --> 00:55:01,256
+derivative of this is
+the derivative of that.
+
+529
+00:55:01,381 --> 00:55:03,550
+But the derivative of that,
+that's a constant function.
+
+530
+00:55:03,675 --> 00:55:04,259
+So that's 0.
+
+531
+00:55:04,384 --> 00:55:06,178
+So I don't even have
+to think about that.
+
+532
+00:55:06,303 --> 00:55:10,599
+So it's just the a times the
+derivative of the second function.
+
+533
+00:55:10,724 --> 00:55:11,350
+But that's one.
+
+534
+00:55:11,475 --> 00:55:15,521
+So this here is the
+derivative of that.
+
+535
+00:55:15,646 --> 00:55:22,653
+And the next example would be
+that you're looking at ax plus, say, b.
+
+536
+00:55:22,778 --> 00:55:24,905
+f of x is
+equal to this.
+
+537
+00:55:25,030 --> 00:55:28,325
+Then you can
+use the sum plus--
+
+538
+00:55:28,450 --> 00:55:30,911
+we know what
+each of these is.
+
+539
+00:55:31,036 --> 00:55:34,164
+So you get that this one
+here is also differentiable.
+
+540
+00:55:34,289 --> 00:55:38,669
+And the derivative of this
+function here is also just a.
+
+541
+00:55:38,794 --> 00:55:43,006
+And you can continue
+like this, that if you take--
+
+542
+00:55:43,131 --> 00:55:50,514
+and if you now have a polynomial,
+suppose you take a to the power n.
+
+543
+00:55:50,639 --> 00:55:56,979
+So if f of x is x to the
+power n, then you can think
+
+544
+00:55:57,104 --> 00:56:03,193
+about this thing here as
+x times x times x times x.
+
+545
+00:56:03,318 --> 00:56:05,696
+And you can use
+the Leibniz rule.
+
+546
+00:56:05,821 --> 00:56:08,657
+And so if you use
+the Leibniz rule,
+
+547
+00:56:08,782 --> 00:56:12,578
+so you just do it first
+in the case where f of x
+
+548
+00:56:12,703 --> 00:56:16,540
+is equal to x squared, you
+can think about this as x times x.
+
+549
+00:56:16,665 --> 00:56:18,834
+These are two
+differentiable functions.
+
+550
+00:56:18,959 --> 00:56:23,046
+So the derivative here is
+now the derivative of this.
+
+551
+00:56:23,171 --> 00:56:26,008
+So that's 1 times
+the other function.
+
+552
+00:56:26,133 --> 00:56:30,345
+Plus you keep this one here
+and take the derivative of that.
+
+553
+00:56:30,470 --> 00:56:31,471
+So this is this.
+
+554
+00:56:31,597 --> 00:56:35,309
+So this is
+2 times x.
+
+555
+00:56:35,434 --> 00:56:40,397
+And so if you take this
+function here using Leibniz rule.
+
+556
+00:56:40,522 --> 00:56:43,567
+In this case, the
+derivative is differentiable,
+
+557
+00:56:43,692 --> 00:56:50,073
+and the derivative is n times
+x to the power n minus 1.
+
+558
+00:56:55,329 --> 00:57:02,336
+And in fact, even more generally,
+just using the sum and the Leibniz rule,
+
+559
+00:57:05,297 --> 00:57:13,096
+if you take any polynomial
+an xn plus an minus 1 xn
+
+560
+00:57:13,221 --> 00:57:20,020
+minus 1 down to the last
+thing is being a constant-- if you
+
+561
+00:57:20,145 --> 00:57:23,857
+take a polynomial like
+this just using the Leibniz
+
+562
+00:57:23,982 --> 00:57:29,404
+rule and the sum rule, using those
+repeatedly, we know that this is
+
+563
+00:57:29,529 --> 00:57:36,078
+differentiable and the derivative is just
+like the sum of the derivative of these.
+
+564
+00:57:36,203 --> 00:57:42,793
+So this is going to be an times
+n times x to the power n minus 1
+
+565
+00:57:42,918 --> 00:57:49,883
+plus n minus 1 times
+n minus 1 xn minus 2.
+
+566
+00:57:51,426 --> 00:57:54,429
+And then this one
+here, the derivative is 0.
+
+567
+00:57:54,554 --> 00:58:01,728
+So the last one you're getting
+something in nontrivial form is a1.
+
+568
+00:58:01,853 --> 00:58:04,481
+So this is just using
+sum and Leibniz rule.
+
+569
+00:58:04,606 --> 00:58:11,571
+And so this is just using the
+sum plus Leibniz rule repeatedly.
+
+570
+00:58:28,380 --> 00:58:33,301
+Now likewise, if you
+take a rational function,
+
+571
+00:58:33,427 --> 00:58:36,430
+so meaning that if
+you take something--
+
+572
+00:58:36,555 --> 00:58:41,810
+if f of x is equal to
+some polynomial--
+
+573
+00:58:45,772 --> 00:58:52,779
+so let's go p of x divided
+by q of x, so where this here
+
+574
+00:58:54,656 --> 00:59:01,621
+is a polynomial
+and so is that.
+
+575
+00:59:03,790 --> 00:59:07,544
+So now you can
+use the quotient rule.
+
+576
+00:59:15,677 --> 00:59:17,053
+So the quotient
+rule will tell you
+
+577
+00:59:17,179 --> 00:59:21,057
+that as long as you are
+looking at point where this here
+
+578
+00:59:21,183 --> 00:59:24,895
+does not vanish, so then
+the quotient here is also
+
+579
+00:59:25,020 --> 00:59:28,106
+differentiable, and
+it gives you a formula
+
+580
+00:59:28,231 --> 00:59:31,818
+for the derivative in terms of
+the derivative of each of these two.
+
+581
+00:59:31,943 --> 00:59:35,363
+And each of those two, they
+can be calculated like that.
+
+582
+00:59:35,489 --> 00:59:42,496
+So you see, already now, we have quite
+the derivative of a lot of functions.
+
+583
+00:59:43,622 --> 00:59:46,917
+We have of all function
+and of all rational functions.
+
+584
+00:59:47,042 --> 00:59:54,633
+Rational functions, again, are quotients
+of a polynomial by other polynomial.
+
+585
+00:59:54,758 --> 01:00:01,765
+So now the next rule that we
+want to talk about is the chain rule.
+
+586
+01:00:07,229 --> 01:00:09,815
+So what is
+the chain rule?
+
+587
+01:00:09,940 --> 01:00:16,279
+So the chain rule is a little bit
+different from those three rules here.
+
+588
+01:00:16,404 --> 01:00:22,077
+And it is where you take
+the composition of functions.
+
+589
+01:00:22,202 --> 01:00:24,412
+So the next is
+the chain rule.
+
+590
+01:00:30,043 --> 01:00:37,050
+And again, this is about
+composition of functions.
+
+591
+01:00:44,349 --> 01:00:51,857
+So I have a function f
+that goes, say, from--
+
+592
+01:00:51,982 --> 01:00:58,989
+to say that it goes from some interval
+a to b into another interval from c to d.
+
+593
+01:01:00,824 --> 01:01:06,162
+And then I have a function
+g that goes from this interval
+
+594
+01:01:06,288 --> 01:01:13,295
+here into R because g is
+defined whatever the image of f
+
+595
+01:01:20,468 --> 01:01:25,807
+always, if it's in the set,
+this is where g is defined.
+
+596
+01:01:25,932 --> 01:01:33,231
+Then you have that you can
+form if you take some x in here--
+
+597
+01:01:33,356 --> 01:01:39,321
+so if x here is in a to b,
+then this here makes sense.
+
+598
+01:01:39,446 --> 01:01:42,908
+And this is now
+an element here.
+
+599
+01:01:43,033 --> 01:01:44,993
+So this is where
+g is defined.
+
+600
+01:01:45,118 --> 01:01:47,245
+So this here
+makes sense.
+
+601
+01:01:47,370 --> 01:01:50,916
+And this is now what
+we call the composition.
+
+602
+01:01:51,041 --> 01:01:52,792
+And we write
+it like this.
+
+603
+01:01:52,918 --> 01:01:58,089
+It's important to write
+it in the correct order.
+
+604
+01:01:58,214 --> 01:02:00,425
+And so this is the
+composition function.
+
+605
+01:02:08,350 --> 01:02:10,852
+So now the chain
+rule is the following.
+
+606
+01:02:23,740 --> 01:02:25,784
+So the chain rule is
+a foreign theorem.
+
+607
+01:02:36,461 --> 01:02:43,468
+Then if f is differentiable at x0
+and g is differentiable at y0, where
+
+608
+01:03:08,994 --> 01:03:16,001
+y0 is equal to the value of f
+at x0, then the composition--
+
+609
+01:03:17,669 --> 01:03:20,505
+then the composition
+of these two functions
+
+610
+01:03:20,630 --> 01:03:25,593
+is differentiable at
+x0, and the derivative
+
+611
+01:03:25,719 --> 01:03:32,726
+is equal to the derivative of g at
+y0 times the derivative of f at x0.
+
+612
+01:03:34,936 --> 01:03:36,646
+So this is the
+chain rule.
+
+613
+01:03:36,771 --> 01:03:42,861
+The chain rule says that the
+composition is also differentiable
+
+614
+01:03:42,986 --> 01:03:47,699
+at x0, and this is the
+formula for the derivative.
+
+615
+01:03:47,824 --> 01:03:50,118
+Let's try to
+prove that.
+
+616
+01:03:50,243 --> 01:03:56,875
+And so, in this case, it's
+useful to divide up to two cases.
+
+617
+01:04:03,590 --> 01:04:10,597
+And the two cases to divide up to-- so
+let me just look at a special case first,
+
+618
+01:04:12,015 --> 01:04:17,854
+and then once we understand
+that, the general case will be clear.
+
+619
+01:04:17,979 --> 01:04:20,231
+So let's make
+one assumption.
+
+620
+01:04:20,356 --> 01:04:21,399
+So let's try
+to prove it.
+
+621
+01:04:25,320 --> 01:04:32,327
+But we assume first
+that the derivative--
+
+622
+01:04:37,248 --> 01:04:43,296
+I'm going to assume that the
+derivative at x0 is not equal to 0.
+
+623
+01:04:43,421 --> 01:04:48,218
+So I'm assuming that, first,
+what does this guarantee me?
+
+624
+01:04:48,343 --> 01:04:54,349
+Well, remember that the derivative
+is the limit of this difference quotient.
+
+625
+01:04:58,228 --> 01:05:01,773
+So this is
+the limit.
+
+626
+01:05:01,898 --> 01:05:09,656
+If this here is not equal to 0, this
+means that when x is very close to x0,
+
+627
+01:05:09,781 --> 01:05:17,413
+this thing here is very close to
+this thing that is not equal to 0.
+
+628
+01:05:17,539 --> 01:05:24,546
+But then it means that if you are very
+close to x0, f of x cannot be equal to.
+
+629
+01:05:25,672 --> 01:05:32,679
+So if you have this here, this implies
+that f of x is not equal to x0 for--
+
+630
+01:05:36,349 --> 01:05:43,356
+sorry, it's not equal to f of
+x0 for x sufficiently close to x0.
+
+631
+01:05:52,323 --> 01:05:59,706
+I'm always assuming, of course,
+that x is not but x is not equal to 0.
+
+632
+01:05:59,831 --> 01:06:04,627
+So I'm going to first
+make this assumption.
+
+633
+01:06:04,752 --> 01:06:07,505
+And if I make this
+assumption, what I get out of it
+
+634
+01:06:07,630 --> 01:06:10,925
+is that this thing here
+is not equal to that.
+
+635
+01:06:11,050 --> 01:06:12,635
+Why is this useful?
+
+636
+01:06:12,760 --> 01:06:18,683
+Because now I can actually look at
+this difference and I can divide by it.
+
+637
+01:06:18,808 --> 01:06:25,815
+So I'm going to just to
+make things a little bit clearer.
+
+638
+01:06:33,239 --> 01:06:35,158
+So I have
+my function.
+
+639
+01:06:39,412 --> 01:06:42,081
+So this here is f.
+
+640
+01:06:42,207 --> 01:06:44,876
+And here I have g.
+
+641
+01:06:45,001 --> 01:06:47,378
+Here, I have x0.
+
+642
+01:06:47,503 --> 01:06:52,675
+But under f, it's taken
+to this, which is f of x0.
+
+643
+01:06:52,800 --> 01:06:56,763
+But this I also
+will denote by y0.
+
+644
+01:06:56,888 --> 01:07:03,728
+So I'm denoting just to make
+things clearer, y0 is just the value here.
+
+645
+01:07:03,853 --> 01:07:09,067
+And then I
+will use for--
+
+646
+01:07:09,192 --> 01:07:13,154
+f of x I will
+denote by y.
+
+647
+01:07:13,279 --> 01:07:17,450
+So now I'm looking at
+the difference quotient.
+
+648
+01:07:17,575 --> 01:07:20,411
+So I'm looking
+at f of-- sorry, I'm
+
+649
+01:07:20,536 --> 01:07:27,543
+looking at g of f of x
+minus g of f of x0 x minus x0.
+
+650
+01:07:34,634 --> 01:07:37,512
+That's what I'm
+supposed to look at.
+
+651
+01:07:37,637 --> 01:07:44,602
+And I can write this thing here as
+g of y because this here I also call y.
+
+652
+01:07:47,689 --> 01:07:53,069
+So you can write
+it like this g of y0.
+
+653
+01:07:53,194 --> 01:08:00,201
+And then I will write it as y minus y0,
+but I didn't have this in the denominator
+
+654
+01:08:01,327 --> 01:08:05,748
+up here, so I have
+to multiply it back on.
+
+655
+01:08:05,873 --> 01:08:10,503
+And then I still have
+to divide by that.
+
+656
+01:08:10,628 --> 01:08:12,922
+So I can write
+it like this.
+
+657
+01:08:13,047 --> 01:08:15,216
+This here I'm
+happy with.
+
+658
+01:08:15,341 --> 01:08:18,469
+Get to this in just a second, but
+I'm happy with this expression.
+
+659
+01:08:18,594 --> 01:08:23,224
+The other one I really want
+to put it back in, in terms of f.
+
+660
+01:08:23,349 --> 01:08:25,018
+So I'm writing
+this in here.
+
+661
+01:08:33,401 --> 01:08:37,572
+And this thing here, I really
+want to put it back in terms of f.
+
+662
+01:08:37,697 --> 01:08:44,662
+So if I do that, I write it as f
+of dx minus f of x0 x minus x0.
+
+663
+01:08:47,540 --> 01:08:54,547
+But now you see that
+as x goes to x0, well,
+
+664
+01:08:56,841 --> 01:09:03,556
+as x goes to x0, because the
+function f was continuous at x0,
+
+665
+01:09:03,681 --> 01:09:09,103
+it means that if x goes to x0,
+then the value at x, which is y,
+
+666
+01:09:09,228 --> 01:09:10,938
+will go to the
+value at x0.
+
+667
+01:09:11,064 --> 01:09:18,071
+So when x goes to x0,
+we have that y goes to y0.
+
+668
+01:09:23,785 --> 01:09:31,167
+So this means that this thing
+here, this here converges.
+
+669
+01:09:31,292 --> 01:09:33,920
+That's just because the
+function f is differentiable.
+
+670
+01:09:34,045 --> 01:09:37,507
+So this here will
+converge to the derivative.
+
+671
+01:09:37,632 --> 01:09:44,555
+So the second factor here is
+converging to f prime at x0.
+
+672
+01:09:44,680 --> 01:09:50,603
+The first factor is-- but now you see
+that we just argued that y goes to y0.
+
+673
+01:09:50,728 --> 01:09:53,231
+So this is also a
+difference quotient.
+
+674
+01:09:53,356 --> 01:09:54,941
+But it's a difference
+quotient for g.
+
+675
+01:09:55,066 --> 01:09:58,569
+And since y goes to y0,
+this difference quotient
+
+676
+01:09:58,694 --> 01:10:04,367
+here goes to the
+derivative of g at y0.
+
+677
+01:10:07,745 --> 01:10:10,998
+But that's exactly the formula
+that we wanted to prove,
+
+678
+01:10:11,124 --> 01:10:13,418
+except that we
+made one assumption
+
+679
+01:10:13,543 --> 01:10:21,050
+that the derivative of f
+at x0 was not equal to 0.
+
+680
+01:10:21,175 --> 01:10:28,433
+We made that assumption only so
+that this number here was not equal to 0.
+
+681
+01:10:28,558 --> 01:10:32,145
+And so we
+could divide by it.
+
+682
+01:10:32,270 --> 01:10:39,235
+But actually, otherwise,
+if you, for some reason,
+
+683
+01:10:40,903 --> 01:10:47,910
+if y was not equal to y0, but then
+this formula here would still hold.
+
+684
+01:10:50,997 --> 01:10:58,004
+So it's only the possibility
+that y could be equal to y0.
+
+685
+01:11:00,173 --> 01:11:03,718
+But now you see
+that if you were just
+
+686
+01:11:03,843 --> 01:11:07,847
+looking at the difference
+quotient g of f--
+
+687
+01:11:07,972 --> 01:11:13,769
+g of y minus--
+
+688
+01:11:13,895 --> 01:11:19,567
+sorry, g of f
+of x minus--
+
+689
+01:11:19,692 --> 01:11:21,944
+so this is the
+difference quotient.
+
+690
+01:11:22,069 --> 01:11:29,076
+That is the one we really have
+to look at for the composition.
+
+691
+01:11:31,913 --> 01:11:36,542
+And this is what
+we also call--
+
+692
+01:11:36,667 --> 01:11:39,587
+this thing here is
+what we called y0.
+
+693
+01:11:39,712 --> 01:11:41,756
+This thing here
+is what we call y.
+
+694
+01:11:45,259 --> 01:11:52,266
+And the only case we haven't
+dealt with is where f prime of 0
+
+695
+01:11:54,685 --> 01:12:01,692
+is equal to 0, and
+y is equal to y0.
+
+696
+01:12:03,528 --> 01:12:06,280
+This here,
+again, was f of x.
+
+697
+01:12:06,405 --> 01:12:09,283
+And this here was
+equal to f of x0.
+
+698
+01:12:09,408 --> 01:12:15,081
+So this is only this case
+here we haven't dealt with.
+
+699
+01:12:15,206 --> 01:12:21,712
+But you see that if it
+so happened that f of x
+
+700
+01:12:21,837 --> 01:12:25,550
+was equal to f of 0, then
+this difference quotient here,
+
+701
+01:12:25,675 --> 01:12:28,678
+the denominator
+would trivially be 0.
+
+702
+01:12:28,803 --> 01:12:33,599
+And so you want to prove we
+have that if this here was not
+
+703
+01:12:33,724 --> 01:12:40,106
+equal to 0, then we have that
+this is converging to the derivative.
+
+704
+01:12:40,231 --> 01:12:44,110
+And the only case we have to
+look at where this derivative is
+
+705
+01:12:44,235 --> 01:12:47,905
+0-- so we are
+claiming that--
+
+706
+01:12:48,030 --> 01:12:50,449
+so the only case we
+are left with that we
+
+707
+01:12:50,575 --> 01:12:57,498
+haven't dealt with is, first
+of all, where the derivative--
+
+708
+01:12:57,623 --> 01:12:58,666
+so let's see.
+
+709
+01:12:58,791 --> 01:13:03,796
+So let me just write
+down here clearly.
+
+710
+01:13:03,921 --> 01:13:10,928
+The remaining case
+for the chain rule--
+
+711
+01:13:20,605 --> 01:13:25,526
+so the many cases that
+the derivative at x0 is 0.
+
+712
+01:13:29,697 --> 01:13:36,662
+And we have already observed that if the
+derivative is 0 but y is not equal to y0-- if this
+
+713
+01:13:44,629 --> 01:13:51,636
+is the case, then actually g of f of x minus g
+of f of x0-- this thing here still converged.
+
+714
+01:13:59,644 --> 01:14:06,859
+In this case here, where this is the
+case, this has still converged to 0.
+
+715
+01:14:06,984 --> 01:14:14,325
+So we still have the chain rule in
+that case if this here was not the case.
+
+716
+01:14:14,450 --> 01:14:19,872
+The only thing we have to worry
+about is what if y was equal to y0?
+
+717
+01:14:19,997 --> 01:14:25,378
+But if y was equal to y0, when we're
+looking at the difference quotient.
+
+718
+01:14:25,503 --> 01:14:27,797
+This is the difference
+quotient, after all.
+
+719
+01:14:27,922 --> 01:14:31,634
+And so in that case,
+this thing here is y0.
+
+720
+01:14:31,759 --> 01:14:32,885
+This is y0.
+
+721
+01:14:33,010 --> 01:14:37,723
+But in that case, the difference
+quotient is actually zero already.
+
+722
+01:14:37,848 --> 01:14:42,812
+So of course, it's going
+to be very close to 0.
+
+723
+01:14:42,937 --> 01:14:44,188
+It actually is 0.
+
+724
+01:14:44,313 --> 01:14:49,026
+So you see that the
+remaining case, that's trivial.
+
+725
+01:14:49,151 --> 01:14:51,904
+But we wanted
+to first exclude it
+
+726
+01:14:52,029 --> 01:14:55,241
+because we wanted to be
+able to divide by this difference.
+
+727
+01:14:55,366 --> 01:15:01,288
+And then once we have seen
+that under that assumption,
+
+728
+01:15:01,414 --> 01:15:04,875
+we got the formula we
+wanted, then we go back
+
+729
+01:15:05,000 --> 01:15:11,966
+and then we say that not
+only the remaining issue, first
+
+730
+01:15:13,050 --> 01:15:17,304
+of all, was the case
+where the derivative was 0,
+
+731
+01:15:17,430 --> 01:15:23,936
+but in fact, the only case
+that was potentially a problem
+
+732
+01:15:24,061 --> 01:15:26,272
+was when y
+was equal to y0.
+
+733
+01:15:26,397 --> 01:15:32,153
+But for that, the difference
+quotient was actually trivially 0.
+
+734
+01:15:32,278 --> 01:15:34,488
+So that's the
+chain rule.
+
+735
+01:15:38,242 --> 01:15:40,995
+And so we only have
+a few minutes left.
+
+736
+01:15:41,120 --> 01:15:45,249
+And I won't quite be able
+to get through all of the stuff.
+
+737
+01:15:45,374 --> 01:15:47,501
+But I can get through
+one more lemma.
+
+738
+01:15:50,463 --> 01:15:54,508
+And then I'll pick up
+from here next time.
+
+739
+01:15:58,971 --> 01:16:00,514
+The notes are
+already posted.
+
+740
+01:16:00,639 --> 01:16:06,103
+But so the last bit of the
+notes we'll do next time.
+
+741
+01:16:06,228 --> 01:16:10,691
+So the following
+lemma here--
+
+742
+01:16:10,816 --> 01:16:17,990
+so if you have a
+function, say, from R to R,
+
+743
+01:16:18,115 --> 01:16:25,080
+and you have that x0
+is a local max or min--
+
+744
+01:16:31,921 --> 01:16:37,843
+so f is a function from R
+to R that is differentiable.
+
+745
+01:16:44,558 --> 01:16:51,524
+And x0 is a local max or local min for f,
+then the derivative at x0 is equal to 0.
+
+746
+01:17:08,290 --> 01:17:11,961
+Let me remind you what a
+local max and local min is.
+
+747
+01:17:12,086 --> 01:17:16,006
+So if you take
+a function--
+
+748
+01:17:16,131 --> 01:17:20,135
+so local max,
+similarly for local min,
+
+749
+01:17:20,261 --> 01:17:24,014
+if you have a function
+here, you have here x0,
+
+750
+01:17:24,139 --> 01:17:29,979
+a local max means that in a
+neighborhood of this point,
+
+751
+01:17:30,104 --> 01:17:34,733
+then the value at
+x0 is the maximum.
+
+752
+01:17:34,859 --> 01:17:41,866
+So local max at x0 means
+that there exists delta greater
+
+753
+01:17:54,336 --> 01:18:01,343
+than 0 such that if you're
+looking at the interval
+
+754
+01:18:04,346 --> 01:18:11,520
+to either side of
+x0, this interval,
+
+755
+01:18:11,645 --> 01:18:18,652
+and you're looking at f here restricted
+to this subset, then x0 is a local max--
+
+756
+01:18:23,490 --> 01:18:24,199
+is a max.
+
+757
+01:18:24,325 --> 01:18:31,332
+So this means that f of
+x0 is equal to the max of f,
+
+758
+01:18:33,042 --> 01:18:40,049
+where x here is in this
+little interval here, like that.
+
+759
+01:18:49,767 --> 01:18:54,813
+So the idea is that the
+function may look like this.
+
+760
+01:18:54,939 --> 01:18:57,399
+And this
+here is x0.
+
+761
+01:18:57,524 --> 01:19:00,945
+So you see that in a
+neighborhood like this.
+
+762
+01:19:01,070 --> 01:19:04,990
+It looks like that you have
+that this x0 is a maximum.
+
+763
+01:19:05,115 --> 01:19:09,745
+But that might even be somewhere
+else, where the value is much higher.
+
+764
+01:19:09,870 --> 01:19:15,250
+So that's a local maximum,
+and similarly for a local minimum.
+
+765
+01:19:15,376 --> 01:19:18,504
+And so I won't be able to
+actually prove this lemma.
+
+766
+01:19:18,629 --> 01:19:22,007
+We will prove
+that next time.
+
+767
+01:19:22,132 --> 01:19:26,553
+And then once we have that lemma,
+we'll prove what's called Rolle's theorem.
+
+768
+01:19:26,679 --> 01:19:29,848
+And then we will use it to
+prove the mean value theorem.
+
+769
+01:19:29,974 --> 01:19:32,559
+But I'll do
+that next time.
+
+770
+01:19:32,685 --> 01:19:37,231
+But it's actually in the
+notes that I posted already.
+

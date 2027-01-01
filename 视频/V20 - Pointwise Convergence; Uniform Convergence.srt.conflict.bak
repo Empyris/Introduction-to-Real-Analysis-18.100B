@@ -1,0 +1,4480 @@
+﻿1
+00:00:00,000 --> 00:00:01,793
+[SQUEAKING]
+
+2
+00:00:01,919 --> 00:00:03,253
+[RUSTLING]
+
+3
+00:00:03,378 --> 00:00:04,796
+[CLICKING]
+
+4
+00:00:11,637 --> 00:00:12,304
+TOBIAS COLDING: OK.
+
+5
+00:00:12,429 --> 00:00:16,934
+So first, let me look
+at a curve and plane.
+
+6
+00:00:17,059 --> 00:00:20,979
+Talked a little bit about
+this last time at the very end.
+
+7
+00:00:27,819 --> 00:00:29,613
+Oops.
+
+8
+00:00:29,738 --> 00:00:30,113
+OK.
+
+9
+00:00:30,239 --> 00:00:34,576
+So let's first talk about
+curves in the plane.
+
+10
+00:00:34,701 --> 00:00:41,708
+So we have functions, f
+and g, on some interval,
+
+11
+00:00:42,876 --> 00:00:49,883
+say, from a to b into R.
+And I'm assuming that f
+
+12
+00:00:51,468 --> 00:00:58,475
+and g are differentiable and
+that the derivative are continuous.
+
+13
+00:01:16,034 --> 00:01:18,412
+And then I'm
+thinking about--
+
+14
+00:01:18,537 --> 00:01:20,289
+so I'm thinking
+about the curves.
+
+15
+00:01:20,414 --> 00:01:23,250
+So gamma here
+of s is a curve.
+
+16
+00:01:26,670 --> 00:01:32,926
+And it's given by the gamma
+of s is f of s comma g of s.
+
+17
+00:01:35,637 --> 00:01:38,765
+And I want to look at
+the length of this curve.
+
+18
+00:01:38,890 --> 00:01:42,769
+So s here is running in
+the interval from a to b.
+
+19
+00:01:45,731 --> 00:01:47,357
+And so the length--
+
+20
+00:01:47,482 --> 00:01:52,487
+and this is the definition of the
+length, but then we will justify it.
+
+21
+00:01:52,612 --> 00:01:59,619
+So the length
+of gamma.
+
+22
+00:02:03,081 --> 00:02:08,337
+So L is equal to the
+integral from a to b
+
+23
+00:02:08,462 --> 00:02:15,469
+of square root of f prime of s
+squared plus g prime of s squared ds.
+
+24
+00:02:22,768 --> 00:02:25,103
+Now, why is
+this the case?
+
+25
+00:02:25,228 --> 00:02:30,901
+So why is this a
+sensible definition?
+
+26
+00:02:31,026 --> 00:02:38,617
+So suppose that this thing
+here is f of a comma g of a.
+
+27
+00:02:38,742 --> 00:02:43,455
+So this is the starting
+point of the curve.
+
+28
+00:02:43,580 --> 00:02:46,166
+And suppose that the
+curve looks like this.
+
+29
+00:02:46,291 --> 00:02:48,668
+So here is
+the endpoint.
+
+30
+00:02:51,546 --> 00:02:54,716
+And now imagine that
+you take the interval
+
+31
+00:02:54,841 --> 00:03:01,181
+from a to b and you
+partition it into a lot of small--
+
+32
+00:03:01,306 --> 00:03:05,727
+so you have this
+partition of this interval.
+
+33
+00:03:05,852 --> 00:03:09,022
+And then you're
+looking at--
+
+34
+00:03:09,147 --> 00:03:10,982
+so we have
+the curve here.
+
+35
+00:03:11,108 --> 00:03:14,403
+This is maybe
+xi minus 1.
+
+36
+00:03:14,528 --> 00:03:17,948
+And here I have xi.
+
+37
+00:03:18,073 --> 00:03:24,496
+And under the map
+gamma, this little interval
+
+38
+00:03:24,621 --> 00:03:29,418
+here is mapped maybe
+into this piece of the curve.
+
+39
+00:03:34,005 --> 00:03:37,509
+Now, this piece of
+the curve, I will then
+
+40
+00:03:37,634 --> 00:03:42,097
+approximate it by the line
+segment from here to here.
+
+41
+00:03:42,222 --> 00:03:47,894
+So if you do that, then it
+means that you are looking at--
+
+42
+00:03:48,019 --> 00:03:51,523
+so you have that
+you're looking--
+
+43
+00:03:51,648 --> 00:03:53,233
+so you have that--
+
+44
+00:03:53,358 --> 00:03:56,903
+so here you
+have xi minus 1.
+
+45
+00:03:57,028 --> 00:03:59,239
+Here you have xi.
+
+46
+00:03:59,364 --> 00:04:06,371
+And you're looking at the
+curve on this little interval.
+
+47
+00:04:06,496 --> 00:04:11,585
+And there the
+curve goes from--
+
+48
+00:04:11,710 --> 00:04:17,382
+so the initial
+point is this.
+
+49
+00:04:17,507 --> 00:04:20,093
+That's the image
+of that point.
+
+50
+00:04:20,218 --> 00:04:25,515
+And the image of
+this is gamma of xi.
+
+51
+00:04:25,640 --> 00:04:26,933
+Wow.
+
+52
+00:04:27,058 --> 00:04:31,688
+And so the line segment
+from here to here--
+
+53
+00:04:34,649 --> 00:04:40,238
+so the length of this line segment
+if you have this point here--
+
+54
+00:04:40,363 --> 00:04:47,746
+so this is gamma of xi minus
+1, and this is gamma of xi.
+
+55
+00:04:47,871 --> 00:04:54,294
+Then the length here
+is the vector here.
+
+56
+00:04:54,419 --> 00:05:00,550
+So gamma of xi minus
+gamma of xi minus 1.
+
+57
+00:05:00,675 --> 00:05:02,511
+The length of this.
+
+58
+00:05:02,636 --> 00:05:06,348
+But this
+thing here is--
+
+59
+00:05:06,473 --> 00:05:09,976
+this is the point.
+
+60
+00:05:10,101 --> 00:05:10,519
+Sorry.
+
+61
+00:05:10,644 --> 00:05:11,478
+Yeah.
+
+62
+00:05:16,066 --> 00:05:18,610
+And the beginning
+point is this.
+
+63
+00:05:28,161 --> 00:05:31,790
+So this here-- so
+it's the length of this.
+
+64
+00:05:31,915 --> 00:05:38,922
+But the length of this by Pythagoras
+is the square of the coordinates.
+
+65
+00:05:46,680 --> 00:05:49,474
+And then taking the
+square root of that.
+
+66
+00:05:49,599 --> 00:05:54,145
+So this is what the length
+of the line segment here is.
+
+67
+00:06:02,696 --> 00:06:10,078
+But now, the mean value theorem tells
+you that this thing here is essentially
+
+68
+00:06:10,203 --> 00:06:15,041
+the derivative at some
+point in between these two.
+
+69
+00:06:18,336 --> 00:06:25,302
+It actually is equal to, if you will, the
+derivative at some intermediate point
+
+70
+00:06:27,804 --> 00:06:32,309
+times the length
+of that little interval.
+
+71
+00:06:32,434 --> 00:06:34,561
+This is this
+difference here.
+
+72
+00:06:34,686 --> 00:06:41,693
+And likewise-- so this is x, like
+this, some intermediate point.
+
+73
+00:06:42,902 --> 00:06:49,909
+And likewise for this, there's some
+intermediate point times the length here.
+
+74
+00:06:51,870 --> 00:06:54,372
+So this means that
+this little line segment
+
+75
+00:06:54,497 --> 00:07:01,504
+here, the length of this little
+line segment is equal to--
+
+76
+00:07:06,009 --> 00:07:09,554
+and you see that when
+you take this thing here
+
+77
+00:07:09,679 --> 00:07:13,475
+and you square it,
+then you can factor out.
+
+78
+00:07:13,600 --> 00:07:15,393
+So let me just
+write it out.
+
+79
+00:07:15,518 --> 00:07:16,895
+So you take
+this thing here.
+
+80
+00:07:17,020 --> 00:07:23,985
+So it's f prime, like this,
+squared, delta xi squared plus,
+
+81
+00:07:27,489 --> 00:07:34,496
+and then g prime
+squared delta xi squared.
+
+82
+00:07:37,248 --> 00:07:39,709
+But now you can
+factor this out.
+
+83
+00:07:39,834 --> 00:07:46,841
+So you can write this as
+square root of delta xi squared,
+
+84
+00:07:48,259 --> 00:07:55,392
+and then f prime, like
+this, squared plus g
+
+85
+00:07:55,517 --> 00:08:00,897
+prime in this
+intermediate point squared.
+
+86
+00:08:01,022 --> 00:08:03,358
+And this here factors
+out both of them.
+
+87
+00:08:03,483 --> 00:08:08,613
+And so now you can just-- when you take
+the square root, it actually goes out as--
+
+88
+00:08:08,738 --> 00:08:10,699
+this is anyway
+positive.
+
+89
+00:08:10,824 --> 00:08:12,701
+So it becomes
+like this.
+
+90
+00:08:17,497 --> 00:08:24,504
+And now the functions g prime
+and f prime are both continuous.
+
+91
+00:08:27,424 --> 00:08:33,263
+So this thing here is roughly
+what it is at one of the endpoints.
+
+92
+00:08:33,388 --> 00:08:39,644
+So this here is roughly
+equal to, like this.
+
+93
+00:08:39,769 --> 00:08:41,980
+And then it's
+like one endpoint.
+
+94
+00:08:42,105 --> 00:08:43,815
+Or you can
+even take the--
+
+95
+00:08:43,940 --> 00:08:44,315
+yeah.
+
+96
+00:08:44,441 --> 00:08:45,984
+So it's like
+an endpoint.
+
+97
+00:08:52,657 --> 00:08:55,702
+And so you see that this thing
+here now, when you sum up--
+
+98
+00:08:58,913 --> 00:09:02,584
+when you sum up all of
+these over this partition
+
+99
+00:09:02,709 --> 00:09:09,632
+and you let the partition--
+the delta xi goes to 0,
+
+100
+00:09:09,758 --> 00:09:13,762
+then this here is going
+to converge to the integral
+
+101
+00:09:13,887 --> 00:09:20,894
+from a to b of the square root
+of f prime of s squared plus g
+
+102
+00:09:24,022 --> 00:09:29,652
+prime of s
+squared ds.
+
+103
+00:09:29,778 --> 00:09:31,279
+So that's why.
+
+104
+00:09:31,404 --> 00:09:33,990
+So you take
+this little curve.
+
+105
+00:09:34,115 --> 00:09:35,200
+It's parameterized.
+
+106
+00:09:35,325 --> 00:09:37,786
+So you take the curve
+parameterized by a to b.
+
+107
+00:09:37,911 --> 00:09:42,665
+You're looking
+at a partition.
+
+108
+00:09:42,791 --> 00:09:47,295
+And then, on each
+of these little intervals,
+
+109
+00:09:47,420 --> 00:09:53,301
+you approximate the
+curve by the line segment.
+
+110
+00:09:53,426 --> 00:09:57,138
+And then you let the--
+as you let this refinement--
+
+111
+00:09:57,263 --> 00:10:03,561
+the length of these
+individual intervals goes to 0,
+
+112
+00:10:03,686 --> 00:10:08,149
+then actually this
+approximation will have a limit.
+
+113
+00:10:08,274 --> 00:10:11,069
+And that limit
+is this integral.
+
+114
+00:10:11,194 --> 00:10:16,699
+So that's why we define
+it to be the arc length.
+
+115
+00:10:16,825 --> 00:10:17,909
+OK.
+
+116
+00:10:18,034 --> 00:10:19,702
+So that's
+arc length.
+
+117
+00:10:19,828 --> 00:10:22,330
+And so let's look at
+an example of this.
+
+118
+00:10:29,128 --> 00:10:30,964
+So we'll look at
+two examples.
+
+119
+00:10:31,089 --> 00:10:36,386
+Let me first look at the
+case where f of s is equal to s
+
+120
+00:10:36,511 --> 00:10:43,518
+and g of s is
+equal to s squared.
+
+121
+00:10:44,936 --> 00:10:46,271
+Then I have that.
+
+122
+00:10:46,396 --> 00:10:48,314
+So then the
+curve is--
+
+123
+00:10:48,439 --> 00:10:54,028
+so the curve gamma of
+s is s comma s squared.
+
+124
+00:10:54,153 --> 00:11:01,160
+And f prime of s is equal to 1
+and g prime of s is equal to 2s.
+
+125
+00:11:03,788 --> 00:11:06,374
+And so this
+means that--
+
+126
+00:11:06,499 --> 00:11:13,006
+and let's say that it's
+parameterized, s here, from 0 to 1.
+
+127
+00:11:13,131 --> 00:11:15,800
+So then the length
+here of this curve
+
+128
+00:11:15,925 --> 00:11:20,680
+is the integral from 0 to
+1 and then square root.
+
+129
+00:11:20,805 --> 00:11:23,641
+And then you have to
+take this thing here squared.
+
+130
+00:11:23,766 --> 00:11:30,899
+So that's 1 plus this
+here, 2s squared, ds.
+
+131
+00:11:31,024 --> 00:11:38,031
+So this is-- and it's this
+integral here, 1 plus 4s squared.
+
+132
+00:11:39,657 --> 00:11:41,743
+So that's the
+arc length.
+
+133
+00:11:41,868 --> 00:11:44,746
+So it's given
+us this integral.
+
+134
+00:11:44,871 --> 00:11:51,836
+The second example I want to look at for
+arc length is if you have the unit circle.
+
+135
+00:11:56,674 --> 00:11:58,760
+So suppose that you
+have the unit circle.
+
+136
+00:12:03,389 --> 00:12:05,892
+So here you
+have one.
+
+137
+00:12:06,017 --> 00:12:08,853
+So this is supposed
+to be the unit circle.
+
+138
+00:12:08,978 --> 00:12:15,401
+So it's x squared plus
+y squared equal to 1.
+
+139
+00:12:15,526 --> 00:12:18,029
+It's a unit circle
+centered at the origin.
+
+140
+00:12:20,615 --> 00:12:27,622
+Now, this means that if you take a
+point, then y here is-- so this here means
+
+141
+00:12:31,459 --> 00:12:38,466
+that y is given in terms of x, where that
+y squared is equal to 1 minus x squared.
+
+142
+00:12:40,510 --> 00:12:44,806
+And so if you assuming
+that you are in this upper,
+
+143
+00:12:44,931 --> 00:12:51,187
+where y is positive--
+so if y here is positive--
+
+144
+00:12:51,312 --> 00:12:58,277
+then you're looking at y equal to
+square root of 1 minus x squared.
+
+145
+00:12:58,403 --> 00:13:05,410
+So in this part here, where y is
+positive, you have the curve--
+
+146
+00:13:06,494 --> 00:13:12,250
+this part here
+of the unit circle.
+
+147
+00:13:12,375 --> 00:13:16,462
+This one here is given
+by the parametrization
+
+148
+00:13:16,587 --> 00:13:23,594
+gamma of s equal to s, and then
+square root of 1 minus s squared.
+
+149
+00:13:26,639 --> 00:13:30,935
+And s here is
+now running--
+
+150
+00:13:31,060 --> 00:13:32,478
+s is the first
+coordinate.
+
+151
+00:13:32,603 --> 00:13:35,314
+So it's between
+minus 1 and 1.
+
+152
+00:13:35,440 --> 00:13:40,778
+So s here is between
+minus 1 and 1.
+
+153
+00:13:40,903 --> 00:13:42,488
+OK.
+
+154
+00:13:42,613 --> 00:13:48,786
+Now suppose that
+you take some x here.
+
+155
+00:13:48,911 --> 00:13:51,622
+And suppose that
+you want to look at,
+
+156
+00:13:51,748 --> 00:13:55,376
+what is the arc length
+of this part of the circle?
+
+157
+00:13:55,501 --> 00:14:00,840
+Well, then, in
+this case, if you're
+
+158
+00:14:00,965 --> 00:14:03,885
+looking at the arc length
+of this part of the circle--
+
+159
+00:14:04,010 --> 00:14:10,391
+let's call that
+arc length theta.
+
+160
+00:14:10,516 --> 00:14:15,271
+So theta here is
+equal to this part.
+
+161
+00:14:15,396 --> 00:14:19,901
+It's not
+parameterized like this.
+
+162
+00:14:20,026 --> 00:14:21,486
+But x here is--
+
+163
+00:14:21,611 --> 00:14:23,446
+so this here is--
+
+164
+00:14:23,571 --> 00:14:28,534
+so length of gamma.
+
+165
+00:14:28,659 --> 00:14:35,500
+But now gamma-- by now,
+s here is running from x to 1.
+
+166
+00:14:35,625 --> 00:14:41,881
+Because x is the first
+coordinate and it's running from--
+
+167
+00:14:42,006 --> 00:14:47,970
+the first coordinate is running
+from x, from this point, this here, to 1.
+
+168
+00:14:51,808 --> 00:14:56,562
+And so now, let's try
+to calculate this length,
+
+169
+00:14:56,687 --> 00:14:59,732
+or at least write it
+up as an integral.
+
+170
+00:14:59,857 --> 00:15:05,113
+So if we write it up as
+an integral, we have that--
+
+171
+00:15:05,238 --> 00:15:12,245
+so in this case-- so gamma s is equal
+to s square root of 1 minus s squared.
+
+172
+00:15:13,246 --> 00:15:19,585
+And so if we define f
+of s equal to s and g of s
+
+173
+00:15:19,710 --> 00:15:27,385
+equal to square root of 1 minus
+s squared, then we take f prime--
+
+174
+00:15:27,510 --> 00:15:34,016
+well, that's equal
+to 1-- and g prime.
+
+175
+00:15:34,142 --> 00:15:36,394
+So then we use
+the chain rule.
+
+176
+00:15:36,519 --> 00:15:43,818
+So this is equal to 1 over 2
+square root of 1 minus s squared.
+
+177
+00:15:43,943 --> 00:15:46,988
+And then we have to take
+the derivative of this also.
+
+178
+00:15:47,113 --> 00:15:51,742
+So this is times
+minus 2s, like that.
+
+179
+00:15:55,288 --> 00:15:58,332
+And so this here is, of
+course, then equal to.
+
+180
+00:15:58,457 --> 00:15:59,876
+The 2 cancels.
+
+181
+00:16:00,001 --> 00:16:04,797
+And you're getting minus s over
+square root of 1 minus s squared.
+
+182
+00:16:09,051 --> 00:16:12,096
+And so now, if
+you're looking at--
+
+183
+00:16:12,221 --> 00:16:19,228
+so f prime squared plus g prime
+squared, this is equal to f is 1.
+
+184
+00:16:20,688 --> 00:16:24,275
+So this is 1 plus this
+thing here squared.
+
+185
+00:16:24,400 --> 00:16:26,485
+So this is
+s squared.
+
+186
+00:16:26,611 --> 00:16:33,534
+And then the denominator squared
+is just, of course, 1 minus s squared.
+
+187
+00:16:33,659 --> 00:16:40,708
+And we can now put it
+with a common denominator.
+
+188
+00:16:40,833 --> 00:16:44,462
+And so you see that
+this is 1 minus s squared.
+
+189
+00:16:44,587 --> 00:16:45,838
+1 minus s squared.
+
+190
+00:16:45,963 --> 00:16:48,049
+That's how
+you write 1.
+
+191
+00:16:48,174 --> 00:16:52,303
+And then plus s squared
+1 minus s squared.
+
+192
+00:16:52,428 --> 00:16:59,352
+And so you see that this whole thing is
+the s squared cancel in the denominator.
+
+193
+00:16:59,477 --> 00:17:03,773
+And so you're getting 1
+over 1 minus s squared.
+
+194
+00:17:06,943 --> 00:17:11,489
+And so this means
+that the integral--
+
+195
+00:17:11,614 --> 00:17:13,491
+so this means
+that the integral--
+
+196
+00:17:17,703 --> 00:17:19,163
+so this
+length here--
+
+197
+00:17:22,291 --> 00:17:25,461
+and the length is--
+
+198
+00:17:25,586 --> 00:17:29,590
+so actually, we call
+the length theta.
+
+199
+00:17:29,715 --> 00:17:32,885
+And it will be clear in
+a minute why I do this.
+
+200
+00:17:33,010 --> 00:17:39,058
+So the length here is then
+the integral from x to 1.
+
+201
+00:17:39,183 --> 00:17:45,690
+And then it is of
+the square root.
+
+202
+00:17:45,815 --> 00:17:49,151
+So it's supposed to be the
+square root of this thing here.
+
+203
+00:17:49,277 --> 00:17:51,654
+So it's the
+square root.
+
+204
+00:17:51,779 --> 00:17:58,160
+So if you will, it's 1 square
+root of 1 minus s squared ds.
+
+205
+00:18:02,039 --> 00:18:04,792
+So that's
+the length.
+
+206
+00:18:04,917 --> 00:18:11,048
+But if you think about it-- so
+you have here the unit circle again.
+
+207
+00:18:11,173 --> 00:18:16,345
+What we now calculated
+was that we take some x here,
+
+208
+00:18:16,470 --> 00:18:22,184
+and then we calculate the
+length of this piece here.
+
+209
+00:18:22,310 --> 00:18:24,812
+Well, that
+piece is--
+
+210
+00:18:24,937 --> 00:18:27,606
+this here is also--
+
+211
+00:18:27,732 --> 00:18:29,942
+this is how
+you define.
+
+212
+00:18:30,067 --> 00:18:31,819
+If you will, this
+is the angle.
+
+213
+00:18:34,780 --> 00:18:38,200
+So theta is
+the angle.
+
+214
+00:18:38,326 --> 00:18:41,662
+And so you
+see that--
+
+215
+00:18:41,787 --> 00:18:47,376
+so theta here
+is the angle.
+
+216
+00:18:47,501 --> 00:18:52,673
+And x here--
+x here is--
+
+217
+00:18:52,798 --> 00:18:54,050
+and this
+point here--
+
+218
+00:18:54,175 --> 00:19:01,182
+sorry, this point here is cosine to
+the angle comma sine to the angle.
+
+219
+00:19:04,769 --> 00:19:06,187
+That's this piece.
+
+220
+00:19:06,312 --> 00:19:12,943
+So this means that x is actually
+cosine through the angle.
+
+221
+00:19:20,993 --> 00:19:26,415
+So this means
+that theta here--
+
+222
+00:19:26,540 --> 00:19:33,255
+in terms of x, theta
+is the inverse function.
+
+223
+00:19:33,381 --> 00:19:40,137
+So it's what's called
+arc cosine to x.
+
+224
+00:19:40,262 --> 00:19:45,434
+So this arccosine, it means
+that it's the inverse function.
+
+225
+00:19:45,559 --> 00:19:51,816
+If you take the inverse function
+on both sides of this then--
+
+226
+00:19:51,941 --> 00:19:54,485
+so if you take the
+inverse function--
+
+227
+00:19:54,610 --> 00:19:57,696
+so arccosine.
+
+228
+00:19:57,822 --> 00:20:00,574
+So you get arccosine
+to x on this side.
+
+229
+00:20:00,699 --> 00:20:08,457
+This side, you're getting
+arccosine and then cosine to theta.
+
+230
+00:20:08,582 --> 00:20:13,295
+But these two functions
+together gives you the identity.
+
+231
+00:20:13,421 --> 00:20:16,006
+So this is
+just theta.
+
+232
+00:20:16,132 --> 00:20:16,966
+OK.
+
+233
+00:20:20,177 --> 00:20:20,678
+OK.
+
+234
+00:20:20,803 --> 00:20:28,269
+So in other words, what
+you have is that arccosine to x
+
+235
+00:20:28,394 --> 00:20:35,401
+is given as the integral from x to 1 1
+over square root of 1 minus s squared ds.
+
+236
+00:20:38,988 --> 00:20:44,076
+So you have this formula
+here, which is not so surprising.
+
+237
+00:20:44,201 --> 00:20:46,662
+But anyway, you
+can get it from this.
+
+238
+00:20:46,787 --> 00:20:51,917
+And so now you can get it-- so now,
+the fundamental theorem of calculus.
+
+239
+00:20:52,042 --> 00:20:59,049
+So by the fundamental theorem
+of calculus, then you have that.
+
+240
+00:21:09,935 --> 00:21:15,524
+So if you have a function
+that is given like an integral
+
+241
+00:21:15,649 --> 00:21:20,571
+like this, then this thing
+here is the derivative.
+
+242
+00:21:20,696 --> 00:21:23,073
+That's what the fundamental
+theorem of calculus say.
+
+243
+00:21:23,199 --> 00:21:25,576
+Except you have to be a
+little bit careful because this
+
+244
+00:21:25,701 --> 00:21:28,496
+is if the variable
+is up here.
+
+245
+00:21:28,621 --> 00:21:30,748
+But now it's
+down here.
+
+246
+00:21:30,873 --> 00:21:36,170
+Because it's down here,
+the derivative is minus this.
+
+247
+00:21:36,295 --> 00:21:36,670
+OK.
+
+248
+00:21:36,795 --> 00:21:38,380
+Let me
+explain that.
+
+249
+00:21:38,506 --> 00:21:43,260
+So you get from the
+fundamental theorem of calculus,
+
+250
+00:21:43,385 --> 00:21:48,015
+the derivative of this function,
+I claim, is minus this thing here.
+
+251
+00:21:54,188 --> 00:21:56,899
+And then this should
+be evaluated at x.
+
+252
+00:21:57,024 --> 00:22:03,405
+This is the arccosine
+at x is equal to that.
+
+253
+00:22:03,531 --> 00:22:05,407
+So now let's
+just see that.
+
+254
+00:22:05,533 --> 00:22:07,034
+So why is
+this the case?
+
+255
+00:22:07,159 --> 00:22:14,166
+So you take-- so remember that if
+you have a function f of x and this is
+
+256
+00:22:20,965 --> 00:22:27,179
+given as you're integrating
+from some a to some x, a is fixed.
+
+257
+00:22:27,304 --> 00:22:33,519
+And then you're integrating
+a function like this.
+
+258
+00:22:33,644 --> 00:22:35,396
+Assuming that
+the function is nice,
+
+259
+00:22:35,521 --> 00:22:42,236
+et cetera, then we have that the
+fundamental theorem of calculus--
+
+260
+00:22:42,361 --> 00:22:44,530
+fundamental
+theorem of calculus--
+
+261
+00:22:44,655 --> 00:22:51,495
+the derivative of
+this function is little f.
+
+262
+00:22:51,620 --> 00:22:53,747
+But suppose
+I now switch.
+
+263
+00:22:53,872 --> 00:23:00,379
+So now suppose I now look-- so
+I don't look at this, but I look at--
+
+264
+00:23:00,504 --> 00:23:07,511
+suppose that g of x is
+the integral from x to a--
+
+265
+00:23:09,763 --> 00:23:12,141
+let's call it x to b, just
+because we usually
+
+266
+00:23:12,266 --> 00:23:20,065
+have the endpoint
+as the last point, as b.
+
+267
+00:23:20,190 --> 00:23:23,360
+So suppose that the
+function is like this.
+
+268
+00:23:23,485 --> 00:23:25,863
+What is the
+derivative?
+
+269
+00:23:25,988 --> 00:23:29,950
+But this is just the
+fundamental theorem.
+
+270
+00:23:30,075 --> 00:23:37,082
+But one of the rules we had writing the
+integral is we can write this one here.
+
+271
+00:23:38,292 --> 00:23:41,795
+So here I'm thinking
+about that a function little f
+
+272
+00:23:41,920 --> 00:23:44,632
+is defined on some
+interval from a to b.
+
+273
+00:23:48,218 --> 00:23:51,805
+And I can rewrite this
+thing here in this form
+
+274
+00:23:51,930 --> 00:23:55,351
+here because I can just
+think about this thing
+
+275
+00:23:55,476 --> 00:24:02,441
+here as the integral
+from a to b of f of s.
+
+276
+00:24:04,318 --> 00:24:04,985
+So sorry.
+
+277
+00:24:05,110 --> 00:24:06,654
+Let me write
+it over here.
+
+278
+00:24:16,163 --> 00:24:22,544
+So I'm just making the trivial
+observation that we have--
+
+279
+00:24:22,670 --> 00:24:28,467
+so if we have a function
+from a to b into R,
+
+280
+00:24:28,592 --> 00:24:32,971
+and we have some x
+that lie between a and b,
+
+281
+00:24:33,097 --> 00:24:36,141
+then we proved that
+the integral from a
+
+282
+00:24:36,266 --> 00:24:43,440
+to b of f, this thing here, is
+equal to the integral from a
+
+283
+00:24:43,565 --> 00:24:50,531
+to x plus the
+integral from x to b.
+
+284
+00:24:55,577 --> 00:25:00,833
+That was one of the
+rules, that if you take this--
+
+285
+00:25:00,958 --> 00:25:03,794
+if you have a dividing
+point in this interval, then
+
+286
+00:25:03,919 --> 00:25:06,296
+you could integrate
+over the first half
+
+287
+00:25:06,422 --> 00:25:11,927
+and then add the
+integral of the second half.
+
+288
+00:25:12,052 --> 00:25:17,391
+But this thing here just tells
+you that this thing here you
+
+289
+00:25:17,516 --> 00:25:19,768
+can rewrite as
+this minus that.
+
+290
+00:25:19,893 --> 00:25:26,984
+So you have that the
+integral from x to b f of s ds
+
+291
+00:25:27,109 --> 00:25:32,614
+is equal to the integral
+from a to b f of s ds
+
+292
+00:25:32,740 --> 00:25:39,747
+minus the integral
+from a to x f of s ds.
+
+293
+00:25:44,251 --> 00:25:46,587
+And so a and
+b are fixed.
+
+294
+00:25:46,712 --> 00:25:52,885
+And when you think about this thing here
+as a function of x, then it's equal to--
+
+295
+00:25:53,010 --> 00:25:54,845
+this is just
+a constant.
+
+296
+00:25:54,970 --> 00:25:56,263
+And then
+minus this.
+
+297
+00:25:56,388 --> 00:26:00,309
+So when you take the derivative
+of this, this is a constant.
+
+298
+00:26:00,434 --> 00:26:02,519
+So this
+derivative is 0.
+
+299
+00:26:02,644 --> 00:26:04,354
+The derivative
+of this, well, that
+
+300
+00:26:04,480 --> 00:26:07,608
+is straight the fundamental
+theorem of calculus.
+
+301
+00:26:07,733 --> 00:26:12,613
+And because of this
+sign, you get minus f.
+
+302
+00:26:12,738 --> 00:26:19,328
+And so that's what I applied over here,
+that if it is of this form here, then
+
+303
+00:26:19,453 --> 00:26:26,126
+the derivative of this
+function is minus little f.
+
+304
+00:26:26,251 --> 00:26:27,085
+OK?
+
+305
+00:26:30,547 --> 00:26:30,923
+OK.
+
+306
+00:26:31,048 --> 00:26:33,967
+So this was--
+this is so--
+
+307
+00:26:34,092 --> 00:26:38,555
+so this is how the angle
+is defined, if you will.
+
+308
+00:26:38,680 --> 00:26:44,686
+The angle is defined as
+the arc length of the curve.
+
+309
+00:26:44,812 --> 00:26:48,524
+And we can calculate it
+using this formula here.
+
+310
+00:26:48,649 --> 00:26:50,692
+And we're
+getting a nice--
+
+311
+00:26:54,738 --> 00:26:59,117
+I mean, we know
+what this arccosine--
+
+312
+00:26:59,243 --> 00:27:01,537
+we know actually what
+the derivative is just
+
+313
+00:27:01,662 --> 00:27:05,666
+from this arc length and the
+fundamental theorem of calculus.
+
+314
+00:27:05,791 --> 00:27:07,209
+OK.
+
+315
+00:27:07,334 --> 00:27:11,880
+The next thing I want to
+talk about is I want to talk
+
+316
+00:27:12,005 --> 00:27:16,510
+about pointwise and uniform
+convergence of functions.
+
+317
+00:27:16,635 --> 00:27:19,930
+So you have a
+sequence of functions.
+
+318
+00:27:26,603 --> 00:27:29,273
+You have a sequence
+of functions fn.
+
+319
+00:27:32,901 --> 00:27:39,908
+So suppose you have some interval I,
+and you have a sequence of functions fn.
+
+320
+00:27:45,706 --> 00:27:51,545
+And you have another
+function f also on this interval.
+
+321
+00:27:54,506 --> 00:27:57,217
+Then we say-- so
+this is the definition.
+
+322
+00:28:01,221 --> 00:28:08,228
+We say that the sequence here converges
+to f pointwise if, for all x fixed--
+
+323
+00:28:22,951 --> 00:28:24,661
+if you're
+looking at this--
+
+324
+00:28:24,786 --> 00:28:30,500
+so x here, think about x as being--
+x could be anything, but it is fixed.
+
+325
+00:28:30,626 --> 00:28:33,670
+And then you're looking
+at this sequence here.
+
+326
+00:28:33,795 --> 00:28:37,424
+So this is a sequence of real
+numbers because x is fixed.
+
+327
+00:28:37,549 --> 00:28:42,471
+Then you want this thing
+here to converge to f of x.
+
+328
+00:28:42,596 --> 00:28:42,971
+Yeah?
+
+329
+00:28:43,096 --> 00:28:43,639
+AUDIENCE: Sorry.
+
+330
+00:28:43,764 --> 00:28:45,724
+I had a quick question
+about the last thing.
+
+331
+00:28:45,849 --> 00:28:51,188
+So how do you know that
+the integral of a to b fs ds is 0?
+
+332
+00:28:51,313 --> 00:28:52,981
+TOBIAS
+COLDING: So no.
+
+333
+00:28:53,106 --> 00:28:58,779
+So the thing is that what
+we're looking at here--
+
+334
+00:28:58,904 --> 00:28:59,905
+so I was asking--
+
+335
+00:29:02,407 --> 00:29:04,284
+so this here is--
+
+336
+00:29:04,409 --> 00:29:06,244
+so if you have a
+function, capital F,
+
+337
+00:29:06,370 --> 00:29:09,539
+that is given like this, the
+fundamental theorem of calculus
+
+338
+00:29:09,665 --> 00:29:11,833
+gives you what
+the derivative is.
+
+339
+00:29:11,959 --> 00:29:15,253
+So I'm just asking,
+suppose that the function--
+
+340
+00:29:15,379 --> 00:29:20,801
+that the variable was not
+up here but it was down here.
+
+341
+00:29:20,926 --> 00:29:22,594
+What is the
+derivative?
+
+342
+00:29:22,719 --> 00:29:27,975
+And so in order to figure out
+that derivative, I'm just using that--
+
+343
+00:29:28,100 --> 00:29:33,397
+so if I was integrating over the
+whole interval, a and b are fixed.
+
+344
+00:29:33,522 --> 00:29:37,901
+So this is just some
+number, whatever it is.
+
+345
+00:29:38,026 --> 00:29:40,195
+But it's
+probably not 0.
+
+346
+00:29:40,320 --> 00:29:43,490
+I mean, it generally wouldn't
+be 0, but it's just some constant.
+
+347
+00:29:43,615 --> 00:29:49,037
+And so for each x you
+get the same constant here.
+
+348
+00:29:49,162 --> 00:29:52,457
+And then it's equal
+to this plus that.
+
+349
+00:29:52,582 --> 00:29:55,043
+But this is what
+we're interested in.
+
+350
+00:29:55,168 --> 00:29:57,379
+So I'm just moving this
+1 over on the other side.
+
+351
+00:29:57,504 --> 00:29:58,880
+So I get this
+thing here.
+
+352
+00:29:59,006 --> 00:30:01,466
+But remember, this
+here is a constant.
+
+353
+00:30:01,591 --> 00:30:03,760
+So when you take
+the derivative, it's 0.
+
+354
+00:30:07,973 --> 00:30:08,348
+OK.
+
+355
+00:30:08,473 --> 00:30:09,141
+So--
+
+356
+00:30:09,266 --> 00:30:09,850
+AUDIENCE: For
+this problem--
+
+357
+00:30:09,975 --> 00:30:10,350
+TOBIAS
+COLDING: Yeah?
+
+358
+00:30:10,475 --> 00:30:12,185
+AUDIENCE: --if you
+were to just substitute--
+
+359
+00:30:12,310 --> 00:30:14,521
+set b equal to a,
+then wouldn't you
+
+360
+00:30:14,646 --> 00:30:18,025
+just get that a equal
+integral from a to a goes to 0?
+
+361
+00:30:18,150 --> 00:30:19,192
+And then you
+can get this--
+
+362
+00:30:19,317 --> 00:30:21,069
+TOBIAS COLDING:
+But that's-- but if--
+
+363
+00:30:21,194 --> 00:30:22,029
+right.
+
+364
+00:30:24,531 --> 00:30:26,158
+If b is
+equal to a--
+
+365
+00:30:29,619 --> 00:30:32,080
+if b is equal
+to a, yeah.
+
+366
+00:30:32,205 --> 00:30:33,999
+I mean,
+but it's not.
+
+367
+00:30:34,124 --> 00:30:38,336
+I mean, so then this interval
+is just a trivial interval.
+
+368
+00:30:38,462 --> 00:30:39,004
+AUDIENCE: Right.
+
+369
+00:30:39,129 --> 00:30:41,882
+But doesn't it allow you to
+get to the same identity there?
+
+370
+00:30:42,007 --> 00:30:42,799
+TOBIAS
+COLDING: Right.
+
+371
+00:30:42,924 --> 00:30:45,135
+But the thing is--
+so the reason why--
+
+372
+00:30:45,260 --> 00:30:47,095
+so why did I
+want to do it?
+
+373
+00:30:47,220 --> 00:30:47,637
+Yes.
+
+374
+00:30:47,763 --> 00:30:53,435
+But it's like-- but it's kind
+of using something implicitly.
+
+375
+00:30:53,560 --> 00:30:54,311
+You see
+what I mean?
+
+376
+00:30:54,436 --> 00:30:57,564
+I'm assuming that
+x is between a and b
+
+377
+00:30:57,689 --> 00:31:02,194
+because when we took
+this interval, if x is not
+
+378
+00:31:02,319 --> 00:31:03,904
+between a, b, we
+have to figure out,
+
+379
+00:31:04,029 --> 00:31:07,616
+what the hell do we mean
+by this sort of integral anyway?
+
+380
+00:31:07,741 --> 00:31:12,245
+And so, yes, it works, even
+if you have the ordering
+
+381
+00:31:12,370 --> 00:31:17,834
+differently, but you just have
+to-- all I want to point out here
+
+382
+00:31:17,959 --> 00:31:21,505
+is that if it is
+downstairs and not
+
+383
+00:31:21,630 --> 00:31:26,134
+upstairs, you have to
+just remember the sign.
+
+384
+00:31:26,259 --> 00:31:27,094
+OK.
+
+385
+00:31:30,055 --> 00:31:30,430
+OK.
+
+386
+00:31:30,555 --> 00:31:35,852
+So this here-- so I have a
+sequence of functions on the interval.
+
+387
+00:31:35,977 --> 00:31:39,481
+I have another function
+on the same interval.
+
+388
+00:31:39,606 --> 00:31:45,320
+And I will say that this
+sequence is converging pointwise
+
+389
+00:31:45,445 --> 00:31:50,158
+to f if for all x fixed,
+when we're looking
+
+390
+00:31:50,283 --> 00:31:54,496
+at this sequence,
+it converges to that.
+
+391
+00:31:54,621 --> 00:31:57,624
+And so let me look at
+two examples of that.
+
+392
+00:32:00,669 --> 00:32:04,464
+So the first
+one is--
+
+393
+00:32:15,016 --> 00:32:19,980
+so the first example
+I want to look at,
+
+394
+00:32:20,105 --> 00:32:27,821
+this is where the functions
+fn of x is equal to x to the n.
+
+395
+00:32:27,946 --> 00:32:32,534
+And x here is
+between 0 and 1.
+
+396
+00:32:36,121 --> 00:32:43,128
+And so this is my fn and
+my function f, which is now,
+
+397
+00:32:44,796 --> 00:32:47,465
+of course, also a
+function on this interval.
+
+398
+00:32:47,591 --> 00:32:54,598
+This is equal to 0 if x is bigger or
+equal to 0 but strictly less than 1.
+
+399
+00:32:59,227 --> 00:33:05,233
+And it's 1 if x
+is equal to 1.
+
+400
+00:33:05,358 --> 00:33:06,902
+OK.
+
+401
+00:33:07,027 --> 00:33:10,572
+So of course, this
+function f is not continuous.
+
+402
+00:33:10,697 --> 00:33:12,240
+The other ones
+are continuous.
+
+403
+00:33:15,952 --> 00:33:22,959
+Now, I claim that this sequence-- so the
+sequence fn is converging pointwise to f.
+
+404
+00:33:28,798 --> 00:33:34,846
+So fn converges
+to f pointwise.
+
+405
+00:33:39,100 --> 00:33:44,231
+Because if
+you fix x--
+
+406
+00:33:44,356 --> 00:33:51,363
+let's say, fix x, and let's
+assume that it's between--
+
+407
+00:33:56,660 --> 00:34:01,998
+sorry, it's between 0--
+it's strictly less than 1.
+
+408
+00:34:02,123 --> 00:34:04,876
+So you're fixing x.
+
+409
+00:34:05,001 --> 00:34:09,965
+And let's first deal with the case
+where that x is strictly less than 1.
+
+410
+00:34:10,090 --> 00:34:12,175
+Well, if I'm looking
+at x to the n--
+
+411
+00:34:12,300 --> 00:34:14,678
+so it takes some
+small number.
+
+412
+00:34:14,803 --> 00:34:17,305
+Small just means that
+it's strictly less than 1.
+
+413
+00:34:17,430 --> 00:34:20,392
+And I multiply
+it by itself n time.
+
+414
+00:34:20,517 --> 00:34:22,602
+Well, that
+certainly goes to 0.
+
+415
+00:34:26,606 --> 00:34:33,530
+If x here is fixed but
+it's not 1, then x to the n.
+
+416
+00:34:33,655 --> 00:34:36,866
+If x is 1, then
+this here is still 1.
+
+417
+00:34:40,954 --> 00:34:42,789
+So you see that
+in this case--
+
+418
+00:34:42,914 --> 00:34:46,751
+so this here is
+f to the n of x.
+
+419
+00:34:46,876 --> 00:34:50,046
+And this
+here is f of x.
+
+420
+00:34:50,171 --> 00:34:53,258
+So these things here, I mean,
+they're actually equal to this.
+
+421
+00:34:53,383 --> 00:34:55,343
+So in particular,
+they converge.
+
+422
+00:34:55,468 --> 00:34:59,681
+And this here
+is what f of x is.
+
+423
+00:34:59,806 --> 00:35:04,978
+And this here
+is, again, fn of x.
+
+424
+00:35:05,103 --> 00:35:08,940
+So you have that this
+sequence of functions
+
+425
+00:35:09,065 --> 00:35:13,570
+converge to this
+slightly crazy function.
+
+426
+00:35:13,695 --> 00:35:15,405
+So that's the
+first example.
+
+427
+00:35:15,530 --> 00:35:16,865
+They converge
+pointwise.
+
+428
+00:35:19,868 --> 00:35:24,789
+The next example I
+want to look at is--
+
+429
+00:35:28,460 --> 00:35:35,842
+so the next example is
+where the functions are--
+
+430
+00:35:35,967 --> 00:35:38,511
+you're just
+summing here.
+
+431
+00:35:38,636 --> 00:35:39,137
+You're summing.
+
+432
+00:35:39,262 --> 00:35:46,394
+You just take the power series
+for the exponential function.
+
+433
+00:35:46,519 --> 00:35:51,483
+So you're summing
+where k is equal to 1 to n.
+
+434
+00:35:51,608 --> 00:35:54,611
+And that's
+my fn of x.
+
+435
+00:35:57,197 --> 00:36:04,204
+And then my f of x is the infinite
+sum, which is the exponential function.
+
+436
+00:36:06,581 --> 00:36:10,794
+And we have already
+proved that if you fix x--
+
+437
+00:36:10,919 --> 00:36:12,212
+so we fix x--
+
+438
+00:36:12,337 --> 00:36:19,344
+then this fn here of x converges
+to f of x for each fixed x.
+
+439
+00:36:20,553 --> 00:36:23,306
+For each fixed x.
+
+440
+00:36:30,980 --> 00:36:38,655
+So this sequence of functions pointwise
+converges to the exponential function.
+
+441
+00:36:38,780 --> 00:36:42,617
+So this is one notion of
+convergence for functions.
+
+442
+00:36:42,742 --> 00:36:46,538
+And there's another
+notion that is also useful.
+
+443
+00:36:46,663 --> 00:36:48,248
+They're
+both useful.
+
+444
+00:36:48,373 --> 00:36:49,916
+The other one
+is stronger.
+
+445
+00:36:50,041 --> 00:36:53,128
+And so of course, if you
+have the stronger version,
+
+446
+00:36:53,253 --> 00:36:57,590
+you often get
+something much better.
+
+447
+00:36:57,715 --> 00:36:58,967
+Oh, I shouldn't
+have erased this.
+
+448
+00:36:59,092 --> 00:37:00,593
+But anyway.
+
+449
+00:37:00,718 --> 00:37:05,348
+And so the
+second notion is--
+
+450
+00:37:05,473 --> 00:37:12,480
+so this is the notion
+of uniform convergence.
+
+451
+00:37:21,531 --> 00:37:27,495
+Uniform means
+that it's uniform in x.
+
+452
+00:37:27,620 --> 00:37:33,376
+So what we have here is we
+have a sequence of functions
+
+453
+00:37:33,501 --> 00:37:37,672
+and f defined on
+some interval into R.
+
+454
+00:37:37,797 --> 00:37:40,592
+And then we say that
+this sequence converges
+
+455
+00:37:40,717 --> 00:37:47,682
+to f uniformly if, for all
+epsilon greater than 0,
+
+456
+00:37:56,441 --> 00:38:00,778
+there exists a capital N
+so that if little n is bigger
+
+457
+00:38:00,904 --> 00:38:07,911
+than this capital N, then f of x minus
+fn of x is smaller than epsilon for all x.
+
+458
+00:38:16,669 --> 00:38:24,010
+And again, the
+uniformness, it holds for all x.
+
+459
+00:38:24,135 --> 00:38:28,181
+You can use the
+same capital N for all x.
+
+460
+00:38:33,019 --> 00:38:40,026
+And so now, now what you have
+is that if a sequence converges
+
+461
+00:38:45,532 --> 00:38:50,453
+uniformly, then it
+converges pointwise.
+
+462
+00:38:50,578 --> 00:38:58,002
+So we have the following lemma
+that follows directly from the definition.
+
+463
+00:38:58,127 --> 00:38:58,962
+So lemma.
+
+464
+00:39:01,506 --> 00:39:08,513
+So a uniform convergence of fn to f
+implies pointwise convergence of fn to f.
+
+465
+00:39:37,750 --> 00:39:38,209
+OK.
+
+466
+00:39:38,334 --> 00:39:43,214
+So uniform convergence
+implies pointwise convergence.
+
+467
+00:39:43,339 --> 00:39:44,799
+And that's clear.
+
+468
+00:39:44,924 --> 00:39:50,972
+That's really just the definition if I
+had written out what it means for--
+
+469
+00:39:51,097 --> 00:39:57,186
+so this here, I've written out what it
+means to have uniform convergence.
+
+470
+00:39:57,312 --> 00:40:01,065
+If it was pointwise convergence,
+then you have these functions again.
+
+471
+00:40:01,190 --> 00:40:04,277
+And you have that this
+converges to that pointwise.
+
+472
+00:40:04,402 --> 00:40:07,238
+It means that
+the sequence fn--
+
+473
+00:40:07,363 --> 00:40:12,201
+so once you fix x, then
+the sequence fn of x--
+
+474
+00:40:12,327 --> 00:40:19,334
+so once x is fixed, then
+these here converge to this.
+
+475
+00:40:23,838 --> 00:40:26,549
+But saying that this
+sequence here converge
+
+476
+00:40:26,674 --> 00:40:29,260
+means that for all
+epsilon greater than 0,
+
+477
+00:40:29,385 --> 00:40:35,683
+there exists an N. But this N is
+now allowed to depend on x so
+
+478
+00:40:35,808 --> 00:40:39,228
+that if little n is bigger
+than this capital N,
+
+479
+00:40:39,354 --> 00:40:46,235
+then fn of x minus f of
+x is smaller than epsilon.
+
+480
+00:40:46,361 --> 00:40:52,075
+So you see that clearly uniform
+convergence implies pointwise.
+
+481
+00:40:52,200 --> 00:40:55,703
+And again, uniform just
+means that this capital N
+
+482
+00:40:55,828 --> 00:40:58,331
+can be chosen to
+be the same for all x.
+
+483
+00:41:01,793 --> 00:41:04,712
+So now let's look
+at the examples.
+
+484
+00:41:04,837 --> 00:41:08,925
+Unfortunately, I erased
+the most important one.
+
+485
+00:41:09,050 --> 00:41:11,386
+So I will just go
+through it again.
+
+486
+00:41:11,511 --> 00:41:15,556
+Let me just talk about
+the example again.
+
+487
+00:41:15,682 --> 00:41:22,313
+And then we'll see why
+this example here does not.
+
+488
+00:41:22,438 --> 00:41:25,441
+So we have this
+example from before,
+
+489
+00:41:25,566 --> 00:41:32,407
+where the sequence of
+functions was x to the n.
+
+490
+00:41:32,532 --> 00:41:36,160
+And x here was
+between 0 and 1.
+
+491
+00:41:36,285 --> 00:41:43,126
+And then we had this function f that
+was this function that was not continuous.
+
+492
+00:41:43,251 --> 00:41:50,258
+But this function was given
+to be equal to 0 if x here
+
+493
+00:41:51,342 --> 00:41:58,349
+is strictly less than 1 and
+it was 1 if x is equal to 1.
+
+494
+00:41:59,600 --> 00:42:02,979
+That was this
+function f.
+
+495
+00:42:03,104 --> 00:42:08,901
+And we know-- we've already shown
+that the fn converges to f pointwise.
+
+496
+00:42:09,026 --> 00:42:12,029
+But we want
+to see now--
+
+497
+00:42:12,155 --> 00:42:19,162
+so I claim that fn
+does not converge.
+
+498
+00:42:21,330 --> 00:42:28,337
+So this does not
+converge uniformly to f.
+
+499
+00:42:29,672 --> 00:42:33,009
+We know already that
+it converges pointwise.
+
+500
+00:42:33,134 --> 00:42:38,931
+And I claim that this sequence
+does not converge uniformly.
+
+501
+00:42:39,056 --> 00:42:42,727
+So now, why
+is this the case?
+
+502
+00:42:42,852 --> 00:42:47,732
+Well, this is because, you
+see, by the intermediate value
+
+503
+00:42:47,857 --> 00:42:54,197
+theorem, the functions
+fn are continuous.
+
+504
+00:42:54,322 --> 00:42:57,366
+At 0, they take
+the value 0.
+
+505
+00:42:57,492 --> 00:43:00,161
+At 1, they take
+the value 1.
+
+506
+00:43:00,286 --> 00:43:04,373
+So for each n, by the
+intermediate value theorem--
+
+507
+00:43:22,225 --> 00:43:29,232
+since each fn is continuous,
+then there exists an xn,
+
+508
+00:43:40,201 --> 00:43:43,996
+but it really will
+depend on n.
+
+509
+00:43:44,121 --> 00:43:51,128
+So that fn of xn will
+take the value one half.
+
+510
+00:43:52,797 --> 00:43:55,091
+So the
+functions here--
+
+511
+00:43:55,216 --> 00:43:56,676
+this is the
+functions--
+
+512
+00:43:56,801 --> 00:43:57,385
+oops.
+
+513
+00:43:57,510 --> 00:44:00,179
+This is the
+functions.
+
+514
+00:44:00,304 --> 00:44:04,642
+This is the
+function fn.
+
+515
+00:44:04,767 --> 00:44:07,103
+At 0, it takes
+a value of 0.
+
+516
+00:44:07,228 --> 00:44:10,481
+At 1, it takes
+a value 1.
+
+517
+00:44:10,606 --> 00:44:15,987
+So there is somewhere
+where a half is achieved.
+
+518
+00:44:16,112 --> 00:44:18,072
+And this is at
+this-- it's here.
+
+519
+00:44:21,701 --> 00:44:22,994
+So you have that.
+
+520
+00:44:23,119 --> 00:44:27,415
+And again, this xn
+is depending on n.
+
+521
+00:44:27,540 --> 00:44:30,668
+And the thing is
+that as n gets large,
+
+522
+00:44:30,793 --> 00:44:35,923
+this point will have to
+move very close to 1.
+
+523
+00:44:36,048 --> 00:44:43,055
+But if you're now looking
+at fn of x minus f of x--
+
+524
+00:44:51,439 --> 00:44:52,690
+so we want to--
+
+525
+00:44:52,815 --> 00:44:55,109
+if it was converging
+uniformly, it
+
+526
+00:44:55,234 --> 00:45:01,699
+would mean that this difference here would
+be smaller than some epsilon for all x.
+
+527
+00:45:01,824 --> 00:45:08,581
+But if you're just looking
+at this point here, this
+
+528
+00:45:08,706 --> 00:45:16,505
+difference here is this point
+here, xn, will lie strictly--
+
+529
+00:45:16,631 --> 00:45:22,094
+xn here will lie-- this is
+where this value here is a half.
+
+530
+00:45:22,219 --> 00:45:23,471
+It's not 1.
+
+531
+00:45:23,596 --> 00:45:28,643
+So it's strictly
+between 0 and 1.
+
+532
+00:45:28,768 --> 00:45:35,775
+So you see that for each n, this
+function f at xn, this will always be 0.
+
+533
+00:45:38,945 --> 00:45:42,990
+This is because the
+function f is 0 except at 1.
+
+534
+00:45:43,115 --> 00:45:45,743
+And this point
+is definitely not 1.
+
+535
+00:45:45,868 --> 00:45:47,328
+So you have that.
+
+536
+00:45:47,453 --> 00:45:53,000
+So you see that this
+thing here, this here is 0.
+
+537
+00:45:53,125 --> 00:45:56,420
+So this is just the value
+of this, the absolute value.
+
+538
+00:45:56,545 --> 00:45:57,588
+But that's
+actually a half.
+
+539
+00:45:57,713 --> 00:46:01,467
+So this is
+always a half.
+
+540
+00:46:01,592 --> 00:46:06,013
+So the function would
+converge uniformly as long as--
+
+541
+00:46:09,266 --> 00:46:13,562
+so uniform convergence
+would mean--
+
+542
+00:46:13,688 --> 00:46:15,564
+so uniform
+convergence.
+
+543
+00:46:21,153 --> 00:46:28,160
+So now let's show.
+
+544
+00:46:29,537 --> 00:46:36,544
+So let's prove that fn does
+not converge uniformly to f.
+
+545
+00:46:45,302 --> 00:46:51,392
+And so I just
+pick my epsilon.
+
+546
+00:46:51,517 --> 00:46:57,690
+So I pick an epsilon
+less than half.
+
+547
+00:46:57,815 --> 00:47:03,279
+And then if it was
+converging-- and suppose not--
+
+548
+00:47:07,992 --> 00:47:14,999
+that is, suppose fn
+converges to f uniformly.
+
+549
+00:47:21,422 --> 00:47:23,049
+This means that
+for all epsilon.
+
+550
+00:47:23,174 --> 00:47:25,009
+But I just use
+this epsilon here.
+
+551
+00:47:25,134 --> 00:47:28,929
+I just use this
+one, epsilon.
+
+552
+00:47:29,055 --> 00:47:36,020
+But then I would have that
+there exists capital N so that--
+
+553
+00:47:37,438 --> 00:47:41,901
+I mean, I can even take
+it to be equal to a half.
+
+554
+00:47:42,026 --> 00:47:47,448
+So there exists
+capital N such that
+
+555
+00:47:47,573 --> 00:47:53,788
+if little n is bigger than
+capital N, then this thing here,
+
+556
+00:47:53,913 --> 00:48:00,920
+minus f of x, would have to
+be strictly less than half for all x.
+
+557
+00:48:06,717 --> 00:48:09,845
+If it was converging
+uniformly, then in particular,
+
+558
+00:48:09,970 --> 00:48:15,851
+for this one choice of epsilon,
+you would have this for all x.
+
+559
+00:48:15,976 --> 00:48:19,188
+But we already know
+that if we are looking at--
+
+560
+00:48:19,313 --> 00:48:22,399
+now depending on
+what this is, but that's fine.
+
+561
+00:48:22,525 --> 00:48:28,864
+If you insert x equal to xn, then
+this is actually equal to a half.
+
+562
+00:48:28,989 --> 00:48:31,283
+So this here
+does not hold.
+
+563
+00:48:31,408 --> 00:48:32,827
+This is the
+contradiction.
+
+564
+00:48:39,083 --> 00:48:42,670
+Now, in the other example
+that we looked at before--
+
+565
+00:48:50,803 --> 00:48:54,849
+in the other example
+we have that--
+
+566
+00:48:58,811 --> 00:49:03,357
+in the other example,
+which is this example here,
+
+567
+00:49:03,482 --> 00:49:06,277
+this sequence
+here is converging.
+
+568
+00:49:06,402 --> 00:49:10,447
+And I'll return to
+this in a minute.
+
+569
+00:49:10,573 --> 00:49:17,580
+So in this case, these here converge
+to f uniformly on each interval--
+
+570
+00:49:26,338 --> 00:49:27,715
+on each
+bounded interval.
+
+571
+00:49:27,840 --> 00:49:34,847
+So each interval of the form minus
+L to L. So on each bounded interval.
+
+572
+00:49:38,851 --> 00:49:39,560
+OK.
+
+573
+00:49:39,685 --> 00:49:42,521
+And we will talk about
+this more in just a second.
+
+574
+00:49:45,900 --> 00:49:48,694
+OK.
+
+575
+00:49:48,819 --> 00:49:55,826
+And because this is the content
+of what's called Weierstrass M-test.
+
+576
+00:50:01,498 --> 00:50:06,670
+So this holds more generally
+that if you take a sequence--
+
+577
+00:50:06,795 --> 00:50:07,421
+so let's see.
+
+578
+00:50:07,546 --> 00:50:09,423
+Weierstrass M-test.
+
+579
+00:50:14,845 --> 00:50:21,852
+So in Weierstrass M-test,
+you have a sequence
+
+580
+00:50:31,612 --> 00:50:36,867
+of functions, fn, and you
+have that these sequence--
+
+581
+00:50:36,992 --> 00:50:43,999
+so fn, sorry, is functions
+on some interval into R.
+
+582
+00:50:45,626 --> 00:50:52,633
+And then you have that the fn
+are bounded by some constant Mn.
+
+583
+00:50:58,764 --> 00:51:02,685
+And then you
+have that the Mn--
+
+584
+00:51:02,810 --> 00:51:04,937
+so these are clearly
+non-negative numbers.
+
+585
+00:51:05,062 --> 00:51:08,649
+And you have that
+this series here--
+
+586
+00:51:12,027 --> 00:51:16,073
+this here
+is finite.
+
+587
+00:51:16,198 --> 00:51:19,326
+So this is a series of
+non-negative numbers.
+
+588
+00:51:19,451 --> 00:51:24,957
+So to say that this series is summable
+is the same as saying that it's finite.
+
+589
+00:51:29,336 --> 00:51:33,132
+And now the claim is-- so
+then Weierstrass M-test is--
+
+590
+00:51:38,137 --> 00:51:41,765
+so this is that if
+this here is the case,
+
+591
+00:51:41,890 --> 00:51:48,897
+then this sequence
+converges to some f uniformly.
+
+592
+00:51:53,861 --> 00:51:56,488
+That's Weierstrass
+M-test.
+
+593
+00:51:59,783 --> 00:52:00,868
+Yeah?
+
+594
+00:52:00,993 --> 00:52:02,369
+AUDIENCE: What
+does this mean here?
+
+595
+00:52:02,494 --> 00:52:05,039
+Is it the absolute
+value of the function?
+
+596
+00:52:05,164 --> 00:52:06,081
+TOBIAS COLDING:
+Oh, yeah.
+
+597
+00:52:06,206 --> 00:52:09,752
+So this here-- so
+this here means--
+
+598
+00:52:09,877 --> 00:52:16,884
+this here just means that fn of x
+is less than or equal to M for all x.
+
+599
+00:52:25,059 --> 00:52:25,893
+Yeah.
+
+600
+00:52:26,018 --> 00:52:31,357
+That's a kind of quite
+common used situation.
+
+601
+00:52:34,026 --> 00:52:35,778
+OK.
+
+602
+00:52:35,903 --> 00:52:37,613
+So let's try
+to prove that.
+
+603
+00:52:45,287 --> 00:52:47,414
+So we are
+looking at--
+
+604
+00:52:53,003 --> 00:52:54,755
+so suppose
+we look at--
+
+605
+00:52:54,880 --> 00:52:57,966
+suppose we
+define Sn of x.
+
+606
+00:52:58,092 --> 00:53:05,099
+So this is just when you're summing
+from k equal to 0 to n of fk of x.
+
+607
+00:53:08,143 --> 00:53:10,104
+Suppose you're
+looking at this.
+
+608
+00:53:10,229 --> 00:53:12,022
+And you want
+to prove--
+
+609
+00:53:12,147 --> 00:53:13,399
+so I want to show--
+
+610
+00:53:20,322 --> 00:53:21,824
+yeah, sorry
+about that.
+
+611
+00:53:21,949 --> 00:53:23,325
+This is not what
+we want to prove.
+
+612
+00:53:23,450 --> 00:53:25,244
+Sorry.
+
+613
+00:53:25,369 --> 00:53:27,746
+Sorry, I should
+have said.
+
+614
+00:53:27,871 --> 00:53:28,580
+Yeah.
+
+615
+00:53:28,705 --> 00:53:31,083
+It's not these
+functions that converge.
+
+616
+00:53:31,208 --> 00:53:33,419
+It's the sum
+of them.
+
+617
+00:53:33,544 --> 00:53:35,879
+So what I want
+to prove is that--
+
+618
+00:53:36,004 --> 00:53:38,424
+I want to prove
+that this thing here--
+
+619
+00:53:38,549 --> 00:53:45,556
+as k equal to 0 to n, that this
+function here converge uniformly.
+
+620
+00:53:50,269 --> 00:53:51,103
+OK?
+
+621
+00:53:53,730 --> 00:53:56,024
+So think about it.
+
+622
+00:53:56,150 --> 00:54:02,614
+You want this to probably
+apply to some power series.
+
+623
+00:54:02,739 --> 00:54:09,580
+And so the individual
+fk is like this polynomial.
+
+624
+00:54:09,705 --> 00:54:13,750
+It's of some
+degree.
+
+625
+00:54:13,876 --> 00:54:15,961
+OK.
+
+626
+00:54:16,086 --> 00:54:19,882
+So we define
+this function Sn.
+
+627
+00:54:20,007 --> 00:54:26,180
+And I want to prove this
+Sn and then converge.
+
+628
+00:54:30,225 --> 00:54:33,520
+And if it's OK, I
+think it's better
+
+629
+00:54:33,645 --> 00:54:37,483
+to call this something
+else than little f, to call it S,
+
+630
+00:54:37,608 --> 00:54:40,694
+because it's not these
+guys that converge.
+
+631
+00:54:40,819 --> 00:54:42,279
+It's the sum of
+them that converge.
+
+632
+00:54:46,283 --> 00:54:53,290
+So we want to show that these guys
+here, the Sn converts to this S uniform.
+
+633
+00:54:59,296 --> 00:55:02,466
+That's what we
+want to prove.
+
+634
+00:55:02,591 --> 00:55:09,598
+Now, let's look at the difference
+between Sn of x and Sm of x.
+
+635
+00:55:14,144 --> 00:55:21,568
+And so here I'm going to think
+about n as being larger than m.
+
+636
+00:55:21,693 --> 00:55:24,029
+Suppose I'm thinking
+about this thing here.
+
+637
+00:55:26,532 --> 00:55:32,788
+Well, this here is when
+you're summing the first--
+
+638
+00:55:32,913 --> 00:55:35,749
+I guess you're
+starting at k equal to 0.
+
+639
+00:55:35,874 --> 00:55:42,214
+So then we're summing the
+first n plus 1 of those guys.
+
+640
+00:55:42,339 --> 00:55:43,674
+Here, we're
+summing more.
+
+641
+00:55:43,799 --> 00:55:47,469
+We're summing those guys, but
+then we're also summing some more.
+
+642
+00:55:47,594 --> 00:55:50,597
+And so this
+thing here--
+
+643
+00:55:50,722 --> 00:55:52,599
+so let me just
+write it out.
+
+644
+00:55:52,724 --> 00:55:59,314
+So k equal to
+0 to n of fk of x.
+
+645
+00:55:59,439 --> 00:56:03,110
+And the second one
+is when we're summing.
+
+646
+00:56:03,235 --> 00:56:04,444
+n is bigger than m.
+
+647
+00:56:04,570 --> 00:56:06,363
+So here, we are
+actually summing fewer.
+
+648
+00:56:10,033 --> 00:56:14,746
+And so of course, the difference
+is between these two are,
+
+649
+00:56:14,871 --> 00:56:20,877
+how many more of these
+guys are there than those guys?
+
+650
+00:56:21,003 --> 00:56:23,505
+So this is summing
+absolute value,
+
+651
+00:56:23,630 --> 00:56:30,596
+where we're summing from k
+equal to m plus 1 up to n of fk of x.
+
+652
+00:56:33,390 --> 00:56:35,726
+So that's what
+it's equal to.
+
+653
+00:56:35,851 --> 00:56:37,811
+And we didn't even have
+to have absolute value.
+
+654
+00:56:37,936 --> 00:56:41,315
+But in a minute, it's useful
+to have absolute value.
+
+655
+00:56:41,440 --> 00:56:43,942
+Because now, of
+course, this sum here
+
+656
+00:56:44,067 --> 00:56:51,074
+is less than the sum of the absolute
+values k equal to m plus 1 to n.
+
+657
+00:56:53,493 --> 00:57:00,375
+And then we take the absolute value
+in under the summation sign, like this.
+
+658
+00:57:00,500 --> 00:57:04,630
+But now we can use
+our condition here.
+
+659
+00:57:04,755 --> 00:57:11,595
+So this thing here is less than
+or equal to the sum here from k
+
+660
+00:57:11,720 --> 00:57:16,600
+equal to m plus
+1 up to n of Mk.
+
+661
+00:57:22,272 --> 00:57:29,738
+But those guys, this is just
+a sequence of real numbers.
+
+662
+00:57:29,863 --> 00:57:30,739
+This is not
+a function.
+
+663
+00:57:30,864 --> 00:57:32,240
+It's just real
+numbers.
+
+664
+00:57:32,366 --> 00:57:33,784
+And they converge.
+
+665
+00:57:33,909 --> 00:57:35,911
+So this
+means that--
+
+666
+00:57:36,036 --> 00:57:39,289
+so this means
+that given--
+
+667
+00:57:39,414 --> 00:57:45,545
+this means that you have--
+that you can make this thing here
+
+668
+00:57:45,671 --> 00:57:50,801
+as small as you want, as
+long as m is sufficiently large.
+
+669
+00:57:54,179 --> 00:58:01,186
+So given--
+so given--
+
+670
+00:58:09,611 --> 00:58:16,618
+so given epsilon greater than 0, there
+exists a capital N such that if m here
+
+671
+00:58:19,496 --> 00:58:26,503
+is bigger than capital N,
+then the sum here of the tail,
+
+672
+00:58:28,880 --> 00:58:35,887
+this thing here, up to anything else of
+this Mk, that this is less than epsilon.
+
+673
+00:58:41,393 --> 00:58:44,354
+And so you see that
+this is really saying--
+
+674
+00:58:44,479 --> 00:58:50,318
+so this implies that
+the Sn for each x--
+
+675
+00:58:50,444 --> 00:58:55,282
+for each x, you can think about
+this thing here as a sequence.
+
+676
+00:58:55,407 --> 00:59:02,539
+And so you have that now this
+sequence here is a Cauchy sequence.
+
+677
+00:59:02,664 --> 00:59:05,292
+For each x, this here
+is a Cauchy sequence.
+
+678
+00:59:13,383 --> 00:59:19,639
+So this means that this Sn of x, they
+will actually converge to something.
+
+679
+00:59:19,765 --> 00:59:23,059
+And that's
+something I call S of x.
+
+680
+00:59:23,185 --> 00:59:26,271
+So that gives you
+a function S of x.
+
+681
+00:59:26,396 --> 00:59:32,944
+But it gives you more because you see,
+it actually shows you something about--
+
+682
+00:59:33,069 --> 00:59:40,619
+because this inequality here, that
+this difference here is less than that.
+
+683
+00:59:40,744 --> 00:59:44,706
+That holds
+for all x.
+
+684
+00:59:44,831 --> 00:59:48,168
+So this
+means that--
+
+685
+00:59:48,293 --> 00:59:51,755
+this means that
+as you're sending--
+
+686
+00:59:51,880 --> 00:59:55,634
+so this means
+that you have--
+
+687
+00:59:58,720 --> 01:00:01,556
+so now let n
+go to infinity.
+
+688
+01:00:01,681 --> 01:00:04,184
+If you take this
+inequality here--
+
+689
+01:00:04,309 --> 01:00:07,312
+so you we have
+this inequality, Sn
+
+690
+01:00:07,437 --> 01:00:14,402
+of x minus Sm of x is less
+than or equal to the sum
+
+691
+01:00:15,821 --> 01:00:22,744
+here, k equal to n
+plus 1 to n of Mk.
+
+692
+01:00:22,869 --> 01:00:24,538
+So we have
+this inequality.
+
+693
+01:00:24,663 --> 01:00:30,335
+And in fact, you can write it as if
+you're summing over the entirety.
+
+694
+01:00:37,592 --> 01:00:43,807
+And so now this side of it, this
+side does not depend on little n.
+
+695
+01:00:43,932 --> 01:00:46,518
+This here holds as
+long as all here we
+
+696
+01:00:46,643 --> 01:00:50,564
+require was that this
+here was bigger than that.
+
+697
+01:00:50,689 --> 01:00:53,942
+And so as n goes
+to infinity, you
+
+698
+01:00:54,067 --> 01:01:01,074
+have that S of x minus Sm of x will
+have to be less than or equal to the sum.
+
+699
+01:01:06,955 --> 01:01:11,251
+And the key point
+here for this Weierstrass
+
+700
+01:01:11,376 --> 01:01:15,171
+M-test is that this
+here holds for all.
+
+701
+01:01:15,297 --> 01:01:19,050
+This inequality
+holds for all x.
+
+702
+01:01:19,175 --> 01:01:20,844
+You see that
+little n is gone.
+
+703
+01:01:20,969 --> 01:01:25,974
+There's only this
+capital N. Sorry, the M.
+
+704
+01:01:26,099 --> 01:01:29,644
+And so now
+we again--
+
+705
+01:01:29,769 --> 01:01:35,525
+so as long as you choose
+some N insufficiently large,
+
+706
+01:01:35,650 --> 01:01:39,404
+then if little m is
+bigger or equal to this N,
+
+707
+01:01:39,529 --> 01:01:43,825
+then you can make this sum
+here that have no reference to x.
+
+708
+01:01:43,950 --> 01:01:45,911
+You can make this
+less than epsilon.
+
+709
+01:01:48,747 --> 01:01:51,249
+So this here is
+less than epsilon.
+
+710
+01:01:51,374 --> 01:01:53,793
+And you have this
+inequality for all x.
+
+711
+01:01:53,919 --> 01:01:57,589
+So you have this one
+here less than this for all x.
+
+712
+01:01:57,714 --> 01:01:59,716
+And that's exactly
+uniform convergence.
+
+713
+01:01:59,841 --> 01:02:00,425
+Yeah?
+
+714
+01:02:00,550 --> 01:02:02,969
+AUDIENCE: Where
+did we get the first--
+
+715
+01:02:03,094 --> 01:02:05,764
+when we said that the
+sum of these Mk's are
+
+716
+01:02:05,889 --> 01:02:08,600
+less than epsilon, where
+did that come from?
+
+717
+01:02:13,063 --> 01:02:16,858
+TOBIAS COLDING:
+So let me just--
+
+718
+01:02:16,983 --> 01:02:19,611
+I'll get to this
+in just a second.
+
+719
+01:02:19,736 --> 01:02:23,573
+But let me just say
+what is the strategy here.
+
+720
+01:02:23,698 --> 01:02:27,035
+So we have
+this sequence.
+
+721
+01:02:30,163 --> 01:02:32,082
+Maybe I erased the
+statement, unfortunately.
+
+722
+01:02:32,207 --> 01:02:38,546
+So we have this sequence
+of functions on an interval.
+
+723
+01:02:38,672 --> 01:02:45,261
+And you had that this function
+here was bounded like this.
+
+724
+01:02:45,387 --> 01:02:49,766
+And then you had that
+these are just real numbers.
+
+725
+01:02:49,891 --> 01:02:56,773
+And you had that these real
+numbers here were summable.
+
+726
+01:02:56,898 --> 01:03:01,027
+So these are non-negative,
+real numbers, of course.
+
+727
+01:03:01,152 --> 01:03:04,906
+And so then--
+and I claim--
+
+728
+01:03:05,031 --> 01:03:10,704
+so the claim is that the
+sum here of these guys, these
+
+729
+01:03:10,829 --> 01:03:14,958
+here, I claim that
+these guys here
+
+730
+01:03:15,083 --> 01:03:20,213
+converge uniformly
+to some function S of x.
+
+731
+01:03:20,338 --> 01:03:25,343
+The first step is to
+say that they actually--
+
+732
+01:03:25,468 --> 01:03:32,350
+that there exists some function S, and
+they converge to that function pointwise.
+
+733
+01:03:32,475 --> 01:03:40,108
+In order to prove that, I
+proved that these sums here,
+
+734
+01:03:40,233 --> 01:03:43,570
+for each fixed x, is
+a Cauchy sequence.
+
+735
+01:03:43,695 --> 01:03:49,659
+Once there is a Cauchy sequence for each
+fixed x, then they will be convergent.
+
+736
+01:03:49,784 --> 01:03:54,873
+And the limits are now
+defined to be S of x.
+
+737
+01:03:54,998 --> 01:03:57,083
+So that gives
+me a function.
+
+738
+01:03:57,208 --> 01:04:02,005
+And then the thing is that I
+have to upgrade this convergence,
+
+739
+01:04:02,130 --> 01:04:06,092
+which initially is pointwise
+to uniform convergence.
+
+740
+01:04:06,217 --> 01:04:08,470
+And so now
+you are asking--
+
+741
+01:04:08,595 --> 01:04:10,055
+so now--
+
+742
+01:04:10,180 --> 01:04:14,851
+AUDIENCE: Why did-- so we got the
+sum of Mk's But then where did we--
+
+743
+01:04:14,976 --> 01:04:16,186
+how did we just
+[INAUDIBLE]?
+
+744
+01:04:16,311 --> 01:04:17,395
+TOBIAS COLDING:
+That's right.
+
+745
+01:04:17,520 --> 01:04:21,483
+And so now-- so this
+here was just very general.
+
+746
+01:04:21,608 --> 01:04:25,070
+And it just used
+this inequality.
+
+747
+01:04:25,195 --> 01:04:27,238
+That's all it used.
+
+748
+01:04:27,363 --> 01:04:31,242
+Now I'm using that
+these guys are summable.
+
+749
+01:04:31,367 --> 01:04:34,287
+So this means that if I'm
+starting this summation
+
+750
+01:04:34,412 --> 01:04:39,542
+sufficiently far out, then I can
+make it less than a given epsilon.
+
+751
+01:04:39,667 --> 01:04:40,376
+AUDIENCE: Oh, OK.
+
+752
+01:04:40,502 --> 01:04:41,669
+Because it's
+technically--
+
+753
+01:04:41,795 --> 01:04:43,505
+TOBIAS COLDING:
+Because it's just like that.
+
+754
+01:04:43,630 --> 01:04:45,215
+These are
+non-negative number.
+
+755
+01:04:45,340 --> 01:04:47,884
+And that they are
+summable just means
+
+756
+01:04:48,009 --> 01:04:52,347
+that if I go out really, really
+far, then from there on out,
+
+757
+01:04:52,472 --> 01:04:55,767
+it makes very little
+contribution to the total sum.
+
+758
+01:04:55,892 --> 01:04:58,436
+OK.
+
+759
+01:04:58,561 --> 01:04:58,937
+OK.
+
+760
+01:04:59,062 --> 01:05:01,189
+So right.
+
+761
+01:05:01,314 --> 01:05:04,818
+So right.
+
+762
+01:05:04,943 --> 01:05:11,241
+So you see the first
+thing is, for each fixed x,
+
+763
+01:05:11,366 --> 01:05:17,080
+I prove that these Sn of x is a
+Cauchy sequence that then allow
+
+764
+01:05:17,205 --> 01:05:21,042
+me to define a
+function S of x.
+
+765
+01:05:21,167 --> 01:05:25,046
+And I get that the sequence
+Sn of x is converging.
+
+766
+01:05:25,171 --> 01:05:27,674
+The sequence function
+is converging pointwise.
+
+767
+01:05:27,799 --> 01:05:29,968
+And then again,
+once I have that,
+
+768
+01:05:30,093 --> 01:05:33,304
+then I need to upgrade it
+to be uniform convergence.
+
+769
+01:05:33,429 --> 01:05:35,181
+And that's what
+we did here.
+
+770
+01:05:35,306 --> 01:05:36,141
+OK?
+
+771
+01:05:38,685 --> 01:05:39,644
+OK.
+
+772
+01:05:39,769 --> 01:05:44,566
+So now let's
+try to apply this.
+
+773
+01:05:44,691 --> 01:05:45,733
+Yeah?
+
+774
+01:05:45,859 --> 01:05:51,906
+AUDIENCE: So what if the Mk's
+are kind of converging sequence
+
+775
+01:05:52,031 --> 01:05:57,954
+but in the small side, the
+0 side, is on a low index?
+
+776
+01:05:58,079 --> 01:06:05,128
+So then, as I go further
+out, it's getting bigger.
+
+777
+01:06:05,253 --> 01:06:09,507
+TOBIAS COLDING: Can we look at an
+example and see if it becomes clear?
+
+778
+01:06:09,632 --> 01:06:13,136
+So let's look
+at a sort of--
+
+779
+01:06:13,261 --> 01:06:16,556
+let's look at
+an example.
+
+780
+01:06:16,681 --> 01:06:21,686
+Let's look at a very-- yeah,
+let's look at an example.
+
+781
+01:06:21,811 --> 01:06:25,440
+So in fact, let's look at the
+function, the example we just
+
+782
+01:06:25,565 --> 01:06:30,695
+looked at, where we said that it
+followed from Weierstrass M-test.
+
+783
+01:06:30,820 --> 01:06:34,490
+So what was the
+example I just looked at?
+
+784
+01:06:34,616 --> 01:06:39,370
+So I take a
+function fn of x.
+
+785
+01:06:39,495 --> 01:06:46,252
+This is now x to the n
+divided by n factorial.
+
+786
+01:06:46,377 --> 01:06:51,257
+Now I define
+Sn of x.
+
+787
+01:06:51,382 --> 01:06:57,847
+So this is now the sum from k
+equal to 0 to n of this fn of x--
+
+788
+01:06:57,972 --> 01:06:59,557
+fk of x, sorry.
+
+789
+01:06:59,682 --> 01:07:01,935
+So this means
+that this thing here
+
+790
+01:07:02,060 --> 01:07:09,067
+is the sum from k equal to
+0 to n of xk over k factorial.
+
+791
+01:07:10,443 --> 01:07:11,486
+OK?
+
+792
+01:07:11,611 --> 01:07:14,614
+And I want to
+show that this--
+
+793
+01:07:14,739 --> 01:07:21,704
+so I want to show
+that this Sn of x
+
+794
+01:07:23,498 --> 01:07:30,463
+converges to the exponential function
+uniformly on an interval of this form.
+
+795
+01:07:39,389 --> 01:07:41,891
+So L is some fixed
+number, and I'm
+
+796
+01:07:42,016 --> 01:07:45,812
+looking between minus L to L.
+And I claim that they converge.
+
+797
+01:07:45,937 --> 01:07:49,107
+Now, let's try to apply
+Weierstrass M-test.
+
+798
+01:07:49,232 --> 01:07:53,069
+And so what
+are the Mn?
+
+799
+01:07:53,194 --> 01:08:00,201
+The Mn, in this case, the natural one
+is L to the power n times n factorial.
+
+800
+01:08:04,622 --> 01:08:10,586
+If I'm looking at those numbers,
+these are non-negative numbers.
+
+801
+01:08:10,712 --> 01:08:16,384
+And we already know that this
+sequence of non-negative numbers
+
+802
+01:08:16,509 --> 01:08:19,345
+is summable, that
+these non-negative
+
+803
+01:08:19,470 --> 01:08:23,016
+numbers, like this,
+that they are summable.
+
+804
+01:08:29,689 --> 01:08:31,983
+And suppose
+now I have--
+
+805
+01:08:32,108 --> 01:08:36,821
+suppose now I
+take this fn of x.
+
+806
+01:08:36,946 --> 01:08:41,743
+So this is this function x to
+the power n over n factorial.
+
+807
+01:08:41,868 --> 01:08:46,706
+x here, remember, is
+in this bounded interval.
+
+808
+01:08:46,831 --> 01:08:50,835
+Well, let's
+look at fn of x.
+
+809
+01:08:50,960 --> 01:08:56,341
+So this is xn
+over n factorial.
+
+810
+01:08:56,466 --> 01:09:02,597
+But this thing here-- so this is
+just x to the power n n factorial.
+
+811
+01:09:02,722 --> 01:09:05,016
+This is why it's
+lying in here.
+
+812
+01:09:05,141 --> 01:09:08,603
+So the absolute
+value is bounded by L.
+
+813
+01:09:08,728 --> 01:09:13,107
+So this is L n
+over n factorial.
+
+814
+01:09:13,232 --> 01:09:20,365
+So I have that this
+sequence is less than this Mn.
+
+815
+01:09:20,490 --> 01:09:22,825
+And so now,
+Weierstrass.
+
+816
+01:09:22,950 --> 01:09:27,288
+But we restrict to
+this interval here.
+
+817
+01:09:27,413 --> 01:09:34,712
+And so now Weierstrass M-test
+tells you that the sum here,
+
+818
+01:09:34,837 --> 01:09:41,803
+when you're summing from
+k to 0 to n xk over k factorial,
+
+819
+01:09:41,928 --> 01:09:48,935
+that these actually converge
+to the limit uniformly on--
+
+820
+01:09:52,230 --> 01:09:56,025
+But remember,
+we are restricting.
+
+821
+01:09:56,150 --> 01:10:01,197
+And the limit here, we
+already have defined the limit
+
+822
+01:10:01,322 --> 01:10:03,032
+to be the
+exponential function.
+
+823
+01:10:08,287 --> 01:10:10,081
+Is that clear
+or not?
+
+824
+01:10:10,206 --> 01:10:13,376
+Does that answer,
+or not really?
+
+825
+01:10:13,501 --> 01:10:14,752
+AUDIENCE:
+I'm not sure.
+
+826
+01:10:14,877 --> 01:10:16,003
+TOBIAS COLDING: OK.
+
+827
+01:10:16,129 --> 01:10:23,344
+AUDIENCE: So I guess my question was,
+is it that Mn must be a convergent series?
+
+828
+01:10:23,469 --> 01:10:24,220
+TOBIAS
+COLDING: Yeah.
+
+829
+01:10:24,345 --> 01:10:25,930
+So Mn--
+that's right.
+
+830
+01:10:26,055 --> 01:10:28,474
+So Mn.
+
+831
+01:10:28,599 --> 01:10:34,397
+Mn, in this example or in
+the general example, it's--
+
+832
+01:10:37,191 --> 01:10:40,319
+so why is the Mn so
+much easier to determine?
+
+833
+01:10:40,445 --> 01:10:42,071
+Because they
+are just numbers.
+
+834
+01:10:42,196 --> 01:10:44,157
+They are just
+non-negative numbers.
+
+835
+01:10:44,282 --> 01:10:48,870
+And you're just asking if the
+series of non-negative numbers--
+
+836
+01:10:48,995 --> 01:10:51,205
+it's not function, it's
+non-negative numbers--
+
+837
+01:10:51,330 --> 01:10:53,040
+if that's
+convergent or not.
+
+838
+01:10:53,166 --> 01:11:01,007
+And so since they're non-negative,
+it just means that the sum is finite.
+
+839
+01:11:01,132 --> 01:11:07,805
+And so that's much
+easier to determine.
+
+840
+01:11:07,930 --> 01:11:08,764
+OK.
+
+841
+01:11:11,684 --> 01:11:17,523
+So now we can do the same
+argument more generally.
+
+842
+01:11:17,648 --> 01:11:24,655
+So this leads us to the following,
+that suppose you take a power series.
+
+843
+01:11:33,748 --> 01:11:35,917
+So suppose you
+take a power series.
+
+844
+01:11:36,042 --> 01:11:42,089
+So you're summing here n
+equal to 0 to infinity a n xn.
+
+845
+01:11:42,215 --> 01:11:44,175
+This is a
+power series.
+
+846
+01:11:44,300 --> 01:11:45,259
+So power series.
+
+847
+01:11:45,384 --> 01:11:47,970
+Remember that a
+power series is where
+
+848
+01:11:48,095 --> 01:11:52,934
+you're taking a sequence
+of numbers, real numbers,
+
+849
+01:11:53,059 --> 01:11:56,521
+and you think about these as
+coefficients in this polynomial.
+
+850
+01:11:56,646 --> 01:11:58,731
+And then you're
+summing over them.
+
+851
+01:11:58,856 --> 01:12:05,863
+But it's like-- a n is the
+coefficient to x to the power n.
+
+852
+01:12:07,365 --> 01:12:08,574
+So this is a
+power series.
+
+853
+01:12:08,699 --> 01:12:10,284
+And a power series
+again means--
+
+854
+01:12:10,409 --> 01:12:16,832
+so you think about it as a series because
+for each x, it's like a regular series.
+
+855
+01:12:16,958 --> 01:12:22,964
+But then it's like the value
+that you get depends on x.
+
+856
+01:12:23,089 --> 01:12:27,009
+And so for this, we defined
+the radius of convergence.
+
+857
+01:12:34,600 --> 01:12:40,982
+And let me remind you how this
+radius of convergence was defined.
+
+858
+01:12:41,107 --> 01:12:47,572
+You take the a n, and you
+take the absolute value of it,
+
+859
+01:12:47,697 --> 01:12:50,533
+and then you take
+the n-th root of that.
+
+860
+01:12:50,658 --> 01:12:56,163
+And then you're looking at
+limsup as n goes to infinity.
+
+861
+01:13:00,418 --> 01:13:02,753
+That gives you
+some number.
+
+862
+01:13:02,878 --> 01:13:06,382
+That number potentially
+could be infinity.
+
+863
+01:13:06,507 --> 01:13:09,885
+It's always non-negative, and
+it will always give you a number.
+
+864
+01:13:10,011 --> 01:13:14,890
+It could be 0, it could be infinity,
+and it could be anything in between.
+
+865
+01:13:15,016 --> 01:13:17,560
+And then the radius
+of convergence--
+
+866
+01:13:21,981 --> 01:13:28,988
+of convergence of
+the power series is--
+
+867
+01:13:36,662 --> 01:13:43,127
+so this is right by R.
+And this is 1 over M.
+
+868
+01:13:43,252 --> 01:13:47,340
+And where this convention
+in this case-- usually,
+
+869
+01:13:47,465 --> 01:13:51,135
+you don't divide
+by 0 or infinity.
+
+870
+01:13:51,260 --> 01:13:54,430
+But in this case,
+if M here is 0,
+
+871
+01:13:54,555 --> 01:13:58,059
+this means that the radius
+of convergence is infinite.
+
+872
+01:13:58,184 --> 01:14:04,815
+If M is infinite, then it means
+that the radius of convergence is 0.
+
+873
+01:14:04,940 --> 01:14:09,862
+And now the slightly
+surprising fact.
+
+874
+01:14:09,987 --> 01:14:11,155
+But we proved this.
+
+875
+01:14:11,280 --> 01:14:13,741
+But I'm just
+reminding you about it,
+
+876
+01:14:13,866 --> 01:14:20,873
+that the thing is that the
+power series is convergent.
+
+877
+01:14:22,708 --> 01:14:24,085
+So here you have 0.
+
+878
+01:14:24,210 --> 01:14:26,962
+It's convergent
+inside.
+
+879
+01:14:27,088 --> 01:14:34,095
+If this here is R, it's convergent
+inside here, and it's divergent outside.
+
+880
+01:14:35,680 --> 01:14:40,643
+But it's not completely clear
+what happened on the boundary.
+
+881
+01:14:40,768 --> 01:14:46,899
+So you have to check
+the boundary separately.
+
+882
+01:14:47,024 --> 01:14:48,818
+And that depends
+on the power.
+
+883
+01:14:48,943 --> 01:14:51,987
+There's no general
+formula for that.
+
+884
+01:14:52,113 --> 01:14:58,369
+So now the theorem
+here is that--
+
+885
+01:14:58,494 --> 01:15:00,204
+so the theorem
+is like this.
+
+886
+01:15:00,329 --> 01:15:04,291
+And this is just generalizing
+this example that we just did.
+
+887
+01:15:04,417 --> 01:15:10,005
+And the theorem is the following,
+that if you take a power series--
+
+888
+01:15:13,426 --> 01:15:20,433
+so if you have a power series and R is
+the radius of convergence and L here,
+
+889
+01:15:40,077 --> 01:15:45,082
+it has to be strictly less than
+the radius of convergence,
+
+890
+01:15:45,207 --> 01:15:52,214
+then these functions
+here, k equal to 0 to n a n--
+
+891
+01:15:55,509 --> 01:16:01,140
+ak sorry, xk, that
+these functions here
+
+892
+01:16:01,265 --> 01:16:08,230
+converge to the limit here uniformly
+on this interval here, from minus L to L.
+
+893
+01:16:29,251 --> 01:16:36,717
+Remember that L had to be strictly
+less than the radius of convergence.
+
+894
+01:16:36,842 --> 01:16:39,553
+And so this is
+extremely useful.
+
+895
+01:16:39,678 --> 01:16:45,810
+If you have-- and it will be
+clear next time why it's useful
+
+896
+01:16:45,935 --> 01:16:51,440
+because if you have uniform
+convergence, then it becomes very easy--
+
+897
+01:16:51,565 --> 01:16:56,487
+if you have uniform convergence, then
+you can argue about if you want to take
+
+898
+01:16:56,612 --> 01:17:00,115
+the derivative of integrating
+this thing over here,
+
+899
+01:17:00,241 --> 01:17:07,957
+if you have uniform convergence, then
+it will say that then a lot of operations
+
+900
+01:17:08,082 --> 01:17:10,334
+will be more precise
+about that next time.
+
+901
+01:17:10,459 --> 01:17:14,755
+But a lot of operations, like
+integration and differentiation,
+
+902
+01:17:14,880 --> 01:17:19,468
+you can do that over here
+and then go to the limit.
+
+903
+01:17:19,593 --> 01:17:24,390
+So instead of if you were
+to integrate this thing here.
+
+904
+01:17:24,515 --> 01:17:28,978
+So just say that-- but this
+seems maybe very, very hard.
+
+905
+01:17:29,103 --> 01:17:32,940
+But the thing is, if you can
+integrate here, then you can
+
+906
+01:17:33,065 --> 01:17:36,610
+just use the usual sum, the
+usual formula for the sum.
+
+907
+01:17:36,735 --> 01:17:38,654
+It's just the sum
+of the integral.
+
+908
+01:17:38,779 --> 01:17:42,575
+And likewise for
+differentiation.
+
+909
+01:17:42,700 --> 01:17:45,494
+And so, OK,
+maybe I will just--
+
+910
+01:17:48,414 --> 01:17:48,789
+yeah.
+
+911
+01:17:48,914 --> 01:17:50,624
+Maybe I'll
+just stop here.
+
+912
+01:17:50,749 --> 01:17:55,337
+I wrote out the
+proof in the notes.
+
+913
+01:17:55,462 --> 01:17:58,966
+And I already posted the
+notes, the lecture notes.
+
+914
+01:17:59,091 --> 01:18:00,718
+Are there any
+questions?
+
+915
+01:18:05,556 --> 01:18:06,181
+OK.
+
+916
+01:18:06,307 --> 01:18:07,850
+Great.
+

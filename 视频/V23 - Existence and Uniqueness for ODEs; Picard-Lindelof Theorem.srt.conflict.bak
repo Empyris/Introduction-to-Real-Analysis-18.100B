@@ -1,0 +1,4418 @@
+﻿1
+00:00:00,000 --> 00:00:02,753
+[SQUEAKING]
+
+2
+00:00:02,878 --> 00:00:04,213
+[RUSTLING]
+
+3
+00:00:04,338 --> 00:00:05,797
+[CLICKING]
+
+4
+00:00:11,428 --> 00:00:18,435
+PROFESSOR: So we're going to
+prove the Picard-Lindelof theorem.
+
+5
+00:00:19,603 --> 00:00:22,397
+And we'll see.
+
+6
+00:00:22,522 --> 00:00:25,776
+It may take us--
+
+7
+00:00:25,901 --> 00:00:30,239
+we may need to continue
+on it also on Tuesday.
+
+8
+00:00:30,364 --> 00:00:34,868
+And then when we're done with
+it, we will just do review on Tuesday.
+
+9
+00:00:34,993 --> 00:00:36,578
+But let's see
+how far we get.
+
+10
+00:00:36,703 --> 00:00:43,710
+So the Picard-Lindelof theorem
+is the following theorem.
+
+11
+00:00:49,967 --> 00:00:55,931
+And it says that
+it's an ODE, so it's
+
+12
+00:00:56,056 --> 00:00:58,392
+what's called an ordinary
+differential equation.
+
+13
+00:01:09,319 --> 00:01:11,530
+And so again, a
+differential equation
+
+14
+00:01:11,655 --> 00:01:16,535
+is something about an unknown
+function and its derivative.
+
+15
+00:01:16,660 --> 00:01:19,997
+So a differential equation
+just means it's an equation.
+
+16
+00:01:20,122 --> 00:01:27,129
+So this here means that it's an equation
+in an unknown function and its derivative.
+
+17
+00:01:47,190 --> 00:01:49,860
+Ordinary, just as we
+talked about last time,
+
+18
+00:01:49,985 --> 00:01:54,406
+ordinary refers to that
+is just of one variable.
+
+19
+00:01:54,531 --> 00:02:00,412
+And so the ODE that the
+Picard-Lindelof theorem is about is--
+
+20
+00:02:00,537 --> 00:02:07,544
+so the unknown function is y, and the
+ODE is this that we want the derivative
+
+21
+00:02:09,880 --> 00:02:13,425
+of this unknown function
+to be equal to a function
+
+22
+00:02:13,550 --> 00:02:19,431
+of the unknown function, plus
+another function that just depends on x.
+
+23
+00:02:19,556 --> 00:02:26,021
+So y here is the unknown
+function, and y is a function of x.
+
+24
+00:02:26,146 --> 00:02:30,650
+x is a real number.
+
+25
+00:02:30,776 --> 00:02:32,986
+And it's just
+a-- yeah.
+
+26
+00:02:33,111 --> 00:02:39,034
+So this is the differential equation,
+and then we have some initial condition.
+
+27
+00:02:39,159 --> 00:02:44,998
+So at zero, we want
+it to take a value "a."
+
+28
+00:02:45,123 --> 00:02:47,626
+So this is the
+differential equation.
+
+29
+00:02:47,751 --> 00:02:54,758
+And what we assume here
+is-- so f and g are function on R.
+
+30
+00:02:56,718 --> 00:03:03,683
+And you should think about
+those as being known, and they are--
+
+31
+00:03:03,809 --> 00:03:07,104
+and f here is
+differentiable.
+
+32
+00:03:11,942 --> 00:03:18,949
+And the derivative is continuous,
+and g is just continuous.
+
+33
+00:03:24,287 --> 00:03:26,039
+Doesn't need to
+be differentiable.
+
+34
+00:03:32,462 --> 00:03:35,757
+And the Picard-Lindelof
+theorem is--
+
+35
+00:03:35,882 --> 00:03:42,889
+so again, the Picard-Lindelof
+theorem is the following,
+
+36
+00:03:49,020 --> 00:03:56,027
+that given f of
+g as above and--
+
+37
+00:04:00,198 --> 00:04:00,574
+sorry.
+
+38
+00:04:00,699 --> 00:04:03,535
+And a, a was
+this constant.
+
+39
+00:04:03,660 --> 00:04:05,912
+It's just a real
+number, as above.
+
+40
+00:04:09,708 --> 00:04:16,673
+There exists a delta greater
+than zero, such that--
+
+41
+00:04:22,971 --> 00:04:24,514
+and a solution.
+
+42
+00:04:30,979 --> 00:04:37,944
+y defined on the integral from minus delta
+to delta and a solution y to the ODE.
+
+43
+00:04:49,789 --> 00:04:54,544
+And so again, meaning
+that the solution--
+
+44
+00:04:54,669 --> 00:05:01,635
+that means that at zero, it takes value
+a, and then is satisfying that equation.
+
+45
+00:05:04,262 --> 00:05:09,643
+And moreover, and I'll get
+back to that, but we won't.
+
+46
+00:05:09,768 --> 00:05:12,604
+It's quite possible I
+won't get to that today.
+
+47
+00:05:12,729 --> 00:05:19,694
+Moreover,
+solutions are unique.
+
+48
+00:05:30,413 --> 00:05:35,085
+And so this is like
+a standard problem,
+
+49
+00:05:35,210 --> 00:05:38,338
+in when you're looking
+at differential equations,
+
+50
+00:05:38,463 --> 00:05:43,134
+you have a differential equation
+that may describe something in nature.
+
+51
+00:05:43,260 --> 00:05:47,847
+And you wonder, does this
+equation have a solution?
+
+52
+00:05:47,973 --> 00:05:54,354
+And if it has a solution,
+are solutions unique?
+
+53
+00:05:54,479 --> 00:05:58,608
+So this is what this
+answer in this case.
+
+54
+00:05:58,733 --> 00:06:01,861
+And the interesting thing, or
+part of the interesting thing,
+
+55
+00:06:01,987 --> 00:06:06,950
+so this is a fundamental question
+used all over science and engineering.
+
+56
+00:06:07,075 --> 00:06:08,618
+And one of the
+interesting things
+
+57
+00:06:08,743 --> 00:06:14,541
+is that it uses the proof
+of this uses metric spaces.
+
+58
+00:06:14,666 --> 00:06:18,336
+And so the proof
+has been used--
+
+59
+00:06:18,461 --> 00:06:22,674
+various versions of The
+proof have been used to prove
+
+60
+00:06:22,799 --> 00:06:27,429
+existence and uniqueness of
+various differential equations.
+
+61
+00:06:27,554 --> 00:06:34,561
+So the proof uses the
+theory of metric spaces, which
+
+62
+00:06:42,736 --> 00:06:46,281
+is sort of surprising because it seems
+to have nothing to do with metric spaces.
+
+63
+00:06:49,242 --> 00:06:54,039
+And so it uses, in particular,
+the metric space that it's using
+
+64
+00:06:54,164 --> 00:06:59,628
+is the continuous functions
+on some interval here.
+
+65
+00:07:02,631 --> 00:07:05,300
+And on the space of
+continuous function,
+
+66
+00:07:05,425 --> 00:07:10,805
+we have the metric that
+we talked about, the metric.
+
+67
+00:07:10,930 --> 00:07:13,433
+So if f and g--
+
+68
+00:07:13,558 --> 00:07:16,936
+so f is bad
+because it's the n.
+
+69
+00:07:17,062 --> 00:07:17,937
+g also.
+
+70
+00:07:18,063 --> 00:07:20,899
+Let's call it
+h1 and h2.
+
+71
+00:07:21,024 --> 00:07:23,902
+Suppose that these are
+continuous functions.
+
+72
+00:07:24,027 --> 00:07:30,992
+h1 and h2 are continuous
+functions on an interval like this.
+
+73
+00:07:34,287 --> 00:07:38,875
+Then the distance is this that
+we have considered various times.
+
+74
+00:07:39,000 --> 00:07:46,007
+This is just the maximum over x in this
+interval here of f of x, of h1-- sorry.
+
+75
+00:07:50,553 --> 00:07:58,311
+h1 of x minus h2 of x, and
+then the absolute value of that.
+
+76
+00:07:58,436 --> 00:08:02,524
+So this is the distance on the
+space of continuous functions
+
+77
+00:08:02,649 --> 00:08:04,234
+that we have
+looked at a lot.
+
+78
+00:08:06,820 --> 00:08:12,325
+And it's actually not quite this
+space, as I mentioned last time.
+
+79
+00:08:12,450 --> 00:08:14,994
+It's a ball in this
+space that it's using.
+
+80
+00:08:19,916 --> 00:08:24,254
+So what do we need
+about this metric space?
+
+81
+00:08:24,379 --> 00:08:28,466
+So one thing we've proven
+a couple of lectures ago
+
+82
+00:08:28,591 --> 00:08:35,598
+is that the space here
+of continuous functions
+
+83
+00:08:39,561 --> 00:08:43,648
+with this metric here
+is Cauchy complete.
+
+84
+00:08:51,865 --> 00:08:53,283
+So we're going
+to use that.
+
+85
+00:08:56,161 --> 00:09:00,331
+Another thing we're going to use
+is this notion of contracting map.
+
+86
+00:09:00,457 --> 00:09:07,464
+So another tool will be
+that of a contracting map.
+
+87
+00:09:20,185 --> 00:09:26,483
+And remember, this is a
+number of lectures ago.
+
+88
+00:09:26,608 --> 00:09:28,568
+We talked about
+a contracting map,
+
+89
+00:09:28,693 --> 00:09:31,196
+but we need a more general
+notion of contracting map,
+
+90
+00:09:31,321 --> 00:09:35,033
+because when we talked about
+it, we talked about a map from R
+
+91
+00:09:35,158 --> 00:09:40,663
+into R. And then we used
+this notion of contracting map
+
+92
+00:09:40,789 --> 00:09:47,170
+to finding zeros using
+Newton's method.
+
+93
+00:09:47,295 --> 00:09:51,049
+But here we're going to
+use it for something different,
+
+94
+00:09:51,174 --> 00:09:53,343
+and so we need a
+more general notion.
+
+95
+00:09:53,468 --> 00:10:00,475
+So suppose so a contracting
+map uses the general version as
+
+96
+00:10:02,852 --> 00:10:06,064
+opposed to the
+version that we talked
+
+97
+00:10:06,189 --> 00:10:13,029
+about already that was for the
+line for R. So contracting map.
+
+98
+00:10:13,154 --> 00:10:13,988
+Sorry.
+
+99
+00:10:16,908 --> 00:10:21,246
+And so you have
+a metric space x, d.
+
+100
+00:10:21,371 --> 00:10:26,918
+It could be like this, but it also
+just could be any metric space.
+
+101
+00:10:27,043 --> 00:10:33,758
+And then you have a map from
+this metric space into the self.
+
+102
+00:10:33,883 --> 00:10:36,094
+And T here
+is said to be--
+
+103
+00:10:36,219 --> 00:10:38,888
+T is said to
+be contracting.
+
+104
+00:10:47,438 --> 00:10:54,404
+If there exists a
+constant c less than 1,
+
+105
+00:10:57,574 --> 00:11:04,706
+such that if you're looking at
+the distance between the images,
+
+106
+00:11:04,831 --> 00:11:07,417
+then they are
+squeezed together.
+
+107
+00:11:07,542 --> 00:11:11,045
+So this distance here between
+the images under the map
+
+108
+00:11:11,170 --> 00:11:16,342
+is less than or equal to
+this constant that is less
+
+109
+00:11:16,467 --> 00:11:21,514
+than 1 times the distance
+before you apply the map.
+
+110
+00:11:21,639 --> 00:11:26,853
+So this means that under the
+map, things get closer together.
+
+111
+00:11:26,978 --> 00:11:29,981
+So that's a
+contracting map.
+
+112
+00:11:30,106 --> 00:11:33,401
+And so now, we
+prove the theorem.
+
+113
+00:11:33,526 --> 00:11:37,989
+When we did the Newton's
+method, we proved a theorem,
+
+114
+00:11:38,114 --> 00:11:41,284
+but we needed
+about fixed points.
+
+115
+00:11:41,409 --> 00:11:44,454
+And we need a
+generalized version of that.
+
+116
+00:11:44,579 --> 00:11:51,252
+So if you take a map just
+in general from a space
+
+117
+00:11:51,377 --> 00:11:58,343
+to a space, then a fixed point, a
+fixed point is a point x in the space.
+
+118
+00:12:09,604 --> 00:12:12,732
+So that T of x.
+
+119
+00:12:12,857 --> 00:12:15,318
+So the T leaves
+x invariant.
+
+120
+00:12:15,443 --> 00:12:16,819
+So T of x is
+equal to x.
+
+121
+00:12:16,945 --> 00:12:17,862
+That's a
+fixed point.
+
+122
+00:12:21,950 --> 00:12:28,915
+And so now, if you have a
+contracting map, so if T here
+
+123
+00:12:30,375 --> 00:12:37,382
+is contracting, then T can
+have at most one fixed point.
+
+124
+00:12:53,648 --> 00:12:54,607
+Why?
+
+125
+00:12:54,732 --> 00:13:01,030
+Because suppose that x--
+so if x and y are both fixed
+
+126
+00:13:01,155 --> 00:13:08,162
+points, well, then you have
+that T of x is equal to T of y.
+
+127
+00:13:15,628 --> 00:13:16,004
+Sorry.
+
+128
+00:13:16,129 --> 00:13:23,261
+T of x is equal to x,
+and T of y is equal to y.
+
+129
+00:13:23,386 --> 00:13:28,141
+And so now you have that
+the distance between T of x.
+
+130
+00:13:32,061 --> 00:13:34,981
+Let me make a
+little more space.
+
+131
+00:13:35,106 --> 00:13:37,150
+Then you have the--
+
+132
+00:13:37,275 --> 00:13:39,110
+actually, we'll just
+continue down here.
+
+133
+00:13:39,235 --> 00:13:46,993
+So that the distance between
+T of x, comma, T of y--
+
+134
+00:13:47,118 --> 00:13:49,912
+the map is
+contracting, so this is
+
+135
+00:13:50,038 --> 00:13:55,084
+less than or equal to this
+constant times this year.
+
+136
+00:13:55,209 --> 00:13:57,420
+On the other hand,
+they're both fixed points.
+
+137
+00:13:57,545 --> 00:13:58,880
+So T of x is x.
+
+138
+00:13:59,005 --> 00:14:01,090
+This has x,
+and this has y.
+
+139
+00:14:01,215 --> 00:14:05,595
+So if we write this out,
+so this is x comma y.
+
+140
+00:14:05,720 --> 00:14:07,597
+And so you see
+that this thing here
+
+141
+00:14:07,722 --> 00:14:12,643
+is some constant less than 1,
+strictly less than 1, times itself.
+
+142
+00:14:12,769 --> 00:14:16,105
+So this means, of course,
+that this number here,
+
+143
+00:14:16,230 --> 00:14:18,983
+this non-negative
+number must be zero.
+
+144
+00:14:19,108 --> 00:14:25,865
+And so this, of course, implies
+by the actions of a metric space
+
+145
+00:14:25,990 --> 00:14:28,618
+that x is
+equal to y.
+
+146
+00:14:28,743 --> 00:14:34,999
+So a contracting map has
+at most one fixed point.
+
+147
+00:14:35,124 --> 00:14:42,256
+Now, the other thing is that
+if you take a metric space--
+
+148
+00:14:42,381 --> 00:14:49,388
+if you take a metric space, so
+this here is Cauchy complete.
+
+149
+00:14:51,390 --> 00:14:57,063
+So now I'm going to take a
+Cauchy complete metric space.
+
+150
+00:14:57,188 --> 00:15:00,066
+So it could be continuous
+function on some closed
+
+151
+00:15:00,191 --> 00:15:05,947
+interval, and that's how we will
+apply it, but it works more generally.
+
+152
+00:15:06,072 --> 00:15:09,242
+So we have this
+fine theorem.
+
+153
+00:15:09,367 --> 00:15:16,374
+So if this here a Cauchy
+complete metric space,
+
+154
+00:15:29,679 --> 00:15:36,686
+and T from x into x is a contracting
+map, then T has a unique fixed point.
+
+155
+00:15:56,789 --> 00:16:03,796
+We know it only has at most one, so this
+statement really is that it has one right.
+
+156
+00:16:05,381 --> 00:16:07,508
+So it has a
+unique fixed point.
+
+157
+00:16:13,055 --> 00:16:16,684
+So let's try
+to prove this.
+
+158
+00:16:19,604 --> 00:16:22,315
+And you might
+remember.
+
+159
+00:16:22,440 --> 00:16:24,483
+And if you
+don't, that's fine.
+
+160
+00:16:24,609 --> 00:16:28,571
+But you might remember how
+we used it in the Newton method
+
+161
+00:16:28,696 --> 00:16:30,740
+because the Newton
+method was like--
+
+162
+00:16:30,865 --> 00:16:36,996
+it was a version of this on
+R. So you had a map from R
+
+163
+00:16:37,121 --> 00:16:39,790
+to R, and to find
+the fixed point.
+
+164
+00:16:39,916 --> 00:16:43,502
+And so you wondered what you were there,
+and your Newton method was something
+
+165
+00:16:43,628 --> 00:16:47,048
+about finding a point
+where a function vanishes.
+
+166
+00:16:47,173 --> 00:16:50,843
+And that was set up as
+a fixed point theorem.
+
+167
+00:16:50,968 --> 00:16:54,388
+And so what you did is
+you made a good choice,
+
+168
+00:16:54,513 --> 00:16:57,516
+I mean, a choice that
+looked reasonable.
+
+169
+00:16:57,642 --> 00:17:00,937
+This is not exactly where
+the function vanishes,
+
+170
+00:17:01,062 --> 00:17:03,731
+but something that looks
+close to where it vanishes.
+
+171
+00:17:03,856 --> 00:17:06,067
+And then
+you iterate.
+
+172
+00:17:06,192 --> 00:17:10,029
+You took the image under
+the map and you iterated this.
+
+173
+00:17:10,154 --> 00:17:13,282
+And so it's the same
+we're going to do here.
+
+174
+00:17:13,407 --> 00:17:18,204
+And this time, we don't even
+need to make a good choice.
+
+175
+00:17:18,329 --> 00:17:20,581
+So we just take a--
+
+176
+00:17:20,706 --> 00:17:27,588
+we just take-- let x here be
+any point in the metric space.
+
+177
+00:17:27,713 --> 00:17:31,175
+So you just fixing some
+point in the metric space.
+
+178
+00:17:31,300 --> 00:17:33,219
+And now you're
+looking at--
+
+179
+00:17:33,344 --> 00:17:40,977
+so you're looking at the sequence x,
+T of x, and then you apply T to T of x.
+
+180
+00:17:41,102 --> 00:17:43,145
+So I write
+this as this.
+
+181
+00:17:43,271 --> 00:17:48,651
+And then you apply T to T
+squared of x, so that's like this.
+
+182
+00:17:48,776 --> 00:17:53,781
+And so you keep applying
+T more and more times,
+
+183
+00:17:53,906 --> 00:17:57,576
+and so this gives you
+a sequence, and so on.
+
+184
+00:17:57,702 --> 00:18:00,037
+So this gives
+you a sequence.
+
+185
+00:18:00,162 --> 00:18:03,374
+And now the claim is
+that this sequence here--
+
+186
+00:18:03,499 --> 00:18:10,506
+so I claim that this
+sequence here converge to--
+
+187
+00:18:15,428 --> 00:18:18,889
+so it converge,
+and the limit here,
+
+188
+00:18:19,015 --> 00:18:25,980
+this here, is a fixed point
+for T. So that's the claim.
+
+189
+00:18:34,280 --> 00:18:41,203
+Now, so we wanted to
+prove first that is converging.
+
+190
+00:18:50,379 --> 00:18:52,631
+So we're going
+to prove first--
+
+191
+00:18:52,757 --> 00:18:59,764
+so we'll first show that
+Tn is a Cauchy sequence.
+
+192
+00:19:15,237 --> 00:19:17,823
+So now let's
+look at--
+
+193
+00:19:17,948 --> 00:19:20,785
+so we're supposed to look--
+if you're looking at a Cauchy--
+
+194
+00:19:20,910 --> 00:19:23,954
+if you try to prove that
+something is a Cauchy sequence,
+
+195
+00:19:24,080 --> 00:19:28,751
+then you're looking at the
+distance between elements
+
+196
+00:19:28,876 --> 00:19:36,008
+in the sequence where both of
+these elements is sufficiently far.
+
+197
+00:19:36,133 --> 00:19:38,928
+That's what you're
+supposed to look at.
+
+198
+00:19:39,053 --> 00:19:42,014
+And so let me
+write the m here.
+
+199
+00:19:42,139 --> 00:19:46,268
+So I can think about one of them as
+being further out than the other one.
+
+200
+00:19:46,394 --> 00:19:50,314
+So I'm going to
+think about m here as
+
+201
+00:19:50,439 --> 00:19:54,902
+being n plus some
+number k, some integer k.
+
+202
+00:19:55,027 --> 00:19:57,738
+And so I'm interested
+in estimating
+
+203
+00:19:57,863 --> 00:20:04,870
+the distance between
+Tn of x and Tn plus k of x.
+
+204
+00:20:12,420 --> 00:20:19,427
+Now, in order to do this, let me
+start with something simpler first.
+
+205
+00:20:23,347 --> 00:20:28,519
+Let me look at the
+distance between T of x.
+
+206
+00:20:31,188 --> 00:20:38,195
+Let me look at the distance
+between Tl of x and Tl plus 1 of x.
+
+207
+00:20:46,412 --> 00:20:50,458
+So two consecutive
+elements in the sequence.
+
+208
+00:20:50,583 --> 00:20:56,046
+Now, I can think that
+this thing here, well, this
+
+209
+00:20:56,172 --> 00:21:03,179
+is equal to the distance
+between T of Tl minus 1 of x.
+
+210
+00:21:07,766 --> 00:21:14,773
+And then T of
+Tl of x, like that.
+
+211
+00:21:16,108 --> 00:21:17,651
+I can write
+it like that.
+
+212
+00:21:21,322 --> 00:21:28,204
+But now, of course, so you see here
+there's some elements in x in the space x.
+
+213
+00:21:28,329 --> 00:21:30,998
+Here's has
+another element.
+
+214
+00:21:31,123 --> 00:21:33,375
+They both have
+T applied to it.
+
+215
+00:21:33,501 --> 00:21:40,508
+T is contracting, so you
+gets c, Tl minus 1, x, Tl of x.
+
+216
+00:21:47,681 --> 00:21:52,311
+So you see that if you take
+two consecutive elements
+
+217
+00:21:52,436 --> 00:21:54,897
+and you're taking
+the distance, then
+
+218
+00:21:55,022 --> 00:22:02,738
+it's bounded by this constant
+c times where you have 1 less--
+
+219
+00:22:02,863 --> 00:22:06,700
+where you have applied
+T 1 less time on both.
+
+220
+00:22:06,825 --> 00:22:12,164
+These are, again, consecutive
+elements, but the highest one is 1 less.
+
+221
+00:22:14,792 --> 00:22:21,799
+So now, if you iterate this,
+so iterating this, so let's see.
+
+222
+00:22:29,014 --> 00:22:32,393
+Maybe let me
+wait with iterating.
+
+223
+00:22:32,518 --> 00:22:35,479
+Let me just look
+at what we need.
+
+224
+00:22:35,604 --> 00:22:38,983
+So we have
+this thing here.
+
+225
+00:22:39,108 --> 00:22:43,654
+And this here
+I can write as--
+
+226
+00:22:43,779 --> 00:22:50,494
+so here you see, here I can
+write this as T, the distance T,
+
+227
+00:22:50,619 --> 00:22:57,626
+And then Tn minus 1x, and then
+T, Tn minus 1 plus kx, like this.
+
+228
+00:23:05,926 --> 00:23:12,391
+And so here I can use the
+same trick that you guys see,
+
+229
+00:23:12,516 --> 00:23:19,523
+and then d, Tn minus 1x
+comma Tn minus 1 plus k of x.
+
+230
+00:23:27,406 --> 00:23:28,616
+And this one here.
+
+231
+00:23:28,741 --> 00:23:31,327
+I can keep
+going like this.
+
+232
+00:23:31,452 --> 00:23:36,707
+I can keep going
+until there is the--
+
+233
+00:23:36,832 --> 00:23:40,419
+I've used up
+all my ends.
+
+234
+00:23:40,544 --> 00:23:42,296
+And so I can
+keep going.
+
+235
+00:23:42,421 --> 00:23:45,591
+And so this is less
+or equal to c to the n.
+
+236
+00:23:45,716 --> 00:23:52,723
+And then the last one I get is,
+I get x, and then I get Tk of x.
+
+237
+00:24:01,190 --> 00:24:05,944
+I want to show that this
+thing here becomes small
+
+238
+00:24:06,070 --> 00:24:10,949
+as long as n-- remember, k is
+a positive integer as long as n
+
+239
+00:24:11,075 --> 00:24:12,117
+is sufficiently
+large.
+
+240
+00:24:14,912 --> 00:24:18,374
+So this is a hopeful sign,
+because when n gets large,
+
+241
+00:24:18,499 --> 00:24:20,417
+this here gets
+really, really small.
+
+242
+00:24:20,542 --> 00:24:23,671
+But I still need to
+estimate this here.
+
+243
+00:24:23,796 --> 00:24:25,464
+Now, so how
+do I estimate it?
+
+244
+00:24:25,589 --> 00:24:28,175
+By using what
+I did over here.
+
+245
+00:24:28,300 --> 00:24:35,641
+So you're
+looking at--
+
+246
+00:24:35,766 --> 00:24:42,773
+so you have the distance
+between x and Tk of x.
+
+247
+00:24:45,818 --> 00:24:49,279
+This thing here, I can
+use this triangle inequality.
+
+248
+00:24:49,405 --> 00:24:56,412
+So I can say that this is
+less than dx T of x plus dT
+
+249
+00:25:01,166 --> 00:25:08,173
+of x, T squared of x plus
+dT squared of x, cubed of x.
+
+250
+00:25:13,095 --> 00:25:20,060
+And then all the way up
+to d, Tk minus 1 of x, Tk of x.
+
+251
+00:25:25,315 --> 00:25:27,484
+So this is just the
+triangle inequality.
+
+252
+00:25:30,362 --> 00:25:35,784
+Now, this may seem rather bad
+estimate, but let's see how bad it is.
+
+253
+00:25:35,909 --> 00:25:41,165
+So now, this first thing
+here, I'm just leaving it.
+
+254
+00:25:41,290 --> 00:25:42,833
+I can't do anything
+about that.
+
+255
+00:25:42,958 --> 00:25:46,545
+So I need to
+just take that.
+
+256
+00:25:46,670 --> 00:25:51,925
+This one here, so I'm using this
+with between two consecutive.
+
+257
+00:25:52,050 --> 00:25:59,057
+So in this case, it's just
+bounded by c times dx, Tx.
+
+258
+00:26:02,144 --> 00:26:09,109
+And the next one here, this one
+here is bounded by c squared, dx, Tx.
+
+259
+00:26:12,070 --> 00:26:19,077
+And the next, and so on, up to this one
+here is bounded by a c, k minus 1, dx, Tx.
+
+260
+00:26:31,924 --> 00:26:36,178
+And so you see that
+now, this here factor out.
+
+261
+00:26:36,303 --> 00:26:38,847
+So this here is
+this factored out.
+
+262
+00:26:41,391 --> 00:26:44,186
+And then, in this
+bracket, you get
+
+263
+00:26:44,311 --> 00:26:51,693
+1 plus c plus c squared, plus
+all the way up to ck minus 1.
+
+264
+00:26:51,819 --> 00:26:54,863
+But this is a
+geometric series.
+
+265
+00:26:54,988 --> 00:26:57,032
+This is a
+geometric series.
+
+266
+00:26:57,157 --> 00:27:01,537
+And this is certainly
+less than when I take--
+
+267
+00:27:01,662 --> 00:27:03,914
+remember c is
+strictly less than 1.
+
+268
+00:27:04,039 --> 00:27:05,457
+So it's a
+geometric series.
+
+269
+00:27:05,582 --> 00:27:07,626
+It's a convergent
+geometric series.
+
+270
+00:27:07,751 --> 00:27:12,464
+So this here is
+less than dx, T of x.
+
+271
+00:27:12,589 --> 00:27:16,009
+And then this
+sum, well, it's less
+
+272
+00:27:16,134 --> 00:27:18,971
+than when you're summing
+it all the way to infinity.
+
+273
+00:27:19,096 --> 00:27:21,515
+So this is
+less than 1.
+
+274
+00:27:21,640 --> 00:27:24,017
+This is the sum of
+the geometric series.
+
+275
+00:27:24,142 --> 00:27:27,729
+C is strictly
+less than 1.
+
+276
+00:27:27,855 --> 00:27:30,065
+C is positive, and
+it's strictly less than 1.
+
+277
+00:27:33,610 --> 00:27:37,739
+So/ you see now
+that we have--
+
+278
+00:27:37,865 --> 00:27:40,325
+so we have that.
+
+279
+00:27:40,450 --> 00:27:44,705
+So what we were interested in is, we
+were interested in saying that, as long
+
+280
+00:27:44,830 --> 00:27:51,461
+as I choose little n sufficiently large,
+then this thing here must be very small.
+
+281
+00:27:51,587 --> 00:27:54,423
+And we know already
+that it's bounded like this.
+
+282
+00:27:54,548 --> 00:27:57,885
+And now I fill in this,
+and you see this here.
+
+283
+00:27:58,010 --> 00:28:00,971
+So this means that
+this is less than cn.
+
+284
+00:28:01,096 --> 00:28:08,103
+And then what you get here is 1
+minus c, and then times dx T of x.
+
+285
+00:28:13,692 --> 00:28:18,405
+x is fixed, and so you
+see that when n, little n,
+
+286
+00:28:18,530 --> 00:28:23,952
+is sufficiently large, then this whole
+thing here is as small as you want.
+
+287
+00:28:24,077 --> 00:28:26,872
+So this means that what
+we have proven here
+
+288
+00:28:26,997 --> 00:28:32,461
+is that this sequence
+here is a Cauchy sequence.
+
+289
+00:28:39,551 --> 00:28:40,552
+So we have
+proven that.
+
+290
+00:28:43,680 --> 00:28:46,308
+Now, of course, this is where
+the assumption comes in
+
+291
+00:28:46,433 --> 00:28:51,355
+that this metric space
+is Cauchy complete.
+
+292
+00:28:51,480 --> 00:28:58,487
+So since x, this metric
+space is Cauchy complete,
+
+293
+00:29:10,540 --> 00:29:17,547
+and this sequence here is a
+Cauchy sequence, it is convergent.
+
+294
+00:29:31,895 --> 00:29:32,521
+Yeah.
+
+295
+00:29:32,646 --> 00:29:33,313
+STUDENT: I'm sorry.
+
+296
+00:29:33,438 --> 00:29:34,815
+Just back to the
+end of that repeat.
+
+297
+00:29:34,940 --> 00:29:35,732
+PROFESSOR: Yeah.
+
+298
+00:29:35,857 --> 00:29:39,152
+STUDENT: Are you able to explain
+again how we got that feature,
+
+299
+00:29:39,277 --> 00:29:40,612
+or how we
+were trying to--
+
+300
+00:29:40,737 --> 00:29:46,076
+did we find a bound for the
+dx, Tx, or we're just saying that--
+
+301
+00:29:46,201 --> 00:29:48,620
+PROFESSOR: So I'm
+saying that x is fixed.
+
+302
+00:29:48,745 --> 00:29:54,876
+You pick any point you
+want, and I claim that if I--
+
+303
+00:29:55,002 --> 00:29:59,256
+it may be a very bad candidate for
+the fixed point, but it doesn't matter.
+
+304
+00:29:59,381 --> 00:30:00,382
+It's OK.
+
+305
+00:30:00,507 --> 00:30:03,135
+It may just take you longer
+to get to the fixed point.
+
+306
+00:30:03,260 --> 00:30:08,306
+But you fix x, and then
+you're looking at the sequence.
+
+307
+00:30:08,432 --> 00:30:14,062
+And then I claim that this
+sequence will be a Cauchy sequence.
+
+308
+00:30:14,187 --> 00:30:19,901
+And so x is fixed, and so
+we have this inequality here.
+
+309
+00:30:20,027 --> 00:30:25,866
+And what we need is that
+when little n is sufficiently far
+
+310
+00:30:25,991 --> 00:30:33,832
+large, then for all k, k is a positive
+integer, This is further out than in.
+
+311
+00:30:33,957 --> 00:30:35,375
+Then for all k--
+
+312
+00:30:35,500 --> 00:30:37,544
+and this should be
+independent of k--
+
+313
+00:30:37,669 --> 00:30:38,962
+this thing
+here small.
+
+314
+00:30:39,087 --> 00:30:39,963
+But this is just--
+
+315
+00:30:40,088 --> 00:30:42,049
+STUDENT: Doesn't that
+get rid of-- the whole thing
+
+316
+00:30:42,174 --> 00:30:45,302
+from the previous step
+was now it's not a Tk of x.
+
+317
+00:30:45,427 --> 00:30:52,100
+PROFESSOR: Yeah, so
+since x is fixed, x is fixed.
+
+318
+00:30:52,225 --> 00:30:53,810
+Tx is fixed.
+
+319
+00:30:53,935 --> 00:30:55,270
+So this is just
+a constant.
+
+320
+00:31:00,150 --> 00:31:01,777
+So right.
+
+321
+00:31:01,902 --> 00:31:03,653
+So what we have
+proven is that--
+
+322
+00:31:03,779 --> 00:31:08,450
+so we have so we have this
+Cauchy complete metric space.
+
+323
+00:31:08,575 --> 00:31:10,619
+And we have
+this sequence.
+
+324
+00:31:10,744 --> 00:31:12,079
+X was fixed again.
+
+325
+00:31:12,204 --> 00:31:13,830
+That is a Cauchy
+sequence.
+
+326
+00:31:13,955 --> 00:31:17,209
+And so since this metric
+space is Cauchy complete,
+
+327
+00:31:17,334 --> 00:31:22,881
+this is convergent, and
+I can denote the limit.
+
+328
+00:31:23,006 --> 00:31:26,468
+So I just called
+the limit x infinity.
+
+329
+00:31:26,593 --> 00:31:27,552
+So we have this.
+
+330
+00:31:30,097 --> 00:31:32,140
+Now, I want
+to show that--
+
+331
+00:31:34,684 --> 00:31:41,691
+so the next claim is that x
+infinity is a fixed point for T.
+
+332
+00:31:55,664 --> 00:32:00,627
+So if I'm looking at this sequence
+here, suppose I take the sequence.
+
+333
+00:32:00,752 --> 00:32:03,463
+And suppose I take
+T of this sequence.
+
+334
+00:32:08,301 --> 00:32:11,763
+So if I take T of this
+sequence, this here
+
+335
+00:32:11,888 --> 00:32:16,893
+is nothing but the next
+element in the sequence.
+
+336
+00:32:17,018 --> 00:32:23,984
+So this one here will still converge to x
+infinity, because it's just shifted by 1.
+
+337
+00:32:27,279 --> 00:32:30,866
+But then on the other hand,
+so now, if you're looking at--
+
+338
+00:32:33,618 --> 00:32:35,871
+so you have that.
+
+339
+00:32:35,996 --> 00:32:41,042
+If you're looking at T, so
+we want to prove that--
+
+340
+00:32:44,045 --> 00:32:50,927
+so now, if we're
+looking at T of x infinity,
+
+341
+00:32:51,052 --> 00:32:58,059
+this distance between T of
+x infinity and Tn plus 1 of x,
+
+342
+00:33:05,400 --> 00:33:08,820
+suppose I'm looking
+at this distance here.
+
+343
+00:33:08,945 --> 00:33:13,658
+Well, this here I can think
+about as the distance between T
+
+344
+00:33:13,783 --> 00:33:20,290
+of x infinity
+and T of Tn of x.
+
+345
+00:33:20,415 --> 00:33:23,877
+But here there are now
+both of these elements.
+
+346
+00:33:24,002 --> 00:33:26,338
+You can think about this
+as just some elements.
+
+347
+00:33:26,463 --> 00:33:27,756
+Apply T to it.
+
+348
+00:33:27,881 --> 00:33:29,799
+Here there's Ts
+applied to that.
+
+349
+00:33:29,925 --> 00:33:35,347
+So this is less than
+the distance x infinity
+
+350
+00:33:35,472 --> 00:33:41,269
+to Tn as a constant
+c less than 1 in front.
+
+351
+00:33:41,394 --> 00:33:48,401
+So like this by the
+contracting map property.
+
+352
+00:33:49,444 --> 00:33:57,160
+But now you see that as n goes to
+infinity, this thing here goes to zero.
+
+353
+00:33:57,285 --> 00:34:03,166
+So this means that this thing
+here converges to this point.
+
+354
+00:34:03,291 --> 00:34:05,627
+So you have that--
+
+355
+00:34:09,005 --> 00:34:10,215
+so you have that--
+
+356
+00:34:20,934 --> 00:34:24,980
+you have that if
+you're looking at--
+
+357
+00:34:25,105 --> 00:34:27,983
+if you're
+looking at--
+
+358
+00:34:28,108 --> 00:34:33,738
+again, as n go to--
+
+359
+00:34:33,863 --> 00:34:40,870
+as n goes to infinity, since
+Tn of x converges to x infinity,
+
+360
+00:34:46,126 --> 00:34:48,169
+then we have that
+the distance-- this
+
+361
+00:34:48,295 --> 00:34:55,635
+is the equivalent to that the
+distance here goes to zero.
+
+362
+00:34:55,760 --> 00:35:02,183
+And then by this inequality, it
+means that the distance here
+
+363
+00:35:02,309 --> 00:35:09,316
+Tx infinity and Tn
+plus 1 of x goes to zero.
+
+364
+00:35:12,944 --> 00:35:16,197
+And so this means that
+this is just some fixed point.
+
+365
+00:35:16,323 --> 00:35:18,116
+It means that this
+sequence here--
+
+366
+00:35:18,241 --> 00:35:25,248
+so this implies that this sequence
+here converts to T of x infinity.
+
+367
+00:35:27,959 --> 00:35:30,462
+But on the other
+hand, we already
+
+368
+00:35:30,587 --> 00:35:36,468
+observed that this sequence
+also converges to x infinity.
+
+369
+00:35:40,847 --> 00:35:43,808
+So it converges to this
+and it converges to that,
+
+370
+00:35:43,933 --> 00:35:47,103
+but it can only have one limit,
+so those two things are equal.
+
+371
+00:35:47,228 --> 00:35:52,859
+So you conclude that x
+infinity is equal to T of x infinity.
+
+372
+00:35:52,984 --> 00:35:57,113
+And so x infinity
+is a fixed point.
+
+373
+00:36:01,451 --> 00:36:03,912
+So this proves
+this theorem right.
+
+374
+00:36:04,037 --> 00:36:09,417
+And again, we already knew
+that the limit was unique.
+
+375
+00:36:13,254 --> 00:36:20,345
+So now, how is this related to
+the Picard-Lindelof theorem?
+
+376
+00:36:20,470 --> 00:36:23,181
+And so it's related
+in the following way.
+
+377
+00:36:23,306 --> 00:36:25,183
+And again, this
+is something that
+
+378
+00:36:25,308 --> 00:36:28,228
+has been used to solve a
+lot of differential equations.
+
+379
+00:36:36,069 --> 00:36:41,449
+And so we need to
+define a space in a map.
+
+380
+00:36:41,574 --> 00:36:45,787
+The spaces initially,
+but we have to restrict it.
+
+381
+00:36:45,912 --> 00:36:52,919
+But initially, let's think about some
+continuous functions on some interval.
+
+382
+00:36:57,465 --> 00:36:59,801
+Let's start with just
+continuous function.
+
+383
+00:36:59,926 --> 00:37:02,011
+But it's not quite
+going to be the space.
+
+384
+00:37:02,137 --> 00:37:04,347
+I will have to
+look at a smaller--
+
+385
+00:37:04,472 --> 00:37:05,223
+Yeah.
+
+386
+00:37:05,348 --> 00:37:05,974
+STUDENT: Question.
+
+387
+00:37:06,099 --> 00:37:13,314
+Why is it that you didn't need to know
+the need before to a good starting point?
+
+388
+00:37:13,440 --> 00:37:14,732
+PROFESSOR: That's
+a good question.
+
+389
+00:37:14,858 --> 00:37:16,109
+So that's right.
+
+390
+00:37:16,234 --> 00:37:19,279
+So this comes with
+this Newton method.
+
+391
+00:37:19,404 --> 00:37:22,323
+So we used the--
+
+392
+00:37:22,449 --> 00:37:29,456
+so we used this contracting mapping
+for R in the Newton method to find a zero.
+
+393
+00:37:30,623 --> 00:37:33,918
+And to some extent,
+there was a great idea.
+
+394
+00:37:34,043 --> 00:37:37,338
+Newton was a pretty
+famous guy for a good reason.
+
+395
+00:37:37,464 --> 00:37:42,302
+But in a way, this is more ingenious,
+I think, because it's like metric space.
+
+396
+00:37:42,427 --> 00:37:45,472
+What the hell does this have
+to do with differential equation?
+
+397
+00:37:45,597 --> 00:37:49,434
+And the reason why in the
+other one, we had to restrict it
+
+398
+00:37:49,559 --> 00:37:53,980
+was that the map we defined
+wasn't contracting everywhere.
+
+399
+00:37:54,105 --> 00:37:57,901
+It needed things to
+be pretty close initially
+
+400
+00:37:58,026 --> 00:38:02,614
+for there to exist a
+c strictly less than 1.
+
+401
+00:38:02,739 --> 00:38:04,491
+So that's where
+it came in.
+
+402
+00:38:04,616 --> 00:38:07,994
+It wasn't really
+because if--
+
+403
+00:38:08,119 --> 00:38:08,953
+yeah.
+
+404
+00:38:13,541 --> 00:38:16,503
+So now, again, so
+we need to relate this.
+
+405
+00:38:16,628 --> 00:38:19,005
+That seems to have nothing
+to do with differential equation.
+
+406
+00:38:19,130 --> 00:38:21,591
+We need to relate it to
+the differential equation.
+
+407
+00:38:21,716 --> 00:38:26,763
+So again, what is the space, the
+metric space that we're going to look at?
+
+408
+00:38:26,888 --> 00:38:30,642
+And again, it's not exactly
+this, but it's just a subset of it.
+
+409
+00:38:30,767 --> 00:38:38,274
+So it's this space, and with the
+usual metric that we have talked about.
+
+410
+00:38:38,399 --> 00:38:45,573
+That is going to
+be the metric space.
+
+411
+00:38:45,698 --> 00:38:49,536
+Now, what
+is the map T?
+
+412
+00:38:49,661 --> 00:38:56,668
+And so the map T is-- so T here is going
+to be a map from continuous functions
+
+413
+00:39:03,091 --> 00:39:05,426
+into the space of
+continuous functions.
+
+414
+00:39:08,680 --> 00:39:15,812
+And is going to be
+defined as follows.
+
+415
+00:39:15,937 --> 00:39:18,231
+And I'll come to
+this in a second.
+
+416
+00:39:18,356 --> 00:39:21,609
+So T of x, T of y.
+
+417
+00:39:21,734 --> 00:39:27,073
+So think about y as being a
+continuous function on this interval.
+
+418
+00:39:27,198 --> 00:39:34,163
+And T of y is now equal to a plus,
+and then the integral, and then integral.
+
+419
+00:39:40,420 --> 00:39:45,883
+So this is a-- so T of y,
+y is of an element here.
+
+420
+00:39:46,009 --> 00:39:50,597
+This one here is also supposed to be
+an element here, so this is a function.
+
+421
+00:39:50,722 --> 00:39:54,642
+So we want to find out
+what the value is at x.
+
+422
+00:39:54,767 --> 00:39:59,689
+And this a, this constant
+a plus the integral from
+
+423
+00:39:59,814 --> 00:40:06,821
+zero to x, and then
+of f of y, plus g of x.
+
+424
+00:40:12,952 --> 00:40:18,124
+And this here is a function
+of x, also, so like this.
+
+425
+00:40:18,249 --> 00:40:22,879
+And I shouldn't write x
+because I use now x up here.
+
+426
+00:40:23,004 --> 00:40:26,507
+So I write it
+like that. d of x.
+
+427
+00:40:26,633 --> 00:40:30,261
+That's how the map
+is going to be defined.
+
+428
+00:40:30,386 --> 00:40:32,889
+So again, if
+you take--
+
+429
+00:40:33,014 --> 00:40:40,021
+so y here, so y is going-- so y is a
+continuous function on this interval.
+
+430
+00:40:41,314 --> 00:40:43,650
+And I will have to
+restrict it, and this
+
+431
+00:40:43,775 --> 00:40:47,654
+is exactly when you're asking
+what in Newton's method,
+
+432
+00:40:47,779 --> 00:40:51,240
+why did we have to
+pick this good choice.
+
+433
+00:40:51,366 --> 00:40:57,664
+It's exactly like this that this map is
+not contracting on this whole space.
+
+434
+00:40:57,789 --> 00:41:01,876
+So we have to-- in a way,
+we have to do the same stuff.
+
+435
+00:41:02,001 --> 00:41:04,253
+We have to make
+a good choice first.
+
+436
+00:41:04,379 --> 00:41:06,506
+And so that's why we
+have to restrict the space.
+
+437
+00:41:06,631 --> 00:41:09,884
+And it
+actually is--
+
+438
+00:41:10,009 --> 00:41:13,096
+part of the beauty is that
+it's pretty much optimal,
+
+439
+00:41:13,221 --> 00:41:16,808
+this stuff, this sort
+of general principle.
+
+440
+00:41:16,933 --> 00:41:18,476
+We can come
+back to that.
+
+441
+00:41:18,601 --> 00:41:25,608
+So this is the map T. And so the
+first thing that you observe is that T--
+
+442
+00:41:27,610 --> 00:41:32,573
+so this gives you
+this function here.
+
+443
+00:41:32,699 --> 00:41:39,288
+Remember that so if y is
+continuous, g is continuous.
+
+444
+00:41:39,414 --> 00:41:42,083
+Well, if y is continuous
+f is continuous.
+
+445
+00:41:42,208 --> 00:41:43,876
+Everything here
+is continuous.
+
+446
+00:41:44,001 --> 00:41:47,171
+And so this means that by the
+fundamental theorem of calculus,
+
+447
+00:41:47,296 --> 00:41:52,760
+this function here is
+actually even differentiable.
+
+448
+00:41:52,885 --> 00:41:55,805
+And the derivative of
+this is just a constant.
+
+449
+00:41:55,930 --> 00:42:00,601
+So this function here is
+differentiable, let alone continuous.
+
+450
+00:42:00,727 --> 00:42:06,816
+So it's definitely in the space
+and the derivative of this map.
+
+451
+00:42:06,941 --> 00:42:09,444
+By the fundamental
+theorem of calculus--
+
+452
+00:42:21,831 --> 00:42:23,666
+so by the fundamental
+theorem of calculus,
+
+453
+00:42:23,791 --> 00:42:26,544
+the derivative is just
+what is inside here.
+
+454
+00:42:26,669 --> 00:42:33,676
+So this is just f
+of y plus g of x.
+
+455
+00:42:36,262 --> 00:42:39,432
+And if you want to write x
+in, then it should be like this.
+
+456
+00:42:47,648 --> 00:42:50,193
+And then one more
+thing you observe,
+
+457
+00:42:50,318 --> 00:42:55,698
+which is also immediate, that if
+you take a continuous function
+
+458
+00:42:55,823 --> 00:43:01,370
+like this, and now you evaluate
+this, now you evaluate this at zero.
+
+459
+00:43:01,496 --> 00:43:06,876
+But if x is zero within this
+integral, it's over just a point.
+
+460
+00:43:07,001 --> 00:43:08,294
+So this
+here is zero.
+
+461
+00:43:08,419 --> 00:43:10,755
+So this means that
+the value here is a.
+
+462
+00:43:15,635 --> 00:43:20,556
+And so now, the next
+thing you observe is that--
+
+463
+00:43:31,859 --> 00:43:38,866
+so the next thing we observe
+is that if you have a fixed point.
+
+464
+00:43:43,871 --> 00:43:45,164
+I think this is
+another nice thing
+
+465
+00:43:45,289 --> 00:43:52,296
+is that the way it's set up is that you
+just need to use continuous functions.
+
+466
+00:43:54,257 --> 00:43:57,134
+But of course, if you
+want a solution to this,
+
+467
+00:43:57,260 --> 00:44:00,263
+it means that the function
+must have a derivative.
+
+468
+00:44:00,388 --> 00:44:00,763
+Yeah.
+
+469
+00:44:00,888 --> 00:44:03,891
+STUDENT: So how do you
+know that [INAUDIBLE]?
+
+470
+00:44:04,016 --> 00:44:06,143
+PROFESSOR: Yeah
+we don't know that yet.
+
+471
+00:44:06,269 --> 00:44:07,812
+That's a major
+point, actually.
+
+472
+00:44:07,937 --> 00:44:10,147
+And again, just like
+in Newton's methods,
+
+473
+00:44:10,273 --> 00:44:12,733
+we have to restrict
+where we're looking at it.
+
+474
+00:44:12,859 --> 00:44:14,068
+Yeah.
+
+475
+00:44:14,193 --> 00:44:16,279
+But the first thing
+I want to observe
+
+476
+00:44:16,404 --> 00:44:23,411
+is that if y is a fixed point,
+well, then T of y is equal to y.
+
+477
+00:44:31,210 --> 00:44:33,379
+And so what
+does this mean?
+
+478
+00:44:33,504 --> 00:44:35,965
+Well, the
+derivative.
+
+479
+00:44:36,090 --> 00:44:43,097
+So it means that if this is the case,
+then we have that T of y is of this form.
+
+480
+00:44:47,727 --> 00:44:51,105
+So it has a derivative,
+and that derivative is this.
+
+481
+00:44:51,230 --> 00:44:54,483
+So this means that y would
+have it, because y is equal to this.
+
+482
+00:44:54,609 --> 00:44:59,614
+So y is differentiable, and
+the derivative is equal to this.
+
+483
+00:45:02,909 --> 00:45:04,785
+And we
+always have--
+
+484
+00:45:04,911 --> 00:45:11,918
+whether it's a fixed point or not,
+we always have that Ty of zero is a.
+
+485
+00:45:14,086 --> 00:45:18,466
+And since it is a fixed
+point, this is also this.
+
+486
+00:45:18,591 --> 00:45:22,094
+So you see that if it
+is a fixed point, then
+
+487
+00:45:22,219 --> 00:45:24,430
+it is a solution to the
+differential equation.
+
+488
+00:45:27,475 --> 00:45:31,771
+Now, then the
+point comes in.
+
+489
+00:45:31,896 --> 00:45:38,361
+The key point comes in with
+proving that the map is contracting.
+
+490
+00:46:04,637 --> 00:46:09,934
+And so now, so
+we need to prove--
+
+491
+00:46:10,059 --> 00:46:17,066
+need to show that T
+is a contracting map.
+
+492
+00:46:29,495 --> 00:46:34,583
+So set.
+
+493
+00:46:34,709 --> 00:46:39,839
+I have to define a number of
+things, because again, I have to--
+
+494
+00:46:39,964 --> 00:46:44,051
+T is not going to be contracting
+on the space of continuous functions.
+
+495
+00:46:44,176 --> 00:46:47,763
+So I have to look at some
+subset of continuous function.
+
+496
+00:46:47,888 --> 00:46:50,474
+And the right
+subset is just a ball.
+
+497
+00:46:50,599 --> 00:46:52,143
+It's its a
+close ball.
+
+498
+00:46:52,268 --> 00:46:55,980
+So it's going
+to be--
+
+499
+00:46:56,105 --> 00:47:00,443
+so we're going to-- maybe
+I'll just say first that we're going
+
+500
+00:47:00,568 --> 00:47:07,241
+to restrict T. So T here
+will be restricted now to--
+
+501
+00:47:07,366 --> 00:47:14,790
+we will think about it as a
+map on some ball into itself.
+
+502
+00:47:14,915 --> 00:47:21,172
+But it's not at all clear that
+this map takes a ball into itself.
+
+503
+00:47:21,297 --> 00:47:23,215
+And what do I
+mean by ball?
+
+504
+00:47:23,340 --> 00:47:25,176
+So I have this
+bar up here.
+
+505
+00:47:25,301 --> 00:47:32,099
+So I just means
+that this thing here
+
+506
+00:47:32,224 --> 00:47:36,353
+is going to be the function
+y that is continuous.
+
+507
+00:47:40,232 --> 00:47:43,486
+And then it's not quite
+going to be this either.
+
+508
+00:47:43,611 --> 00:47:45,362
+I have to restrict.
+
+509
+00:47:45,488 --> 00:47:47,823
+But I'll get to
+this in a second.
+
+510
+00:47:47,948 --> 00:47:50,076
+So at the moment,
+you can think about it
+
+511
+00:47:50,201 --> 00:47:53,162
+as being continuous
+function on the interval,
+
+512
+00:47:53,287 --> 00:48:00,711
+so that the norm of y at
+each point x is less than
+
+513
+00:48:00,836 --> 00:48:07,843
+or equal to R. And this bar here
+refers to that equal is also allowed.
+
+514
+00:48:09,887 --> 00:48:14,183
+Now, this here is
+really like the ball.
+
+515
+00:48:14,308 --> 00:48:15,935
+These are
+functions.
+
+516
+00:48:16,060 --> 00:48:18,562
+If you're thinking
+about the function
+
+517
+00:48:18,687 --> 00:48:23,442
+in the space of continuous
+function that is constant zero,
+
+518
+00:48:23,567 --> 00:48:27,196
+then these are the functions
+whose distance-- this
+
+519
+00:48:27,321 --> 00:48:32,243
+is the same as the space
+of continuous functions
+
+520
+00:48:32,368 --> 00:48:37,665
+whose distance to the
+constant function zero is, at most,
+
+521
+00:48:37,790 --> 00:48:43,462
+R. This is the
+zero function.
+
+522
+00:48:43,587 --> 00:48:45,214
+It's less than or
+equal to R. Sorry.
+
+523
+00:48:45,339 --> 00:48:47,133
+This is getting a little
+smaller over here.
+
+524
+00:48:53,931 --> 00:48:56,392
+And again, it's
+going to be--
+
+525
+00:48:56,517 --> 00:48:59,687
+I will have to restrict
+the interval here
+
+526
+00:48:59,812 --> 00:49:02,690
+to make sure that
+the map is contracting.
+
+527
+00:49:05,818 --> 00:49:09,321
+But first, I want to
+define this radius here.
+
+528
+00:49:09,446 --> 00:49:12,575
+And so the
+radius is--
+
+529
+00:49:12,700 --> 00:49:14,869
+I'm setting R
+here equal--
+
+530
+00:49:14,994 --> 00:49:16,412
+a was just
+a constant.
+
+531
+00:49:16,537 --> 00:49:19,999
+I take the absolute value
+of a and I add 2 to it.
+
+532
+00:49:22,585 --> 00:49:27,506
+Then I define two other areas,
+and there's no way around it.
+
+533
+00:49:27,631 --> 00:49:29,383
+You have to define.
+
+534
+00:49:29,508 --> 00:49:33,012
+We will require to define
+several constants first.
+
+535
+00:49:35,681 --> 00:49:40,352
+L1, capital L1, is going
+to be another constant.
+
+536
+00:49:40,477 --> 00:49:43,105
+It's going to be
+the maximum.
+
+537
+00:49:43,230 --> 00:49:50,237
+And then you take off over
+z, where z here is less than R,
+
+538
+00:49:52,573 --> 00:49:57,828
+and then you take
+the value like this.
+
+539
+00:50:00,414 --> 00:50:02,917
+Remember, f
+is continuous.
+
+540
+00:50:03,042 --> 00:50:08,339
+So looking at where
+the norm of x is less than
+
+541
+00:50:08,464 --> 00:50:15,012
+or equal to some constant, then
+this, the maximum is achieved on this.
+
+542
+00:50:15,137 --> 00:50:22,853
+So this is just some real number,
+positive real, non-negative real number.
+
+543
+00:50:22,978 --> 00:50:29,985
+And then I define L2 to be
+the maximum of where I--
+
+544
+00:50:32,780 --> 00:50:37,993
+of maximum on this unit
+ball here, and where norm of x
+
+545
+00:50:38,118 --> 00:50:43,332
+is less than 1 of
+g of x, like that.
+
+546
+00:50:48,087 --> 00:50:53,175
+And now, what
+I want to do is--
+
+547
+00:50:53,300 --> 00:50:55,844
+so the first
+step is--
+
+548
+00:50:55,970 --> 00:50:58,264
+so the first step
+is the following.
+
+549
+00:51:09,566 --> 00:51:16,573
+So first step in the proof is to prove the
+following, that there exists delta zero.
+
+550
+00:51:32,548 --> 00:51:36,635
+This is not the delta
+that I will use eventually.
+
+551
+00:51:36,760 --> 00:51:38,846
+I would have to
+restrict it further.
+
+552
+00:51:38,971 --> 00:51:44,560
+There exists delta zero, so that
+if you're looking at this space,
+
+553
+00:51:44,685 --> 00:51:50,232
+if y here is in the space
+of continuous functions
+
+554
+00:51:50,357 --> 00:51:57,364
+on this interval
+here, then T of y--
+
+555
+00:52:00,784 --> 00:52:01,493
+sorry.
+
+556
+00:52:01,618 --> 00:52:08,375
+If y is in this here, and
+y is in the unit ball--
+
+557
+00:52:11,045 --> 00:52:18,135
+not in the unit ball, then
+y here is less or equal to R.
+
+558
+00:52:18,260 --> 00:52:20,721
+So it's a continuous
+function on this interval,
+
+559
+00:52:20,846 --> 00:52:23,098
+and the norm is
+less or equal to R.
+
+560
+00:52:23,223 --> 00:52:26,560
+So this means that so this is,
+of course, the same as saying
+
+561
+00:52:26,685 --> 00:52:34,151
+that y is in this ball here when I'm
+now thinking about this as a space.
+
+562
+00:52:34,276 --> 00:52:37,196
+But you can forget
+about that if you want.
+
+563
+00:52:37,321 --> 00:52:38,155
+It's the same.
+
+564
+00:52:42,409 --> 00:52:46,080
+And I want to show that
+T of y is in the same space.
+
+565
+00:52:46,205 --> 00:52:51,001
+So T of y.
+
+566
+00:52:51,126 --> 00:52:53,170
+So I want to show--
+
+567
+00:52:53,295 --> 00:53:00,302
+so I want to show that T of y at each
+x here, the norm is less or equal to 1.
+
+568
+00:53:10,771 --> 00:53:17,277
+Then if I have that, I already know
+that this function T of y is continuous.
+
+569
+00:53:17,403 --> 00:53:20,364
+It's actually even
+differentiable.
+
+570
+00:53:20,489 --> 00:53:23,409
+But it's, in particular,
+continuous.
+
+571
+00:53:23,534 --> 00:53:28,455
+And if I have this, then I know
+that this space is taken into itself.
+
+572
+00:53:33,585 --> 00:53:37,005
+So now, how
+do I do that?
+
+573
+00:53:37,131 --> 00:53:43,387
+So that's where I need to restrict
+the interval that I'm looking on.
+
+574
+00:53:43,512 --> 00:53:47,015
+And again, we'll
+come back to it,
+
+575
+00:53:47,141 --> 00:53:51,061
+but there's a good reason
+that we have to restrict.
+
+576
+00:53:51,186 --> 00:53:53,272
+Otherwise, it couldn't
+possibly be true.
+
+577
+00:53:56,358 --> 00:53:56,733
+Yeah.
+
+578
+00:53:56,859 --> 00:54:00,571
+STUDENT: To be contracting, do
+we need it to be strictly less than 1?
+
+579
+00:54:00,696 --> 00:54:02,906
+PROFESSOR: So
+remember, contracting
+
+580
+00:54:03,031 --> 00:54:09,079
+means that there exists a
+constant c strictly less than 1.
+
+581
+00:54:09,204 --> 00:54:12,166
+This here has nothing
+to do with the constant c.
+
+582
+00:54:12,291 --> 00:54:17,337
+This here is just the space that
+we're looking at the map on.
+
+583
+00:54:17,463 --> 00:54:21,008
+And the reason
+why I make here--
+
+584
+00:54:21,133 --> 00:54:24,052
+so again, so this has
+nothing to do with that c.
+
+585
+00:54:24,178 --> 00:54:27,264
+But the reason why I want
+this less than or equal to
+
+586
+00:54:27,389 --> 00:54:33,729
+is that I want to have that
+the space is Cauchy complete.
+
+587
+00:54:33,854 --> 00:54:34,229
+Sorry.
+
+588
+00:54:34,354 --> 00:54:36,815
+So let me just try
+to make that clear.
+
+589
+00:54:36,940 --> 00:54:43,155
+So to get a fixed point
+for a contracting map,
+
+590
+00:54:43,280 --> 00:54:49,036
+you need a space that is Cauchy complete
+when we prove this for the metric space.
+
+591
+00:54:49,161 --> 00:54:51,205
+We have a
+good candidate.
+
+592
+00:54:51,330 --> 00:54:53,916
+We have the
+candidate of continuous
+
+593
+00:54:54,041 --> 00:54:57,211
+functions on some
+closed interval like this.
+
+594
+00:54:57,336 --> 00:55:01,298
+This is Cauchy complete
+with the usual metric.
+
+595
+00:55:01,423 --> 00:55:03,467
+But I'm not going
+to look at that space
+
+596
+00:55:03,592 --> 00:55:06,887
+because my map is not
+actually contracting on the space.
+
+597
+00:55:07,012 --> 00:55:09,389
+It's contracting
+on a subset.
+
+598
+00:55:09,515 --> 00:55:11,767
+And so I need
+that subset.
+
+599
+00:55:11,892 --> 00:55:18,482
+So in the end, I'm sort of not working
+on this, but I'm working on a subset.
+
+600
+00:55:18,607 --> 00:55:22,277
+And I need that subset
+to be Cauchy complete.
+
+601
+00:55:22,402 --> 00:55:25,322
+So basically, what I
+have is that this here
+
+602
+00:55:25,447 --> 00:55:28,450
+is the giant metric
+space I start with.
+
+603
+00:55:28,575 --> 00:55:32,037
+Then I'm looking
+at a ball in this.
+
+604
+00:55:32,162 --> 00:55:36,124
+And if I take the closed
+ball and it happened to be
+
+605
+00:55:36,250 --> 00:55:40,003
+at the origin, but it
+could be just at any point.
+
+606
+00:55:40,128 --> 00:55:43,173
+If you take a metric space
+and you're checking something
+
+607
+00:55:43,298 --> 00:55:46,927
+like this, if the metric
+space is Cauchy complete,
+
+608
+00:55:47,052 --> 00:55:49,763
+then this subset is
+also Cauchy complete.
+
+609
+00:55:49,888 --> 00:55:55,686
+But this require I have
+less than or equal to--
+
+610
+00:55:55,811 --> 00:56:01,775
+because I also could kind of converge
+to something where you got equality.
+
+611
+00:56:01,900 --> 00:56:06,738
+So that was why
+I do it like that.
+
+612
+00:56:06,863 --> 00:56:09,658
+So let's see.
+
+613
+00:56:09,783 --> 00:56:12,619
+So we are trying.
+
+614
+00:56:12,744 --> 00:56:18,292
+We have already defined
+this radius, capital R.
+
+615
+00:56:18,417 --> 00:56:23,505
+And then we have these
+two constants, L1 and L2.
+
+616
+00:56:23,630 --> 00:56:29,511
+And what I need to prove is-- the
+first step here is to prove that if--
+
+617
+00:56:29,636 --> 00:56:31,555
+I'm going to
+look again.
+
+618
+00:56:31,680 --> 00:56:35,726
+So the first step is
+that I need to restrict.
+
+619
+00:56:35,851 --> 00:56:38,145
+So I need
+to restrict.
+
+620
+00:56:38,270 --> 00:56:44,735
+So I'm going to look at a
+subset of these spaces of--
+
+621
+00:56:44,860 --> 00:56:47,863
+this is a subset of the
+continuous functions.
+
+622
+00:56:47,988 --> 00:56:54,077
+And I need to prove that if y is in
+here, then the image is in the same space.
+
+623
+00:56:58,582 --> 00:57:03,629
+And so this is the statement
+that if y is continuous,
+
+624
+00:57:03,754 --> 00:57:09,635
+the norm of this function
+is less than or equal to R.
+
+625
+00:57:09,760 --> 00:57:14,723
+So at each point, each x,
+the absolute value of y of x
+
+626
+00:57:14,848 --> 00:57:19,895
+is less or equal to R. Then you
+have the same for the image under T.
+
+627
+00:57:20,020 --> 00:57:25,400
+We already know, again, that the
+image under the T of y is continuous.
+
+628
+00:57:29,780 --> 00:57:36,703
+And so what I can do is
+I can restrict my interval.
+
+629
+00:57:36,828 --> 00:57:42,751
+So I will restrict the
+interval as follows.
+
+630
+00:57:42,876 --> 00:57:49,883
+So I'm going to pick delta zero to
+be the minimum of 1 over L plus 1.
+
+631
+00:57:57,933 --> 00:57:59,518
+L is non-negative.
+
+632
+00:57:59,643 --> 00:58:01,186
+In principle, it
+could be zero.
+
+633
+00:58:01,311 --> 00:58:04,773
+I don't want to worry
+about that, so I just add 1.
+
+634
+00:58:04,898 --> 00:58:09,403
+And L2 could also be zero,
+although it is pretty unlikely
+
+635
+00:58:09,528 --> 00:58:10,487
+that any of
+them are zero.
+
+636
+00:58:10,612 --> 00:58:15,909
+But just to be safe, I'm just
+adding so I don't divide by zero.
+
+637
+00:58:16,034 --> 00:58:17,244
+So that's why.
+
+638
+00:58:17,369 --> 00:58:21,456
+And the first
+thing is that I'm--
+
+639
+00:58:21,581 --> 00:58:25,168
+and then I'm going to
+look at the interval from this.
+
+640
+00:58:25,293 --> 00:58:27,421
+And this is not
+going to be my final.
+
+641
+00:58:27,546 --> 00:58:30,465
+I will have to do some
+further restriction.
+
+642
+00:58:30,590 --> 00:58:34,136
+But I'm going to look
+at this interval initially.
+
+643
+00:58:34,261 --> 00:58:37,431
+And the 1 here, it
+just comes in that I
+
+644
+00:58:37,556 --> 00:58:42,352
+want this here to be a
+subset of this unit interval.
+
+645
+00:58:50,110 --> 00:58:52,529
+So now, let's try.
+
+646
+00:58:52,654 --> 00:58:54,448
+So now we are in
+good shape here.
+
+647
+00:59:04,249 --> 00:59:06,418
+So now, let's
+look at Ty.
+
+648
+00:59:09,796 --> 00:59:13,133
+And we need to
+estimate this at each x.
+
+649
+00:59:13,258 --> 00:59:19,639
+And we want to say that
+the norm is less than capital--
+
+650
+00:59:19,765 --> 00:59:21,558
+less or equal
+to capital R.
+
+651
+00:59:21,683 --> 00:59:24,019
+Well, let's just
+look at what this is.
+
+652
+00:59:24,144 --> 00:59:27,981
+This thing here is
+equal to this function.
+
+653
+00:59:28,106 --> 00:59:32,694
+T of y is defined to be a
+plus the integral from zero
+
+654
+00:59:32,819 --> 00:59:39,826
+to x of f of y of
+s, plus g of s, ds.
+
+655
+00:59:49,628 --> 00:59:53,340
+And then I have to have
+an absolute value like that.
+
+656
+00:59:53,465 --> 00:59:57,719
+And now I can just use the
+triangle inequality, of course, trivially.
+
+657
+00:59:57,844 --> 01:00:01,181
+I get absolute value
+of this, and then
+
+658
+01:00:01,306 --> 01:00:05,268
+plus, and then the
+integral here, like that.
+
+659
+01:00:09,314 --> 01:00:10,148
+Oops.
+
+660
+01:00:15,654 --> 01:00:20,617
+And then I can just take
+this absolute value in under.
+
+661
+01:00:20,742 --> 01:00:27,874
+So I get less than or equal to
+a plus, and then the integral,
+
+662
+01:00:27,999 --> 01:00:33,672
+and then the absolute
+value of f of y of s.
+
+663
+01:00:33,797 --> 01:00:37,634
+And here I can also
+take the absolute value
+
+664
+01:00:37,759 --> 01:00:40,929
+using the triangle inequality
+on each individually.
+
+665
+01:00:45,225 --> 01:00:48,353
+So I can write
+it like this.
+
+666
+01:00:48,478 --> 01:00:52,607
+Now, this is
+where I use--
+
+667
+01:00:52,732 --> 01:00:59,406
+so s here will have to
+lie between zero and x.
+
+668
+01:00:59,531 --> 01:01:01,783
+And so x is
+between--
+
+669
+01:01:05,954 --> 01:01:07,873
+let me just
+draw it here.
+
+670
+01:01:07,998 --> 01:01:11,501
+So here I
+have zero.
+
+671
+01:01:11,626 --> 01:01:13,753
+Here I have
+delta zero.
+
+672
+01:01:13,879 --> 01:01:18,258
+And then I have-- this is zero,
+and here I have x somewhere.
+
+673
+01:01:21,928 --> 01:01:25,390
+So this
+means that--
+
+674
+01:01:25,515 --> 01:01:33,148
+this means that so here you
+have x, but x itself, x has to lie--
+
+675
+01:01:33,273 --> 01:01:40,280
+x has to lie between delta zero
+minus delta zero, and delta zero.
+
+676
+01:01:41,489 --> 01:01:45,160
+And s has to lie
+between zero and x.
+
+677
+01:01:45,285 --> 01:01:49,623
+So this means that
+s here lies between--
+
+678
+01:01:49,748 --> 01:01:53,501
+x will lie in this
+interval, also.
+
+679
+01:01:58,882 --> 01:02:01,468
+But now you
+see that--
+
+680
+01:02:06,389 --> 01:02:12,896
+so now if we're looking
+at-- so we have T of y in x.
+
+681
+01:02:13,021 --> 01:02:20,737
+Again, remember that x here is
+less than or equal to delta zero.
+
+682
+01:02:20,862 --> 01:02:23,907
+So we have that
+this thing here is
+
+683
+01:02:24,032 --> 01:02:28,578
+less than or equal to a plus,
+and then the integral from zero
+
+684
+01:02:28,703 --> 01:02:35,710
+to x of f of y of
+s, plus g of s ds.
+
+685
+01:02:44,511 --> 01:02:48,390
+And the first thing I
+observe is that s here
+
+686
+01:02:48,515 --> 01:02:55,480
+is also, just because x was in
+that interval, you also have that s--
+
+687
+01:02:56,690 --> 01:03:01,736
+because x is in that interval,
+s is also in this interval.
+
+688
+01:03:01,861 --> 01:03:06,741
+The second thing I
+observe is that I'm
+
+689
+01:03:06,866 --> 01:03:12,205
+assuming that the function
+that I start with at each point
+
+690
+01:03:12,330 --> 01:03:19,337
+have no less than R. Now, if I'm using
+these two things, then I have that--
+
+691
+01:03:22,799 --> 01:03:30,390
+so this means that
+g of s, this one here,
+
+692
+01:03:30,515 --> 01:03:35,687
+this is how we defined L2
+because this interval here
+
+693
+01:03:35,812 --> 01:03:40,150
+is contained in the interval
+between minus 1 and 1.
+
+694
+01:03:40,275 --> 01:03:45,613
+This here is contained in the interval
+between negative, minus 1 and 1.
+
+695
+01:03:45,739 --> 01:03:52,704
+So we have that g of s is less
+than this L2, less than or equal to L2.
+
+696
+01:03:56,499 --> 01:04:03,131
+The second thing we observe is
+that because we have this here,
+
+697
+01:04:03,256 --> 01:04:06,134
+for each s,
+we have this.
+
+698
+01:04:09,429 --> 01:04:16,227
+Then it means, you
+see, by the first--
+
+699
+01:04:16,352 --> 01:04:23,359
+by the definition of L1 that f of y
+of s, this thing here, is less than L1.
+
+700
+01:04:30,909 --> 01:04:35,455
+L1 and L2 are
+now fixed numbers.
+
+701
+01:04:35,580 --> 01:04:42,545
+And so you see that this second thing
+here, I can bound this thing here by--
+
+702
+01:04:42,670 --> 01:04:45,548
+so this is less
+than or equal to a.
+
+703
+01:04:45,673 --> 01:04:47,383
+And that should have
+been an absolute value.
+
+704
+01:04:47,509 --> 01:04:52,472
+Somehow I lost it when
+I copied it from this line.
+
+705
+01:04:52,597 --> 01:04:55,058
+a, absolute
+value of a.
+
+706
+01:04:55,183 --> 01:04:59,270
+And then on the first
+one here, the length of this
+
+707
+01:04:59,395 --> 01:05:04,984
+interval, but that is, of
+course, bounded by delta zero.
+
+708
+01:05:05,110 --> 01:05:11,324
+So this is plus delta zero, and
+then the maximum possible value
+
+709
+01:05:11,449 --> 01:05:14,244
+of this, that
+would be L1.
+
+710
+01:05:14,369 --> 01:05:17,789
+And then likewise, the length
+of this interval you're integrating
+
+711
+01:05:17,914 --> 01:05:20,041
+over is at most
+delta zero.
+
+712
+01:05:20,166 --> 01:05:23,586
+And this one here
+cannot be larger than L2.
+
+713
+01:05:23,711 --> 01:05:24,838
+So you have this.
+
+714
+01:05:27,674 --> 01:05:31,761
+And now, remember
+what delta zero was.
+
+715
+01:05:31,886 --> 01:05:33,388
+And I will just--
+
+716
+01:05:33,513 --> 01:05:37,433
+I have just on the
+bottom, below here.
+
+717
+01:05:37,559 --> 01:05:39,519
+But let me just
+write it here.
+
+718
+01:05:39,644 --> 01:05:44,107
+This here was what delta
+zero was chosen to be,
+
+719
+01:05:44,232 --> 01:05:51,239
+the minimum, 1 over L1
+plus 1, 1 over L2 plus 1.
+
+720
+01:06:03,501 --> 01:06:10,508
+So now, we have that this
+thing here is less than this here.
+
+721
+01:06:11,926 --> 01:06:16,139
+We just keep
+this thing here.
+
+722
+01:06:16,264 --> 01:06:23,897
+Well, delta is, in particular,
+less than this thing here.
+
+723
+01:06:24,022 --> 01:06:31,029
+So you see that if you plug in this,
+so it's like plus 1, L1 plus 1 times L1.
+
+724
+01:06:34,282 --> 01:06:37,785
+Likewise, over here,
+you're using this.
+
+725
+01:06:37,911 --> 01:06:42,373
+So you're getting
+1 over L2 plus 1 L2.
+
+726
+01:06:42,498 --> 01:06:45,585
+And now you see that
+this thing here is less than 1.
+
+727
+01:06:45,710 --> 01:06:47,337
+This is
+less than 1.
+
+728
+01:06:47,462 --> 01:06:49,672
+So this is
+less than a.
+
+729
+01:06:49,797 --> 01:06:52,342
+It's actually strictly less,
+but it doesn't really matter.
+
+730
+01:06:52,467 --> 01:06:59,224
+a plus 2 like this.
+
+731
+01:07:05,313 --> 01:07:07,732
+So this
+means that--
+
+732
+01:07:07,857 --> 01:07:12,528
+so then, but this
+here, this was exactly
+
+733
+01:07:12,654 --> 01:07:17,617
+the definition of capital
+R. And so you have that.
+
+734
+01:07:17,742 --> 01:07:23,665
+And when I copied it over, I also
+forgot to put absolute value sign here.
+
+735
+01:07:23,790 --> 01:07:31,172
+So you have that if-- so have that if--
+so the conclusion here is that if y here
+
+736
+01:07:31,297 --> 01:07:38,304
+is a continuous function
+on this interval here,
+
+737
+01:07:41,057 --> 01:07:47,313
+and the norm of y at each
+point is less or equal to r, well,
+
+738
+01:07:47,438 --> 01:07:54,404
+then you have that T of y
+at each point is less than R.
+
+739
+01:07:57,991 --> 01:08:02,662
+It's actually strictly less,
+but we don't care about that.
+
+740
+01:08:02,787 --> 01:08:09,794
+So what you
+have now is--
+
+741
+01:08:09,919 --> 01:08:14,841
+so what we now have proven
+is that we have this map T.
+
+742
+01:08:14,966 --> 01:08:17,135
+And now I'm going to
+think about this map--
+
+743
+01:08:17,260 --> 01:08:24,267
+sorry-- on the space of y that is
+continuous on this interval here.
+
+744
+01:08:32,233 --> 01:08:35,194
+And what you have
+is-- and also, sorry.
+
+745
+01:08:35,320 --> 01:08:40,033
+And I'm thinking about
+with the norm at each point.
+
+746
+01:08:40,158 --> 01:08:41,701
+This here is
+less than R.
+
+747
+01:08:41,826 --> 01:08:45,204
+And again, this is really
+a ball in this metric space,
+
+748
+01:08:45,330 --> 01:08:48,458
+but let me just
+write it out like this.
+
+749
+01:08:48,583 --> 01:08:50,835
+And what you
+have is that-- sorry.
+
+750
+01:08:50,960 --> 01:08:56,215
+This is the space, and
+you have that T of y.
+
+751
+01:08:56,341 --> 01:09:00,970
+If y is in this space, then
+T of y is in the same space.
+
+752
+01:09:01,095 --> 01:09:06,934
+So T of y is also
+continuous on that interval.
+
+753
+01:09:09,479 --> 01:09:16,069
+And T of y at each point
+x is less or equal to R.
+
+754
+01:09:16,194 --> 01:09:19,280
+So the map mapped
+this space into itself.
+
+755
+01:09:22,492 --> 01:09:29,499
+Now, the next thing we want to
+prove is that the map is contracting.
+
+756
+01:09:46,891 --> 01:09:48,893
+You see that
+you need--
+
+757
+01:09:49,018 --> 01:09:52,522
+you know if this
+space is not stable.
+
+758
+01:09:52,647 --> 01:09:59,070
+So imagine that you take-- so we're
+starting with some giant metric space.
+
+759
+01:09:59,195 --> 01:10:02,532
+This is the continuous
+function, say, on this interval.
+
+760
+01:10:09,038 --> 01:10:12,333
+And then we're looking
+at some subspace of that.
+
+761
+01:10:12,458 --> 01:10:14,794
+So these are continuous
+on a smaller interval.
+
+762
+01:10:19,757 --> 01:10:23,469
+And then we
+have to find a map.
+
+763
+01:10:23,594 --> 01:10:30,601
+But if somehow the map was taking us
+out of the space where it's contracting,
+
+764
+01:10:31,936 --> 01:10:35,857
+then we couldn't keep
+applying the contracting map.
+
+765
+01:10:35,982 --> 01:10:38,276
+It wouldn't
+anymore be--
+
+766
+01:10:38,401 --> 01:10:41,237
+And the thing is that
+you want to just iterate.
+
+767
+01:10:41,362 --> 01:10:42,155
+You want to keep.
+
+768
+01:10:42,280 --> 01:10:44,240
+You want to pick some
+point, and then you
+
+769
+01:10:44,365 --> 01:10:47,493
+want to keep applying
+the contracting map.
+
+770
+01:10:47,618 --> 01:10:51,247
+So you want it to stay in the
+space where it is contracting.
+
+771
+01:10:51,372 --> 01:10:53,624
+And so this is
+what we did in one.
+
+772
+01:10:53,749 --> 01:10:56,544
+But we haven't yet proved
+that the map is contracting.
+
+773
+01:10:56,669 --> 01:11:00,298
+And so now, to prove
+that the map is contracting,
+
+774
+01:11:00,423 --> 01:11:05,052
+we're going to further
+restrict the interval.
+
+775
+01:11:05,178 --> 01:11:08,473
+And so this is--
+so I'm going to set.
+
+776
+01:11:08,598 --> 01:11:11,267
+I'm going to define
+now one more constant.
+
+777
+01:11:11,392 --> 01:11:13,019
+Sorry about that.
+
+778
+01:11:13,144 --> 01:11:15,605
+So this is M here.
+
+779
+01:11:15,730 --> 01:11:21,652
+And M is going to be
+just the max of f prime--
+
+780
+01:11:24,447 --> 01:11:29,327
+of f prime of z,
+absolute value of this,
+
+781
+01:11:29,452 --> 01:11:35,583
+where z here is less or
+equal to R. So this is my--
+
+782
+01:11:41,714 --> 01:11:44,300
+well, almost the second
+last constant function.
+
+783
+01:11:48,095 --> 01:11:50,515
+And now I'm
+going to define this.
+
+784
+01:11:50,640 --> 01:11:55,728
+So the last constant is going to be
+the interval that I'm going to work with.
+
+785
+01:11:55,853 --> 01:12:02,860
+So remember, what I'm trying to
+do is, I have this differential equation.
+
+786
+01:12:03,986 --> 01:12:11,118
+And I want to say that,
+near zero, there is a solution.
+
+787
+01:12:11,244 --> 01:12:14,705
+But near zero just means that
+there exists some tiny interval
+
+788
+01:12:14,830 --> 01:12:16,958
+around zero where
+I have a solution.
+
+789
+01:12:17,083 --> 01:12:20,211
+And again, if I have time,
+I also will do it next time.
+
+790
+01:12:20,336 --> 01:12:24,465
+I will give an example where
+you can see that, in general, you
+
+791
+01:12:24,590 --> 01:12:28,135
+would need to look at a very tiny
+interval for this to have a solution.
+
+792
+01:12:28,261 --> 01:12:30,721
+Otherwise, it doesn't have a
+solution on a very large set.
+
+793
+01:12:34,350 --> 01:12:36,394
+So I define
+it like this.
+
+794
+01:12:36,519 --> 01:12:38,854
+And then I
+define delta here.
+
+795
+01:12:38,980 --> 01:12:44,569
+So delta is now going to be
+the minimum of delta zero,
+
+796
+01:12:44,694 --> 01:12:50,324
+the one from before,
+and then 1 over 2M plus 1.
+
+797
+01:12:53,327 --> 01:12:58,249
+And now I want to
+look at the space.
+
+798
+01:12:58,374 --> 01:13:02,211
+So I want to look
+at T. And then T
+
+799
+01:13:02,336 --> 01:13:07,258
+is going to be a map from
+the continuous functions.
+
+800
+01:13:07,383 --> 01:13:14,140
+So y here is a continuous
+function on, now, this little interval.
+
+801
+01:13:14,265 --> 01:13:18,894
+So this interval here, because
+you have the minimum of this,
+
+802
+01:13:19,020 --> 01:13:23,608
+this interval is contained in the
+corresponding interval with delta zero.
+
+803
+01:13:23,733 --> 01:13:28,738
+So it's y in this space, such
+that the norm here at each point
+
+804
+01:13:28,863 --> 01:13:33,200
+is less than or equal to R. That's
+the space I'm going to look at.
+
+805
+01:13:33,326 --> 01:13:39,415
+And we already know that
+T maps this space into itself,
+
+806
+01:13:39,540 --> 01:13:41,459
+because there's really
+no new statement.
+
+807
+01:13:41,584 --> 01:13:43,753
+If the
+function is--
+
+808
+01:13:43,878 --> 01:13:48,257
+so as long as you have this
+here, and you apply T on it,
+
+809
+01:13:48,382 --> 01:13:52,094
+T, when you apply T on a function,
+it's defined on the same interval.
+
+810
+01:13:52,219 --> 01:13:55,139
+So it will automatically
+define on this smaller interval.
+
+811
+01:13:55,264 --> 01:13:58,768
+And we already
+have this property.
+
+812
+01:13:58,893 --> 01:14:03,189
+So T maps this
+space here into itself.
+
+813
+01:14:06,275 --> 01:14:08,653
+And now I
+want to prove.
+
+814
+01:14:08,778 --> 01:14:10,446
+I want to estimate.
+
+815
+01:14:10,571 --> 01:14:14,742
+So I take two
+elements in this space.
+
+816
+01:14:14,867 --> 01:14:17,119
+So I have
+y1 and y2.
+
+817
+01:14:17,244 --> 01:14:18,704
+So you're
+looking at--
+
+818
+01:14:18,829 --> 01:14:25,670
+so y1 and y2
+are in this space.
+
+819
+01:14:25,795 --> 01:14:32,802
+And you want to look at what is
+the distance between y1 and y2.
+
+820
+01:14:39,433 --> 01:14:42,853
+So we want this
+here, and we want--
+
+821
+01:14:42,978 --> 01:14:47,274
+what I want to prove
+is that it's contracting.
+
+822
+01:14:47,400 --> 01:14:48,734
+So we want to show.
+
+823
+01:14:54,031 --> 01:14:55,324
+And I want
+to prove.
+
+824
+01:14:55,449 --> 01:14:57,910
+I'm going
+to prove it.
+
+825
+01:14:58,035 --> 01:15:00,579
+My constant c
+will be explicit.
+
+826
+01:15:00,705 --> 01:15:06,377
+It will be just one half, so
+that certainly is less than 1.
+
+827
+01:15:06,502 --> 01:15:07,962
+And this is
+what I want.
+
+828
+01:15:12,591 --> 01:15:19,598
+So now, let's
+look at them.
+
+829
+01:15:26,313 --> 01:15:31,360
+So T of y1
+minus T of y2.
+
+830
+01:15:34,071 --> 01:15:40,745
+This thing here, T of y1 is
+defined to be a plus the integral.
+
+831
+01:15:40,870 --> 01:15:41,328
+Sorry.
+
+832
+01:15:41,454 --> 01:15:42,329
+And let me write.
+
+833
+01:15:42,455 --> 01:15:45,624
+So I'm going to-- let me just
+make it a little more space here.
+
+834
+01:15:45,750 --> 01:15:49,044
+I worry that I'm running
+out of time, but let's see.
+
+835
+01:15:49,170 --> 01:15:53,215
+So this thing
+here, minus T of y2.
+
+836
+01:15:53,340 --> 01:15:56,552
+And I'm just looking at
+the difference in some x.
+
+837
+01:15:56,677 --> 01:15:59,764
+And again, x
+here is now in--
+
+838
+01:15:59,889 --> 01:16:03,768
+x here will be
+in the integral.
+
+839
+01:16:03,893 --> 01:16:11,442
+You were looking at x in
+the integral, in this integral.
+
+840
+01:16:11,567 --> 01:16:15,446
+And so I'm just writing
+down first here what this is.
+
+841
+01:16:15,571 --> 01:16:22,578
+This is the integral from a
+to x of f of y1, s plus g of s.
+
+842
+01:16:33,672 --> 01:16:36,300
+And then you
+have minus.
+
+843
+01:16:36,425 --> 01:16:39,637
+This is what
+you get for y2.
+
+844
+01:16:39,762 --> 01:16:43,057
+a, so minus
+this thing here.
+
+845
+01:16:56,779 --> 01:17:00,574
+So this is this
+difference.
+
+846
+01:17:00,699 --> 01:17:06,247
+And what you see is the first thing
+you observe is that this a here cancels.
+
+847
+01:17:06,372 --> 01:17:10,960
+But not only does this cancel,
+but this term here also cancel.
+
+848
+01:17:11,085 --> 01:17:15,339
+And actually, there was a good
+reason that there are lower order.
+
+849
+01:17:15,464 --> 01:17:22,471
+And the point here is that by-- the main
+point is in the unknown function anyway.
+
+850
+01:17:23,681 --> 01:17:29,144
+And it's what's called
+a non-linear equation.
+
+851
+01:17:29,270 --> 01:17:33,482
+So that's
+a difficulty.
+
+852
+01:17:33,607 --> 01:17:37,027
+But what you then get
+when you write down,
+
+853
+01:17:37,152 --> 01:17:40,030
+when you have-- after
+the cancellation, what
+
+854
+01:17:40,155 --> 01:17:47,162
+you get is f of y1 of s
+minus f of y2 of s, ds.
+
+855
+01:17:55,504 --> 01:17:57,590
+So you have that.
+
+856
+01:17:57,715 --> 01:18:04,680
+Now, I will look at this thing
+here and that thing here.
+
+857
+01:18:05,973 --> 01:18:07,099
+And I'm going to--
+
+858
+01:18:07,224 --> 01:18:10,394
+and you have
+to now abstract.
+
+859
+01:18:10,519 --> 01:18:13,647
+So now I'm going to
+look at this difference here.
+
+860
+01:18:13,772 --> 01:18:18,027
+And then now, the thing is
+that you have to abstract from it,
+
+861
+01:18:18,152 --> 01:18:23,407
+and you have to think
+about s as being--
+
+862
+01:18:23,532 --> 01:18:30,539
+if you think about s as being
+fixed, then this is just two numbers.
+
+863
+01:18:31,790 --> 01:18:37,838
+You could think about this
+as z1 and this here as z2.
+
+864
+01:18:37,963 --> 01:18:40,841
+This is z1,
+and this is z2.
+
+865
+01:18:40,966 --> 01:18:46,096
+So it's like f of
+z1 minus f of z2.
+
+866
+01:18:48,682 --> 01:18:52,770
+Now, the mean value theorem
+tells us that this thing here
+
+867
+01:18:52,895 --> 01:18:59,693
+is equal to the derivative
+at some intermediate point,
+
+868
+01:18:59,818 --> 01:19:06,825
+let's say, z3, where z3 is between z1
+and z2, and then times z1 minus z2.
+
+869
+01:19:23,384 --> 01:19:30,099
+So this is just for
+any xs, you have this.
+
+870
+01:19:30,224 --> 01:19:33,018
+But this
+means that--
+
+871
+01:19:33,143 --> 01:19:36,105
+this means that-- are
+we are almost out of time?
+
+872
+01:19:36,230 --> 01:19:42,820
+So this means that when
+you're looking at the norm of this,
+
+873
+01:19:42,945 --> 01:19:49,952
+f of y1 of s minus f of y2
+of s, that the norm here is--
+
+874
+01:19:54,832 --> 01:20:01,839
+so the norm is equal
+to f prime at z3 times z1.
+
+875
+01:20:04,383 --> 01:20:05,718
+And z1 I
+can write in.
+
+876
+01:20:05,843 --> 01:20:06,885
+It's really this.
+
+877
+01:20:07,011 --> 01:20:12,891
+And this is z2.
+
+878
+01:20:13,017 --> 01:20:18,272
+This thing here, remember, z is some
+point in between those two points.
+
+879
+01:20:18,397 --> 01:20:22,317
+But both of these points,
+both of these points here,
+
+880
+01:20:22,443 --> 01:20:28,699
+both this one here and that
+one here have norm less than R.
+
+881
+01:20:28,824 --> 01:20:31,744
+So this here is--
+
+882
+01:20:31,869 --> 01:20:37,249
+but now where the
+way that M was defined,
+
+883
+01:20:37,374 --> 01:20:41,253
+and it should have
+been on the same board.
+
+884
+01:20:41,378 --> 01:20:48,385
+So M here was defined to be
+the maximum of f prime of z,
+
+885
+01:20:49,553 --> 01:20:53,724
+where z was
+less or equal to 1.
+
+886
+01:20:53,849 --> 01:20:57,394
+And so you see that
+this thing here where
+
+887
+01:20:57,519 --> 01:21:01,732
+you take the derivative
+that is bounded by M.
+
+888
+01:21:01,857 --> 01:21:08,864
+So this thing here is less than
+M y1 s minus y2 of s, like that.
+
+889
+01:21:12,618 --> 01:21:14,578
+So I'm not sure
+where we should stop.
+
+890
+01:21:14,703 --> 01:21:17,164
+We over, and I probably
+need a few more minutes.
+
+891
+01:21:17,289 --> 01:21:18,415
+Maybe we
+should stop.
+
+892
+01:21:18,540 --> 01:21:25,380
+And it's not a great place to
+stop, but that's how it goes.
+
+893
+01:21:25,506 --> 01:21:32,513
+So I will keep you in suspension, and
+so we'll pick up from here on Tuesday.
+
+894
+01:21:37,017 --> 01:21:41,355
+And so I want anyway to
+explain to you why, actually,
+
+895
+01:21:41,480 --> 01:21:45,400
+this method, which
+seems a little crazy in a way
+
+896
+01:21:45,526 --> 01:21:48,529
+because it's bringing in all
+these things, why it turned out
+
+897
+01:21:48,654 --> 01:21:51,865
+to be basically
+optimal.
+
+898
+01:21:51,990 --> 01:21:56,829
+And then we'll do a review
+the rest of the time on Tuesday.
+
